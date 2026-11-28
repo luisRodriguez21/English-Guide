@@ -1,0 +1,10 @@
+{
+  "id": "mix-3",
+  "title": "Repaso mixto Libro 3",
+  "book": 3,
+  "label": "Lecciones 8 y 9",
+  "mixed_from": [
+    { "quiz": "3-8a", "questions": [0, 2, 4] },
+    { "quiz": "3-9a", "questions": [0, 1, 4] }
+  ]
+}

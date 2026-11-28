@@ -1,0 +1,78 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Support\Content;
+use Illuminate\Http\Request;
+
+class GuideController extends Controller
+{
+    public function __construct(private Content $content) {}
+
+    public function home()
+    {
+        return view('home', [
+            'books' => $this->content->books(),
+            'quizzes' => array_slice($this->content->quizzes(), 0, 2, true),
+            'decks' => $this->content->decks(),
+            'start' => ['n' => 3, 'id' => '8A', 'title' => $this->content->rich(3, '8A')['title'] ?? 'Libro 3 · 8A'],
+        ]);
+    }
+
+    public function book(int $book)
+    {
+        $data = $this->content->book($book) ?? abort(404);
+
+        return view('book', ['book' => $data, 'books' => $this->content->books(), 'content' => $this->content]);
+    }
+
+    public function section(int $book, string $section)
+    {
+        $found = $this->content->section($book, $section) ?? abort(404);
+
+        return view('section', $found + [
+            'title' => $this->content->sectionTitle($found['section'], $found['rich']),
+            'quizzes' => $this->content->quizzes(),
+            'otherTitle' => $found['other'] ? $this->content->sectionTitle($found['other'], $this->content->rich($book, $found['other']['id'])) : null,
+        ]);
+    }
+
+    public function search(Request $request)
+    {
+        return view('search', [
+            'q' => (string) $request->query('q', ''),
+            'index' => $this->content->searchIndex(),
+            'synonyms' => $this->content->synonyms(),
+        ]);
+    }
+
+    public function practice()
+    {
+        $soon = [];
+        foreach ($this->content->book(3)['lessons'] as $lesson) {
+            foreach ($lesson['sections'] as $s) {
+                if (! $this->content->rich(3, $s['id']) && count($soon) < 6) {
+                    $soon[] = ['n' => 3, 'id' => $s['id'], 'title' => $s['grammar'][0] ?? $s['id']];
+                }
+            }
+        }
+
+        return view('practice', ['quizzes' => $this->content->quizzes(), 'soon' => $soon]);
+    }
+
+    public function quiz(string $quiz)
+    {
+        $data = $this->content->quiz($quiz) ?? abort(404);
+
+        return view('quiz', [
+            'quiz' => $data,
+            'client' => $this->content->quizForClient($data),
+            'back' => isset($data['section']) ? Content::sectionUrl($data['book'], $data['section']) : route('practice'),
+        ]);
+    }
+
+    public function review()
+    {
+        return view('review', ['decks' => $this->content->decks(), 'firstQuiz' => array_key_first($this->content->quizzes())]);
+    }
+}

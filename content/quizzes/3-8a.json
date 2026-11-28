@@ -1,0 +1,14 @@
+{
+  "id": "3-8a",
+  "title": "Reduced relative clauses",
+  "book": 3,
+  "section": "8A",
+  "questions": [
+    { "type": "choice", "prompt": "The girl ___ next to me is my cousin.", "options": ["sitting", "sat", "sits"], "answer": 0, "why": "Ella **hace** la acción (está sentada), entonces va **-ing**: *who is sitting → sitting*." },
+    { "type": "choice", "prompt": "The book ___ by García Márquez is on the table.", "options": ["writing", "written", "wrote"], "answer": 1, "why": "Al libro **lo escribieron** (no escribe), entonces va el participio: *which was written → written*." },
+    { "type": "choice", "prompt": "Messi, ___ in Rosario, started playing at age five.", "options": ["borning", "born", "bearing"], "answer": 1, "why": "*who was born → born*. El tiempo de *be* no importa." },
+    { "type": "order", "prompt": "Ordena la oración reducida.", "words": ["The", "cake", "eaten", "by", "the", "kids", "was", "delicious"], "answer": "The cake eaten by the kids was delicious", "why": "*which was eaten → eaten*: al pastel se lo comieron." },
+    { "type": "choice", "prompt": "Reduce: “The man ==who is talking== to Ana is my boss.”", "options": ["The man talked to Ana is my boss.", "The man talking to Ana is my boss.", "The man is talking to Ana is my boss."], "answer": 1, "why": "Quitamos *who is* y queda **talking**." },
+    { "type": "choice", "prompt": "Frida Kahlo, ___ paintings are famous, was born in Coyoacán.", "options": ["who", "which", "whose", "that"], "answer": 2, "why": "**whose** = posesión (las pinturas *de ella*). En non-defining nunca va *that*." }
+  ]
+}

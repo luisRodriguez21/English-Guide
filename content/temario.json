@@ -1,0 +1,2094 @@
+{
+  "project": "English Guide",
+  "version": "0.1 (fase 1: temario)",
+  "transcribed_from": "Fotos del temario de cada libro (IMG_8454–8459), 2026-11-28",
+  "notes": [
+    "La columna 'Pronunciation' de los libros 2 y 3 (y 'Pronunciation & Listening' del libro 1) en realidad describe funciones de speaking, no pronunciación. Aquí se guarda como 'speaking'.",
+    "Cada lección tiene secciones A y B. Checkpoint después de la lección 7.",
+    "Los textos se copiaron tal cual del libro, corrigiendo solo erratas obvias (anotadas en 'notes')."
+  ],
+  "books": [
+    {
+      "id": "libro-1",
+      "title": "Libro 1",
+      "description": "Nivel básico: be, presente simple/continuo, can, going to, pasado simple, present perfect.",
+      "source_columns": [
+        "Vocabulary",
+        "Pronunciation & Listening",
+        "Grammar"
+      ],
+      "lessons": [
+        {
+          "number": 1,
+          "sections": [
+            {
+              "id": "1A",
+              "section": "A",
+              "vocabulary": [
+                "Professions, occupations, buildings and places in a city",
+                "Alphabet",
+                "Numbers 0 to 10"
+              ],
+              "speaking_listening": [
+                "Naming different objects, places, professions, alphabet and numbers from 0 to 10",
+                "Listening to simple statements, questions, and answers",
+                "This is / is this? That is / is that."
+              ],
+              "grammar": [
+                "Articles a, an, and the",
+                "Demonstrative this",
+                "Pronoun it"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "1B",
+              "section": "B",
+              "vocabulary": [
+                "Fruit, food, beverages, animals",
+                "Numbers from 11 to 20"
+              ],
+              "speaking_listening": [
+                "Naming, in plural, different food and animals",
+                "Listening to plural -s endings, simple statements, questions, and answers, phone numbers",
+                "These. These are / are these?"
+              ],
+              "grammar": [
+                "Demonstratives these",
+                "Pronoun they",
+                "Plurals",
+                "Simple questions with be"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "sections": [
+            {
+              "id": "2A",
+              "section": "A",
+              "vocabulary": [
+                "Personal pronouns",
+                "Numbers 21 to 50"
+              ],
+              "speaking_listening": [
+                "Count, write, and read numbers 21 to 50"
+              ],
+              "grammar": [
+                "Ask and answer simple questions affirmative and negative using the verb to be",
+                "Personal pronouns"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "2B",
+              "section": "B",
+              "vocabulary": [
+                "Greetings and leave-takings",
+                "Introductions",
+                "People titles",
+                "Numbers 50 to 100"
+              ],
+              "speaking_listening": [
+                "Introducing yourself & friends",
+                "Saying hello and goodbye",
+                "Asking for names and phone numbers",
+                "Listening to people's titles, introductions and greetings, farewells and numbers"
+              ],
+              "grammar": [
+                "Demonstratives these, those",
+                "Pronoun they",
+                "Plurals",
+                "Simple questions with be"
+              ],
+              "notes": [
+                "La gramática de 2B repite casi igual la de 1B (solo agrega 'those'). Posible copia en el temario; confirmar con el libro."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "sections": [
+            {
+              "id": "3A",
+              "section": "A",
+              "vocabulary": [
+                "Numbers 100 to a million",
+                "Demonstratives",
+                "Article \"the\"",
+                "Personal items"
+              ],
+              "speaking_listening": [
+                "Using demonstratives for distance, definite article \"the\"",
+                "Basic prepositions of location",
+                "Numbers 100 to a million"
+              ],
+              "grammar": [
+                "The verb be: affirmative and negative statements",
+                "Yes/no questions",
+                "Short answers, and Wh- questions"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "3B",
+              "section": "B",
+              "vocabulary": [
+                "Countries and nationalities",
+                "Adjectives for physical appearance and personality"
+              ],
+              "speaking_listening": [
+                "Questions about countries and nationalities",
+                "Adjectives to describe appearance and personality"
+              ],
+              "grammar": [
+                "Negative statements",
+                "Yes/no questions with be",
+                "Wh- questions with be"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "sections": [
+            {
+              "id": "4A",
+              "section": "A",
+              "vocabulary": [
+                "Clothing",
+                "Colors",
+                "Basic weather",
+                "Possessive adjectives and pronouns"
+              ],
+              "speaking_listening": [
+                "Clothing",
+                "Colors",
+                "Possessive adjectives, possessive pronouns",
+                "The weather and seasons in my city"
+              ],
+              "grammar": [
+                "Possessive adjectives and pronouns",
+                "Present continuous statements and yes/no questions",
+                "Placement of adjectives before nouns"
+              ],
+              "notes": [
+                "Original dice 'Possessives adjectives' y 'befare nouns' (erratas)."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "4B",
+              "section": "B",
+              "vocabulary": [
+                "Clock time",
+                "Times of the day"
+              ],
+              "speaking_listening": [
+                "Asking for and telling time",
+                "Asking about and describing current activities",
+                "Times of the day",
+                "Identify people's actions"
+              ],
+              "grammar": [
+                "Time expressions: o'clock, AM, PM, noon, midnight, in the morning / afternoon / evening, at 7:00 / night / midnight",
+                "Present continuous",
+                "Wh- questions"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "sections": [
+            {
+              "id": "5A",
+              "section": "A",
+              "vocabulary": [
+                "Time expressions",
+                "Daily activities",
+                "Family members"
+              ],
+              "speaking_listening": [
+                "Asking for and giving information about how people go to work or school",
+                "Talking about family members",
+                "Describing daily and weekly routines",
+                "Weekday activities",
+                "Third-person singular -s endings"
+              ],
+              "grammar": [
+                "Simple present statements with regular and irregular verbs",
+                "Simple present yes/no and Wh- questions",
+                "Time expressions"
+              ],
+              "notes": [
+                "Original dice 'Times expressions'."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "5B",
+              "section": "B",
+              "vocabulary": [
+                "Houses and apartments",
+                "Rooms",
+                "Furniture"
+              ],
+              "speaking_listening": [
+                "Asking about and describing houses and apartments",
+                "Talking about the furniture in a room",
+                "Listening to descriptions of homes"
+              ],
+              "grammar": [
+                "Simple present short answers",
+                "There is, there are; there's not, there isn't a, there are not, there aren't any"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "sections": [
+            {
+              "id": "6A",
+              "section": "A",
+              "vocabulary": [
+                "Jobs and workplaces"
+              ],
+              "speaking_listening": [
+                "Asking for and telling time",
+                "Asking about and describing current activities",
+                "Identify people's actions"
+              ],
+              "grammar": [
+                "Simple present statements",
+                "Simple present Wh- questions",
+                "Placement of adjectives after be and before nouns",
+                "Questions where, what and how"
+              ],
+              "notes": [
+                "Pronunciation & Listening de 6A es idéntico al de 4B (la hora, acciones actuales) y no encaja con el vocabulario 'Jobs and workplaces'. Probable error del libro."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "6B",
+              "section": "B",
+              "vocabulary": [
+                "Fruit, dairy products, grains, protein, meat, fat and oils"
+              ],
+              "speaking_listening": [
+                "Talking about food",
+                "Listening for people's food preferences",
+                "Basic adverbs of frequency"
+              ],
+              "grammar": [
+                "Countable and uncountable nouns",
+                "Basic adverbs of frequency",
+                "Some and any"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "sections": [
+            {
+              "id": "7A",
+              "section": "A",
+              "vocabulary": [
+                "Sports",
+                "Abilities and talents"
+              ],
+              "speaking_listening": [
+                "Asking about free-time activities",
+                "Asking for and giving information about abilities",
+                "Listening to people's favorite sports to watch or play",
+                "Pronunciation of can and can't"
+              ],
+              "grammar": [
+                "Simple present Wh- questions",
+                "Can for ability, yes/no and Wh- questions with can",
+                "Wh- questions with who, when and where",
+                "Adverbs of time, how often and what time"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "7B",
+              "section": "B",
+              "vocabulary": [
+                "Days of the week",
+                "Months of the year",
+                "Holiday celebrations",
+                "Celebration activities",
+                "Ordinal numbers, first to thirty-first"
+              ],
+              "speaking_listening": [
+                "Asking about birthdays, talking about plans for the evening, weekend, and other occasions",
+                "Listening to people talk about their holiday plans",
+                "Reduction of going to"
+              ],
+              "grammar": [
+                "Future with be going to",
+                "Yes and no questions with be going to"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "after_lesson": 7,
+          "label": "Checkpoint (lecciones 1–7)"
+        },
+        {
+          "number": 8,
+          "sections": [
+            {
+              "id": "8A",
+              "section": "A",
+              "vocabulary": [
+                "Parts of the body",
+                "Ailments, remedies",
+                "Adjectives of feeling"
+              ],
+              "speaking_listening": [
+                "Describing health problems; talking about common medications; giving advice for health problems",
+                "Listening to people talk about health problems, listening for remedies"
+              ],
+              "grammar": [
+                "Imperatives positive and negative"
+              ],
+              "notes": [
+                "Original dice 'Aliments' (debería ser 'Ailments')."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "8B",
+              "section": "B",
+              "vocabulary": [
+                "Places in the city"
+              ],
+              "speaking_listening": [
+                "Talking about stores and other places; asking for and giving directions",
+                "Listening to directions"
+              ],
+              "grammar": [
+                "Prepositions of place",
+                "Directions with imperatives"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "sections": [
+            {
+              "id": "9A",
+              "section": "A",
+              "vocabulary": [
+                "Weekend activities",
+                "Past vacations"
+              ],
+              "speaking_listening": [
+                "Asking for and giving information about weekend and vacation activities",
+                "Listening to people talk about their past summer activities",
+                "Simple past -ed endings"
+              ],
+              "grammar": [
+                "Simple past statements with regular and irregular verbs",
+                "Simple past yes / no questions and short answers"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "9B",
+              "section": "B",
+              "vocabulary": [
+                "Biographical information",
+                "Years"
+              ],
+              "speaking_listening": [
+                "Asking for and giving information about date and place of birth",
+                "Describing school experiences and memories",
+                "Listening for places and dates of birth",
+                "Negative contractions"
+              ],
+              "grammar": [
+                "Statements and questions with the past of be",
+                "Wh- questions in simple past"
+              ],
+              "notes": [
+                "En la foto el texto 'past of be' sale cortado en el borde; se asume 'the past of be'."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "sections": [
+            {
+              "id": "10A",
+              "section": "A",
+              "vocabulary": [
+                "Object pronouns",
+                "Prepositional phrases"
+              ],
+              "speaking_listening": [
+                "Describing people's locations; making, accepting, and declining invitations; making excuses",
+                "Listening to phone conversations about making plans"
+              ],
+              "grammar": [
+                "Prepositional phrases",
+                "Subject and object pronouns",
+                "Invitations with Do you want to...? and Would you like to...?",
+                "Verb + to"
+              ],
+              "notes": [
+                "Original dice 'Preposition phrases' en vocabulario."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "10B",
+              "section": "B",
+              "vocabulary": [
+                "Shopping and prices",
+                "Clothing and personal items",
+                "Colors and materials"
+              ],
+              "speaking_listening": [
+                "Talking about prices",
+                "Giving opinions",
+                "Discussing preferences",
+                "Making comparisons",
+                "Buying and selling things",
+                "Listening to people shopping",
+                "Listening for items, colors, and prices"
+              ],
+              "grammar": [
+                "Demonstratives as pronouns",
+                "Comparative adjectives",
+                "Plural noun spellings"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "sections": [
+            {
+              "id": "11A",
+              "section": "A",
+              "vocabulary": [
+                "Music, movies, and TV programs",
+                "Invitations and excuses"
+              ],
+              "speaking_listening": [
+                "Talking about likes and dislikes",
+                "Giving opinions",
+                "Making invitations and excuses",
+                "Listening for likes and dislikes"
+              ],
+              "grammar": [
+                "Questions with how about...?",
+                "And would you like...?"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "11B",
+              "section": "B",
+              "vocabulary": [
+                "Family members",
+                "Typical families"
+              ],
+              "speaking_listening": [
+                "Talking about families and family members",
+                "Exchanging information about the present",
+                "Describing family life",
+                "Listening for family relationships"
+              ],
+              "grammar": [
+                "Present continuous yes/no and Wh- questions, statements, and short answers",
+                "Quantifiers",
+                "Pronoun no one"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "sections": [
+            {
+              "id": "12A",
+              "section": "A",
+              "vocabulary": [
+                "Daily activities and days of the week"
+              ],
+              "speaking_listening": [
+                "Asking about and describing routines and exercise",
+                "Talking about frequency",
+                "Discussing sports",
+                "Talking about abilities",
+                "Listening to people talking about free-time activities"
+              ],
+              "grammar": [
+                "Adverbs of frequency",
+                "Questions with how",
+                "To be + adjective + at"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "12B",
+              "section": "B",
+              "vocabulary": [
+                "Types of vacation"
+              ],
+              "speaking_listening": [
+                "Talking about past events",
+                "Giving opinions about past experiences",
+                "Talking about vacations",
+                "Listening to descriptions and opinions of past events and vacations"
+              ],
+              "grammar": [
+                "Simple past yes/no and Wh- questions, statements, and short answers with regular and irregular verbs",
+                "Prepositional phrases"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "sections": [
+            {
+              "id": "13A",
+              "section": "A",
+              "vocabulary": [
+                "Directions",
+                "Places in the city",
+                "Furniture"
+              ],
+              "speaking_listening": [
+                "Asking about and describing locations of places",
+                "Asking about and describing neighborhoods",
+                "Listening for locations and descriptions of places"
+              ],
+              "grammar": [
+                "There is / there are, one, any, and some",
+                "Prepositions: in, on, at; quantifiers",
+                "Questions: how many and how much"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "13B",
+              "section": "B",
+              "vocabulary": [
+                "Physical characteristics",
+                "Clothing"
+              ],
+              "speaking_listening": [
+                "Asking about and describing people's appearance",
+                "Identifying people and personality types",
+                "Listening to descriptions of people"
+              ],
+              "grammar": [
+                "Questions for describing people"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "sections": [
+            {
+              "id": "14A",
+              "section": "A",
+              "vocabulary": [
+                "Past experiences",
+                "Holiday activities"
+              ],
+              "speaking_listening": [
+                "Describing past experiences",
+                "Exchanging information about past experiences and events",
+                "Listening to descriptions of events"
+              ],
+              "grammar": [
+                "Present perfect, positive, negative and questions",
+                "For and since"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "14B",
+              "section": "B",
+              "vocabulary": [
+                "Conjunctions"
+              ],
+              "speaking_listening": [
+                "Places to see in France",
+                "Suggestions",
+                "Things to do in New York City"
+              ],
+              "grammar": [
+                "Conjunctions",
+                "Manner adverbs and intensifiers",
+                "Modal: can and should"
+              ],
+              "notes": [
+                "Original dice 'Thinks to do in New York City' (errata de 'Things')."
+              ],
+              "needs_review": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-2",
+      "title": "Libro 2",
+      "description": "Nivel intermedio: comparativos, futuro, modales, pasiva, relative clauses, reported speech.",
+      "source_columns": [
+        "Vocabulary",
+        "Pronunciation",
+        "Grammar",
+        "Listening"
+      ],
+      "lessons": [
+        {
+          "number": 1,
+          "sections": [
+            {
+              "id": "1A",
+              "section": "A",
+              "vocabulary": [
+                "Food and restaurants"
+              ],
+              "speaking": [
+                "Expressing likes and dislikes; agreeing and disagreeing; ordering a meal"
+              ],
+              "grammar": [
+                "So, too, neither, and either",
+                "Modal verbs would and will for requests"
+              ],
+              "listening": [
+                "Listening to restaurant orders"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "1B",
+              "section": "B",
+              "vocabulary": [
+                "World geography and facts; countries"
+              ],
+              "speaking": [
+                "Comparative and superlative forms of adjectives",
+                "Questions: how far, how big, how deep, how long, how hot, and how cold"
+              ],
+              "grammar": [
+                "Listening to game shows with different options",
+                "Questions of choice"
+              ],
+              "listening": [
+                "Writing an article about a place",
+                "\"Earth's Cleanest Places\": Reading about three very clean places"
+              ],
+              "notes": [
+                "Columnas desplazadas: lo que está en Pronunciation (comparativos/superlativos, how far/big...) es gramática; lo que está en Grammar (game shows, questions of choice) es listening; y en Listening hay writing/reading. Falta el texto real de speaking. Propuesta de reacomodo en 'reorganizado'."
+              ],
+              "reorganizado": {
+                "speaking": [
+                  "(no aparece en el temario)"
+                ],
+                "grammar": [
+                  "Comparative and superlative forms of adjectives",
+                  "Questions: how far, how big, how deep, how long, how hot, and how cold",
+                  "Questions of choice"
+                ],
+                "listening": [
+                  "Listening to game shows with different options"
+                ],
+                "reading_writing": [
+                  "Reading: \"Earth's Cleanest Places\" (three very clean places)",
+                  "Writing an article about a place"
+                ]
+              },
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "sections": [
+            {
+              "id": "2A",
+              "section": "A",
+              "vocabulary": [
+                "Invitations and excuses; free-time activities; telephone messages"
+              ],
+              "speaking": [
+                "Talking about plans; making invitations; accepting and refusing invitations; giving reasons; taking and leaving messages"
+              ],
+              "grammar": [
+                "Future with present continuous and be going to",
+                "Messages with tell and ask"
+              ],
+              "listening": [
+                "Listening to telephone messages"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "2B",
+              "section": "B",
+              "vocabulary": [
+                "Life changes; plans and hopes for the future"
+              ],
+              "speaking": [
+                "Exchanging personal information; describing changes; talking about plans for the future"
+              ],
+              "grammar": [
+                "Describing changes with the present tense, the past tense, the present perfect, and the comparative",
+                "Verb + infinitive"
+              ],
+              "listening": [
+                "Listening to descriptions of changes"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "sections": [
+            {
+              "id": "3A",
+              "section": "A",
+              "vocabulary": [
+                "People, childhood, memories"
+              ],
+              "speaking": [
+                "Introducing yourself; talking about yourself; exchanging personal information; remembering your childhood; asking about someone's childhood"
+              ],
+              "grammar": [
+                "Past tense",
+                "Used to for habitual actions"
+              ],
+              "listening": [
+                "Listening to people talk about their past"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "3B",
+              "section": "B",
+              "vocabulary": [
+                "Transportation, transportation problems, city services"
+              ],
+              "speaking": [
+                "Talking about transportation and transportation problems; evaluating city services; asking for and giving information"
+              ],
+              "grammar": [
+                "Expressions of quantity with count and noncount nouns: too many, too much, fewer, less, more, not enough",
+                "Indirect questions from Wh- questions"
+              ],
+              "listening": [
+                "Listening to a description of a transportation system"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "sections": [
+            {
+              "id": "4A",
+              "section": "A",
+              "vocabulary": [
+                "Houses and apartments; lifestyle changes; wishes"
+              ],
+              "speaking": [
+                "Describing positive and negative features; making comparisons; talking about lifestyle changes; expressing wishes"
+              ],
+              "grammar": [
+                "Evaluations and comparisons with adjectives: not ... enough, too, (not) as ... as",
+                "Evaluations and comparisons with nouns: not enough ..., too much/many ..., (not) as much/many ... as",
+                "Wish"
+              ],
+              "listening": [
+                "Listening to people talk about hotels"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "4B",
+              "section": "B",
+              "vocabulary": [
+                "Food; recipes; cooking instructions; cooking methods"
+              ],
+              "speaking": [
+                "Talking about food; expressing likes and dislikes; describing a favorite snack; giving step-by-step instructions"
+              ],
+              "grammar": [
+                "Simple past vs. present perfect",
+                "Sequence adverbs: first, then, next, after that, finally"
+              ],
+              "listening": [
+                "Listening to descriptions of meals"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "sections": [
+            {
+              "id": "5A",
+              "section": "A",
+              "vocabulary": [
+                "Travel, vacations, plans"
+              ],
+              "speaking": [
+                "Describing vacation plans; giving travel advice; planning a vacation"
+              ],
+              "grammar": [
+                "Future with be going to and will",
+                "Modals for necessity and suggestion: must, need to, (don't) have to, ought to, -'d better, should (not)"
+              ],
+              "listening": [
+                "Listening to travel advice"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "5B",
+              "section": "B",
+              "vocabulary": [
+                "Complaints; household chores; requests; excuses; apologies"
+              ],
+              "speaking": [
+                "Making requests; agreeing to and refusing requests; complaining; apologizing; giving excuses"
+              ],
+              "grammar": [
+                "Two-part verbs",
+                "Will for responding to requests",
+                "Requests with modals and would you mind ...?"
+              ],
+              "listening": [
+                "Listening to the results of a survey about family life"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "sections": [
+            {
+              "id": "6A",
+              "section": "A",
+              "vocabulary": [
+                "Technology, instructions"
+              ],
+              "speaking": [
+                "Describing technology; giving instructions; giving suggestions"
+              ],
+              "grammar": [
+                "Infinitives and gerunds for uses and purposes",
+                "Imperatives and infinitives for giving suggestions"
+              ],
+              "listening": [
+                "Listening to a radio program",
+                "Listening to people give suggestions for using technology"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "6B",
+              "section": "B",
+              "vocabulary": [
+                "Holidays; festivals; customs; celebrations"
+              ],
+              "speaking": [
+                "Describing holidays, festivals, customs, and special events"
+              ],
+              "grammar": [
+                "Relative clauses of time",
+                "Adverbial clauses of time: when, after, before"
+              ],
+              "listening": [
+                "Listening to a description of The Day of The Dead and Halloween"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "sections": [
+            {
+              "id": "7A",
+              "section": "A",
+              "vocabulary": [
+                "Life in the past, present, and future; changes and contrasts; consequences"
+              ],
+              "speaking": [
+                "Talking about change; comparing time periods; describing possible consequences"
+              ],
+              "grammar": [
+                "Time contrasts",
+                "Conditional sentences with if clauses"
+              ],
+              "listening": [
+                "Listening to people talk about changes"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "7B",
+              "section": "B",
+              "vocabulary": [
+                "Abilities and skills; job preferences; personality traits; careers"
+              ],
+              "speaking": [
+                "Describing abilities and skills; talking about job preferences; describing personality traits"
+              ],
+              "grammar": [
+                "Gerunds",
+                "Short responses",
+                "Clauses with because"
+              ],
+              "listening": [
+                "Listening to people talk about their job preferences"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "after_lesson": 7,
+          "label": "Checkpoint (lecciones 1–7)"
+        },
+        {
+          "number": 8,
+          "sections": [
+            {
+              "id": "8A",
+              "section": "A",
+              "vocabulary": [
+                "Landmarks and monuments; world knowledge"
+              ],
+              "speaking": [
+                "Talking about jobs that require creativity",
+                "Suggesting new uses for everyday items",
+                "Talking about creative thinking habits",
+                "Choosing the inventions that have had the greatest impact on modern life",
+                "Explaining why new products are invented"
+              ],
+              "grammar": [
+                "Passive with by (simple past)",
+                "Passive without by (simple present)"
+              ],
+              "listening": [
+                "Listening to descriptions of monuments",
+                "Listening for information about a country"
+              ],
+              "notes": [
+                "La columna Pronunciation de 8A es idéntica a la de Libro 3 · 8A (creatividad, inventos) y no encaja con 'Landmarks and monuments'. Probable copia equivocada.",
+                "El Listening de 8A y 8B es el mismo texto (monuments / information about a country). Probable error en 8B."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "8B",
+              "section": "B",
+              "vocabulary": [
+                "Storytelling; unexpected recent past events"
+              ],
+              "speaking": [
+                "Describing recent past events and experiences; discussing someone's activities lately"
+              ],
+              "grammar": [
+                "Past continuous vs. simple past",
+                "Present perfect continuous"
+              ],
+              "listening": [
+                "Listening to descriptions of monuments",
+                "Listening for information about a country"
+              ],
+              "notes": [
+                "Listening repetido de 8A; no encaja con storytelling."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "sections": [
+            {
+              "id": "9A",
+              "section": "A",
+              "vocabulary": [
+                "Entertainment; movies and books; reactions and opinions"
+              ],
+              "speaking": [
+                "Describing movies and books; talking about actors and actresses; asking for and giving reactions and opinions"
+              ],
+              "grammar": [
+                "Participles as adjectives",
+                "Relative pronouns for people and things"
+              ],
+              "listening": [
+                "Listening for opinions",
+                "Listening to a movie review"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "9B",
+              "section": "B",
+              "vocabulary": [
+                "Nonverbal communication; gestures and meaning; signs; drawing conclusions"
+              ],
+              "speaking": [
+                "Interpreting body language; explaining gestures and meanings; describing acceptable and prohibited behavior in different situations; asking about signs and their meaning"
+              ],
+              "grammar": [
+                "Modals and adverbs: might, may, could, must, maybe, perhaps, probably, definitely",
+                "Permission, obligation, and prohibition"
+              ],
+              "listening": [
+                "Listening to people talk about the meaning of signs"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "sections": [
+            {
+              "id": "10A",
+              "section": "A",
+              "vocabulary": [
+                "Requests; excuses; invitations"
+              ],
+              "speaking": [
+                "Reporting what people said; making polite requests; making invitations and excuses"
+              ],
+              "grammar": [
+                "Reported speech: requests and statements"
+              ],
+              "listening": [
+                "Listening for excuses"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "10B",
+              "section": "B",
+              "vocabulary": [
+                "Adjectives and verbs to describe friendship",
+                "Verbs starting with the prefix re-: appear → reappear, build → rebuild, etc."
+              ],
+              "speaking": [
+                "The best way to meet people"
+              ],
+              "grammar": [
+                "Phrasal verbs",
+                "Gerund and infinitive constructions"
+              ],
+              "listening": [
+                "Organizing special events"
+              ],
+              "notes": [
+                "Vocabulario y gramática de 10B son idénticos a Libro 3 · 10B. Puede ser intencional (repaso) o copia; confirmar con el libro.",
+                "Listening 'Organizing special events' no encaja con el tema de amistad."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "sections": [
+            {
+              "id": "11A",
+              "section": "A",
+              "vocabulary": [
+                "Personality types and qualities; relationships; likes and dislikes"
+              ],
+              "speaking": [
+                "Describing personalities; expressing likes and dislikes; agreeing and disagreeing"
+              ],
+              "grammar": [
+                "Relative pronouns as subjects and objects",
+                "It clauses + adverbial clauses with when"
+              ],
+              "listening": [
+                "Listening for descriptions of people",
+                "Listening for opinions"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "11B",
+              "section": "B",
+              "vocabulary": [
+                "Jobs; career benefits; job skills; summer jobs"
+              ],
+              "speaking": [
+                "Talking about possible careers; describing jobs; deciding between two jobs"
+              ],
+              "grammar": [
+                "Gerund phrases as subjects and objects",
+                "Comparisons with adjectives, nouns, verbs, and past participles"
+              ],
+              "listening": [
+                "Listening to the good and bad parts of a job",
+                "Listening for complaints"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "sections": [
+            {
+              "id": "12A",
+              "section": "A",
+              "vocabulary": [
+                "Favors; formal and informal requests; messages"
+              ],
+              "speaking": [
+                "Making direct and indirect requests; accepting and declining requests"
+              ],
+              "grammar": [
+                "Requests with modals, if clauses, and gerunds",
+                "Indirect requests"
+              ],
+              "listening": [
+                "Listening to people making, accepting, and declining requests"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "12B",
+              "section": "B",
+              "vocabulary": [
+                "The media; news stories; exceptional events"
+              ],
+              "speaking": [
+                "Narrating a story; describing events and experiences in the past"
+              ],
+              "grammar": [
+                "Past continuous vs. simple past",
+                "Past perfect"
+              ],
+              "listening": [
+                "Listening to news stories",
+                "Listening to messages and a podcast"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "sections": [
+            {
+              "id": "13A",
+              "section": "A",
+              "vocabulary": [
+                "Cultural comparisons and culture shock; moving abroad; emotions; customs; tourism and travel abroad"
+              ],
+              "speaking": [
+                "Talking about moving abroad; expressing emotions; describing cultural expectations; giving advice"
+              ],
+              "grammar": [
+                "Noun phrases containing relative clauses",
+                "Expectations: the custom to, (not) supposed to, expected to, (not) acceptable to"
+              ],
+              "listening": [
+                "Listening for information about living abroad",
+                "Listening to opinions about customs"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "13B",
+              "section": "B",
+              "vocabulary": [
+                "Consumer complaints; everyday problems; problems with electronics; repairs"
+              ],
+              "speaking": [
+                "Identifying and describing problems; coming up with solutions"
+              ],
+              "grammar": [
+                "Passive in the present continuous and present perfect",
+                "Prepositions of cause",
+                "Infinitive clauses and phrases"
+              ],
+              "listening": [
+                "Listening to environmental problems",
+                "Listening for solutions"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "sections": [
+            {
+              "id": "14A",
+              "section": "A",
+              "vocabulary": [
+                "Education; learner choices; strategies for learning; life skills"
+              ],
+              "speaking": [
+                "Asking about preferences; discussing different skills to be learned; talking about learning methods; talking about life skills"
+              ],
+              "grammar": [
+                "Would rather and would prefer",
+                "By + gerund to describe how to do things"
+              ],
+              "listening": [
+                "Listening to a conversation with a guidance counselor",
+                "Listening for additional information"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "14B",
+              "section": "B",
+              "vocabulary": [
+                "Everyday services; recommendations; self-improvement"
+              ],
+              "speaking": [
+                "Talking about things you need to have done; asking for and giving advice or suggestions"
+              ],
+              "grammar": [
+                "Get or have something done",
+                "Making suggestions with modals + verbs, gerunds, negative questions, and infinitives"
+              ],
+              "listening": [
+                "Listening to New Year's resolutions"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-3",
+      "title": "Libro 3",
+      "description": "Nivel intermedio-alto (Level 3, el que cursa Luis): tiempos perfectos, past modals, pasiva, reduced clauses, noun clauses, condicionales.",
+      "source_columns": [
+        "Vocabulary",
+        "Pronunciation",
+        "Grammar",
+        "Listening"
+      ],
+      "lessons": [
+        {
+          "number": 1,
+          "sections": [
+            {
+              "id": "1A",
+              "section": "A",
+              "vocabulary": [
+                "Historic events and people; biography; the future"
+              ],
+              "speaking": [
+                "Talking about historic events; talking about things to be accomplished in the future"
+              ],
+              "grammar": [
+                "Referring to time in the past with adverbs and prepositions: during, in, ago, from...to, for, since",
+                "Predicting the future with will, future continuous, and future perfect"
+              ],
+              "listening": [
+                "Listening for dates and time periods",
+                "Listening to predictions"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "1B",
+              "section": "B",
+              "vocabulary": [
+                "Milestones and turning points; behavior and personality; regrets"
+              ],
+              "speaking": [
+                "Describing milestones; describing turning points; describing regrets and hypothetical situations"
+              ],
+              "grammar": [
+                "Time clauses: before, after, once, the moment, as soon as, until, by the time",
+                "Expressing regret with should (not) have + past participle",
+                "Describing hypothetical situations with if clauses + past perfect and would/could have + past participle"
+              ],
+              "listening": [
+                "Listening to descriptions of important events",
+                "Listening to regrets and explanations"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "sections": [
+            {
+              "id": "2A",
+              "section": "A",
+              "vocabulary": [
+                "Qualities for success; successful businesses; advertising"
+              ],
+              "speaking": [
+                "Talking about historic events; talking about things to be accomplished in the future"
+              ],
+              "grammar": [
+                "Describing purpose with infinitive clauses and infinitive clauses with for",
+                "Giving reasons with because, since, because of, for, due to, and the reason"
+              ],
+              "listening": [
+                "Listening for features and slogans"
+              ],
+              "notes": [
+                "Pronunciation de 2A es idéntica a la de 1A (historic events) y no encaja con 'success / advertising'. Probable error del libro."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "2B",
+              "section": "B",
+              "vocabulary": [
+                "Pet peeves; unexplained events; reactions; complicated situations and advice"
+              ],
+              "speaking": [
+                "Drawing conclusions; offering explanations; describing hypothetical events; giving advice for complicated situations"
+              ],
+              "grammar": [
+                "Past modals for degrees of certainty: must (not) have, may (not) have, might (not) have, could (not) have",
+                "Past modals for judgments and suggestions: should (not) have, could (not) have, would (not) have"
+              ],
+              "listening": [
+                "Listening to explanations",
+                "Listening for the best solution"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "sections": [
+            {
+              "id": "3A",
+              "section": "A",
+              "vocabulary": [
+                "Pet peeves; unexplained events; reactions; complicated situations and advice"
+              ],
+              "speaking": [
+                "Describing how something is done or made; describing careers in film, TV, publishing, gaming, and music"
+              ],
+              "grammar": [
+                "The passive to describe process with is/are + past participle and modal + be + past participle",
+                "Defining and non-defining relative clauses"
+              ],
+              "listening": [
+                "Listening for parts of a movie"
+              ],
+              "notes": [
+                "Vocabulario de 3A es idéntico al de 2B y no encaja con el resto de 3A (procesos, carreras en cine/TV/música). Probable error del libro; el vocabulario real sería algo como 'processes; careers in entertainment'."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "3B",
+              "section": "B",
+              "vocabulary": [
+                "Recommendations; opinions; community issues; controversial topics"
+              ],
+              "speaking": [
+                "Giving opinions for and against controversial topics; offering a different opinion; agreeing and disagreeing"
+              ],
+              "grammar": [
+                "Giving recommendations and opinions with passive modals: should be, ought to be, must be, has to be, has got to be",
+                "Tag questions for opinions"
+              ],
+              "listening": [
+                "Listening for solutions to everyday annoyances",
+                "Listening to issues and opinions"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "sections": [
+            {
+              "id": "4A",
+              "section": "A",
+              "vocabulary": [
+                "Challenges; accomplishments; goals; inspirational sayings"
+              ],
+              "speaking": [
+                "Sharing opinions about inspirational sayings; talking about the past and the future"
+              ],
+              "grammar": [
+                "Accomplishments with the simple past and present perfect",
+                "Goals with the future perfect and would like to have + past participle"
+              ],
+              "listening": [
+                "Listening to past obstacles and how they were overcome",
+                "Listening for people's goals for the future"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "4B",
+              "section": "B",
+              "vocabulary": [
+                "Personality collocations",
+                "Compound family terms"
+              ],
+              "speaking": [
+                "Finding out what personality traits you have in common with other people",
+                "Comparing personal profiles",
+                "Talking about how you have changed or how you would like to change",
+                "Comparing families"
+              ],
+              "grammar": [
+                "Verbs followed by gerunds",
+                "Noun clauses after be"
+              ],
+              "listening": [
+                "People describe how they have changed",
+                "People compare similarities and differences between their families",
+                "Someone describes a recent family reunion"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "sections": [
+            {
+              "id": "5A",
+              "section": "A",
+              "vocabulary": [
+                "Collocations with problem",
+                "Verbs of belief"
+              ],
+              "speaking": [
+                "Talking about past mistakes",
+                "Comparing reactions to a news story",
+                "Talking about what might have caused three mysterious events",
+                "Making guesses about unusual questions",
+                "Comparing opinions about a real-life unexplained event"
+              ],
+              "grammar": [
+                "Past modals and phrasal modals of obligation",
+                "Modals with multiple uses"
+              ],
+              "listening": [
+                "A person talks about a bad decision made in the past",
+                "People talk about how they dealt with their problems",
+                "People talk about everyday mysteries"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "5B",
+              "section": "B",
+              "vocabulary": [
+                "Features of cities",
+                "Compound terms for towns"
+              ],
+              "speaking": [
+                "Explaining why you'd like to visit a particular city",
+                "Choosing the right city for a particular purpose",
+                "Deciding which city is best to live in",
+                "Describing your hometown",
+                "Talking about quality-of-life issues"
+              ],
+              "grammar": [
+                "Defining and non-defining relative clauses",
+                "Order of modifiers",
+                "Connecting contrasting ideas"
+              ],
+              "listening": [
+                "A TV show introduces two exciting cities",
+                "Two foreign students explain what they like about their host city",
+                "Two Sydney residents talk about the city"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "sections": [
+            {
+              "id": "6A",
+              "section": "A",
+              "vocabulary": [
+                "Phrasal verbs related to energy",
+                "Expressions related to sleep"
+              ],
+              "speaking": [
+                "Talking about personal energy levels",
+                "Talking about how to deal with stress",
+                "Giving advice on sleep and energy levels",
+                "Talking about sleeping habits",
+                "Interpreting dreams"
+              ],
+              "grammar": [
+                "Reduced time clauses",
+                "Clauses stating reasons and conditions"
+              ],
+              "listening": [
+                "People describe methods they use to lower stress",
+                "People describe their dreams and try to interpret them"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "6B",
+              "section": "B",
+              "vocabulary": [
+                "Terms to describe behavior",
+                "Expressions for reported speech"
+              ],
+              "speaking": [
+                "Talking about conversational styles",
+                "Talking about awkward social situations",
+                "Determining appropriate topics for small talk",
+                "Comparing who you confide in",
+                "Recounting an interesting conversation"
+              ],
+              "grammar": [
+                "Infinitive and gerund phrases",
+                "Reported speech"
+              ],
+              "listening": [
+                "People make small talk at clubs",
+                "People tell some interesting news"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "sections": [
+            {
+              "id": "7A",
+              "section": "A",
+              "vocabulary": [
+                "News events",
+                "Storytelling expressions"
+              ],
+              "speaking": [
+                "Presenting a recent news story",
+                "Talking about how you follow the news",
+                "Telling stories about uncomfortable situations"
+              ],
+              "grammar": [
+                "Present perfect vs. simple past",
+                "Present perfect vs. present perfect continuous"
+              ],
+              "listening": [
+                "News broadcast",
+                "People describe complicated experiences",
+                "A student describes some embarrassing moments"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "7B",
+              "section": "B",
+              "vocabulary": [
+                "Technology buzzwords",
+                "Expressions for connecting ideas formally",
+                "Words for forms of communication"
+              ],
+              "speaking": [
+                "Talking about Internet trends",
+                "Debating whether social networking is a positive or negative influence",
+                "Giving opinions on modern information technology",
+                "Talking about potential future technologies"
+              ],
+              "grammar": [
+                "Passive of present continuous, present perfect, future",
+                "Negative and tag questions for giving opinions"
+              ],
+              "listening": [
+                "People talk about social networking",
+                "A news report describes health problems caused by technology"
+              ],
+              "notes": [
+                "Original dice 'forgiving opinions' (debería ser 'for giving opinions')."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "after_lesson": 7,
+          "label": "Checkpoint (lecciones 1–7)"
+        },
+        {
+          "number": 8,
+          "sections": [
+            {
+              "id": "8A",
+              "section": "A",
+              "vocabulary": [
+                "Qualities of creative people",
+                "Collocations for problem solving"
+              ],
+              "speaking": [
+                "Talking about jobs that require creativity",
+                "Suggesting new uses for everyday items",
+                "Talking about creative thinking habits",
+                "Choosing the inventions that have had the greatest impact on modern life",
+                "Explaining why new products are invented"
+              ],
+              "grammar": [
+                "Reduced relative clauses",
+                "Non-defining relative clauses as sentence modifiers"
+              ],
+              "listening": [
+                "Teachers explain how their jobs are creative",
+                "Descriptions of important characteristics of a teacher"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "8B",
+              "section": "B",
+              "vocabulary": [
+                "Qualities of creative people",
+                "Collocations for problem solving"
+              ],
+              "speaking": [
+                "Talking about what's average",
+                "Discussing what makes you typical or unique",
+                "Discussing the effect of major life changes",
+                "Giving advice in a role play"
+              ],
+              "grammar": [
+                "Clauses and phrases showing contrast and exception",
+                "Past habitual with used to and would"
+              ],
+              "listening": [
+                "Teachers discuss how they are unique",
+                "Teachers describe problems they have to solve"
+              ],
+              "notes": [
+                "Vocabulario de 8B es idéntico al de 8A. Por el speaking (lo típico vs. lo único, cambios de vida) el vocabulario real probablemente es otro. Ojo: en tus notas, 'keep / stay' y los adjetivos (brilliant, imaginative...) podrían ser de 8B."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "sections": [
+            {
+              "id": "9A",
+              "section": "A",
+              "vocabulary": [
+                "Expressions with drive, get and make",
+                "-ed words that describe feelings"
+              ],
+              "speaking": [
+                "Discussing how to handle irritating situations",
+                "Comparing styles of complaining",
+                "Role-playing complaints",
+                "Stating consumer complaints",
+                "Describing how difficult situations make you feel"
+              ],
+              "grammar": [
+                "Relative clauses and noun clauses",
+                "Simple and complex indirect questions"
+              ],
+              "listening": [
+                "Programmers describe irritating situations",
+                "Someone tries to buy a computer online"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "9B",
+              "section": "B",
+              "vocabulary": [
+                "Forming antonyms with prefixes",
+                "Adjectives and nouns referring to personal values"
+              ],
+              "speaking": [
+                "Taking a quiz on values / scruples",
+                "Comparing what you would do about different ethical dilemmas",
+                "Discussing your experiences with unreliable people or services",
+                "Talking about values that are important to you",
+                "Explain what you would do if you were granted three wishes"
+              ],
+              "grammar": [
+                "Present unreal conditional with unless, only if, and even if",
+                "Wishes and regrets"
+              ],
+              "listening": [
+                "Programmers describe being confronted with an ethical dilemma",
+                "Programmers talk about the values that are the most important to them"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "sections": [
+            {
+              "id": "10A",
+              "section": "A",
+              "vocabulary": [
+                "Expressions ending with prepositions",
+                "Compound adjectives"
+              ],
+              "speaking": [
+                "Describing the benefits and challenges of living abroad",
+                "Sharing bad travel experiences",
+                "Planning a trip with your friends"
+              ],
+              "grammar": [
+                "Future perfect and future perfect continuous",
+                "Mixed conditionals"
+              ],
+              "listening": [
+                "International trade specialists talk about their experiences living abroad",
+                "International trade specialists describe travel mishaps"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "10B",
+              "section": "B",
+              "vocabulary": [
+                "Adjectives and verbs to describe friendship",
+                "Verbs starting with the prefix re-: appear → reappear, build → rebuild, etc."
+              ],
+              "speaking": [
+                "The best way to meet people",
+                "Discussing ways to maintain friendships"
+              ],
+              "grammar": [
+                "Phrasal verbs",
+                "Gerund and infinitive constructions"
+              ],
+              "listening": [
+                "Talking about the differences between friendships among men and friendships among women"
+              ],
+              "notes": [
+                "Mismo vocabulario y gramática que Libro 2 · 10B (ver nota allá)."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "sections": [
+            {
+              "id": "11A",
+              "section": "A",
+              "vocabulary": [
+                "Adjectives to describe style",
+                "Adjectives to describe outward appearance"
+              ],
+              "speaking": [
+                "Discussing different opinions on fashion",
+                "Discussing how first impressions are formed",
+                "Discussing tips to make a good first impression",
+                "Discussing how people respond to appearance"
+              ],
+              "grammar": [
+                "Review of verb patterns",
+                "Cleft sentences with what"
+              ],
+              "listening": [
+                "People describe their taste in fashion",
+                "People explain what is important for them when forming an impression"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "11B",
+              "section": "B",
+              "vocabulary": [
+                "Adjectives to discuss technology related issues",
+                "Collocations to express different attitudes"
+              ],
+              "speaking": [
+                "Discussing the positive effects and negative consequences of technology and science",
+                "Discussing your feelings about technology"
+              ],
+              "grammar": [
+                "Indefinite and definite articles",
+                "-ing clauses"
+              ],
+              "listening": [
+                "A nutritionist describes how technology helps people to have a better diet and how it affects their routines"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "sections": [
+            {
+              "id": "12A",
+              "section": "A",
+              "vocabulary": [
+                "Expressions with luck",
+                "Adjectives to describe truth and fabrication"
+              ],
+              "speaking": [
+                "Describing superstitions from Mexico",
+                "Discussing superstitions",
+                "Telling stories",
+                "Discussing hoaxes and why people create them"
+              ],
+              "grammar": [
+                "Reporting clauses",
+                "Reporting clauses in the passive"
+              ],
+              "listening": [
+                "Some chefs explain common kitchen superstitions"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "12B",
+              "section": "B",
+              "vocabulary": [
+                "Adjectives to describe movies",
+                "Types of TV programs"
+              ],
+              "speaking": [
+                "Talking about movie trends",
+                "Discussing aspects of different movie genres",
+                "Discussing what makes a TV program popular",
+                "Discussing and presenting an idea for a TV show"
+              ],
+              "grammar": [
+                "Sentence adverbs",
+                "Such...that and so...that"
+              ],
+              "listening": [
+                "Chefs talk about what makes Culinary Reality shows so popular"
+              ],
+              "notes": [
+                "Vocabulario original: 'Adjectives to describe. Movies. Types of TV programs.' (frase cortada).",
+                "En Grammar aparece suelto 'shows so popular': es el final del Listening que se coló en la columna de gramática."
+              ],
+              "needs_review": true
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "sections": [
+            {
+              "id": "13A",
+              "section": "A",
+              "vocabulary": [
+                "Expressions based on music",
+                "Idioms used in the entertainment industry"
+              ],
+              "speaking": [
+                "Talking about personal tastes in music",
+                "Talking about styles of music",
+                "Discussing the role of music in different contexts",
+                "Discussing advice for success"
+              ],
+              "grammar": [
+                "Double comparatives",
+                "Will and would for habits and general truths"
+              ],
+              "listening": [
+                "People share their opinions on different types of music"
+              ],
+              "notes": [],
+              "needs_review": false
+            },
+            {
+              "id": "13B",
+              "section": "B",
+              "vocabulary": [
+                "Homophones",
+                "Types of changes"
+              ],
+              "speaking": [
+                "Discussing trends",
+                "Talk about personal changes"
+              ],
+              "grammar": [
+                "Optional and required relative pronouns",
+                "As if, as though, as, the way, and like"
+              ],
+              "listening": [
+                "A psychologist speaks about the attitudes of different generations towards work"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "sections": [
+            {
+              "id": "14A",
+              "section": "A",
+              "vocabulary": [
+                "Expressions to discuss shopping",
+                "Marketing strategies"
+              ],
+              "speaking": [
+                "Talking about the best ways to shop for different items",
+                "Discussing compulsive shopping",
+                "Discussing the ethics of undercover marketing strategies"
+              ],
+              "grammar": [
+                "Placement of direct and indirect objects",
+                "Verbs in the subjunctive"
+              ],
+              "listening": [
+                "Discussing compulsive shopping",
+                "Discussing the ethics of undercover marketing strategies"
+              ],
+              "notes": [
+                "El Listening de 14A repite casi palabra por palabra el speaking. Posible error del libro."
+              ],
+              "needs_review": true
+            },
+            {
+              "id": "14B",
+              "section": "B",
+              "vocabulary": [
+                "Physical features of animals",
+                "Nature related idioms"
+              ],
+              "speaking": [
+                "Discussing the ethics of using animals in different films",
+                "Discussing ways of being in touch with nature"
+              ],
+              "grammar": [
+                "Whenever and wherever contrasted with when and where",
+                "Noun clauses with whoever and whatever"
+              ],
+              "listening": [
+                "Campaign to protect endangered animals"
+              ],
+              "notes": [],
+              "needs_review": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

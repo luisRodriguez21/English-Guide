@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Guía de estudio de inglés: gramática, vocabulario, phrasal verbs y quizzes de los 3 libros.">
+    <title>{{ isset($title) && $title ? $title.' · ' : '' }}English Guide</title>
+    {{-- Aplica tema y tamaño de letra antes de pintar, para que no parpadee. --}}
+    <script>
+        (function () { try {
+            var t = JSON.parse(localStorage.getItem('eg-theme') || 'null'); if (t) document.documentElement.dataset.theme = t;
+            if (JSON.parse(localStorage.getItem('eg-big') || 'false')) document.documentElement.classList.add('big');
+        } catch (e) {} })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Outfit:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+</head>
+<body x-data>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="app">
+    <nav class="rail" aria-label="Principal">
+        <a class="brand" href="{{ route('home') }}">English <span>Guide</span></a>
+        @include('partials.nav', ['active' => $tab ?? null, 'rail' => true])
+        <p class="foot">Sin cuenta: tu avance se guarda solo en este dispositivo.</p>
+    </nav>
+    <div class="main">
+        <header class="topbar"><div class="topbar-in">
+            @isset($back)
+                <a class="back" href="{{ $back }}" aria-label="Volver">@include('partials.icon', ['name' => 'back'])</a>
+            @endisset
+            <a class="brand" href="{{ route('home') }}">English <span>Guide</span></a>
+            <span class="spacer"></span>
+            @include('partials.theme-buttons')
+        </div></header>
+        <main id="contenido">
+            @yield('content')
+        </main>
+    </div>
+    <nav class="tabbar" aria-label="Principal">
+        @include('partials.nav', ['active' => $tab ?? null, 'rail' => false])
+    </nav>
+</div>
+</body>
+</html>

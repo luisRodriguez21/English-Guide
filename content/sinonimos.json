@@ -1,0 +1,15 @@
+{
+  "pasado": "past", "futuro": "future", "presente": "present", "perfecto": "perfect",
+  "condicional": "conditional", "condicionales": "conditional", "pasiva": "passive", "voz pasiva": "passive",
+  "deseo": "wish", "deseos": "wish", "preguntas": "questions", "pregunta": "question", "indirectas": "indirect",
+  "relativo": "relative", "relativas": "relative", "comida": "food", "ropa": "clothing", "numeros": "numbers",
+  "familia": "family", "clima": "weather", "hora": "time", "modales": "modal", "comparativos": "comparative",
+  "superlativos": "superlative", "consejo": "advice", "consejos": "advice", "quejas": "complain", "queja": "complain",
+  "trabajo": "jobs", "trabajos": "jobs", "deportes": "sports", "casa": "houses", "verbos": "verbs", "frasales": "phrasal",
+  "lamentos": "regret", "arrepentimiento": "regret", "gerundio": "gerund", "gerundios": "gerund",
+  "infinitivo": "infinitive", "infinitivos": "infinitive", "tecnologia": "technology", "noticias": "news",
+  "viajes": "travel", "ciudad": "city", "ciudades": "cities", "personalidad": "personality", "musica": "music",
+  "peliculas": "movies", "articulos": "articles", "pronombres": "pronouns", "adjetivos": "adjectives",
+  "adverbios": "adverbs", "prefijos": "prefix", "sentimientos": "feelings", "creatividad": "creative",
+  "reportado": "reported", "estilo indirecto": "reported speech", "costumbre": "used to", "habitos": "habits"
+}

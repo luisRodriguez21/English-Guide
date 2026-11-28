@@ -1,0 +1,14 @@
+{
+  "id": "3-9a",
+  "title": "Noun clauses e indirect questions",
+  "book": 3,
+  "section": "9A",
+  "questions": [
+    { "type": "choice", "prompt": "Do you know where ___?", "options": ["is the hospital", "the hospital is", "does the hospital is"], "answer": 1, "why": "En preguntas indirectas va el **orden normal**: sujeto + verbo." },
+    { "type": "function", "prompt": "¿Qué función tiene? ==What he said== was true.", "options": ["S", "DO", "OP", "PN"], "answer": 0, "why": "Va **antes del verbo** y la puedes cambiar por *It*: *It was true*." },
+    { "type": "function", "prompt": "¿Qué función tiene? I'm worried about ==what she said==.", "options": ["S", "DO", "OP", "PN"], "answer": 2, "why": "Va después de la preposición **about**, entonces es OP." },
+    { "type": "function", "prompt": "¿Qué función tiene? The problem is ==that we're late==.", "options": ["S", "IO", "OP", "PN"], "answer": 3, "why": "Va después de **is** y explica al sujeto: *the problem = that we're late*." },
+    { "type": "order", "prompt": "Ordena la pregunta indirecta.", "words": ["Can", "you", "tell", "me", "what", "time", "it", "opens"], "answer": "Can you tell me what time it opens", "why": "Después de *Can you tell me* va **it opens**, sin *does*." },
+    { "type": "choice", "prompt": "Can you tell me ___ the store is open on Sunday?", "options": ["if", "that", "what"], "answer": 0, "why": "Es una pregunta de sí/no, entonces va **if** (o *whether*)." }
+  ]
+}
