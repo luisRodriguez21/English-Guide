@@ -1,0 +1,105 @@
+{
+  "book": 1,
+  "section": "7B",
+  "title": "Fechas, celebraciones y going to",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Días y meses",
+      "intro": "Días y meses van **con mayúscula** en inglés.",
+      "dictionary": false,
+      "words": [
+        { "en": "Monday", "es": "lunes" }, { "en": "Tuesday", "es": "martes" }, { "en": "Wednesday", "es": "miércoles" },
+        { "en": "Thursday", "es": "jueves" }, { "en": "Friday", "es": "viernes" }, { "en": "Saturday", "es": "sábado" }, { "en": "Sunday", "es": "domingo" },
+        { "en": "January", "es": "enero" }, { "en": "February", "es": "febrero" }, { "en": "March", "es": "marzo" }, { "en": "April", "es": "abril" },
+        { "en": "May", "es": "mayo" }, { "en": "June", "es": "junio" }, { "en": "July", "es": "julio" }, { "en": "August", "es": "agosto" },
+        { "en": "September", "es": "septiembre" }, { "en": "October", "es": "octubre" }, { "en": "November", "es": "noviembre" }, { "en": "December", "es": "diciembre" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Celebraciones y qué se hace",
+      "dictionary": false,
+      "words": [
+        { "en": "birthday", "es": "cumpleaños", "img": "🎂" },
+        { "en": "Christmas", "es": "Navidad", "img": "🎄" },
+        { "en": "New Year's Eve", "es": "fin de año", "img": "🎆" },
+        { "en": "Mother's Day", "es": "Día de las Madres", "img": "💐" },
+        { "en": "Day of the Dead", "es": "Día de Muertos", "img": "💀" },
+        { "en": "wedding", "es": "boda", "img": "💍" },
+        { "en": "have a party", "es": "hacer una fiesta", "img": "🎉" },
+        { "en": "give presents", "es": "dar regalos", "img": "🎁" },
+        { "en": "eat cake", "es": "comer pastel", "img": "🍰" },
+        { "en": "watch fireworks", "es": "ver fuegos artificiales", "img": "🎇" },
+        { "en": "send cards", "es": "mandar tarjetas", "img": "💌" },
+        { "en": "go out to dinner", "es": "salir a cenar", "img": "🍷" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Números ordinales y fechas",
+      "explain": "Los ordinales (primero, segundo…) se usan para las **fechas**. Casi todos terminan en **-th**; los raros son 1st, 2nd, 3rd y los que terminan en 1, 2, 3 (21st, 22nd, 23rd, 31st).",
+      "table": {
+        "columns": ["Número", "Ordinal", "Número", "Ordinal"],
+        "rows": [
+          ["1", "==first== (1st)", "12", "twelfth (12th)"],
+          ["2", "==second== (2nd)", "20", "twentieth (20th)"],
+          ["3", "==third== (3rd)", "21", "twenty-==first== (21st)"],
+          ["4", "fourth (4th)", "22", "twenty-==second== (22nd)"],
+          ["5", "fifth (5th)", "23", "twenty-==third== (23rd)"],
+          ["9", "ninth (9th)", "30", "thirtieth (30th)"],
+          ["11", "eleventh (11th)", "31", "thirty-==first== (31st)"]
+        ]
+      },
+      "examples": [
+        { "en": "My birthday is ==on May 3rd== (May third).", "es": "Mi cumpleaños es el 3 de mayo." },
+        { "en": "Mexico's Independence Day is ==on September 16th==.", "es": "El Día de la Independencia es el 16 de septiembre." }
+      ],
+      "tip": "Preposiciones: **on** + día o fecha (*on Friday, on May 3rd*), **in** + mes o año (*in May, in 2027*).",
+      "common_error": { "wrong": "~~In~~ my birthday / ~~on~~ December", "right": "==On== my birthday / ==in== December" }
+    },
+    {
+      "type": "grammar",
+      "title": "Futuro con be going to",
+      "explain": "Para **planes** que ya decidiste: **am / is / are + going to + verbo**.",
+      "formula": ["+ I'm ==going to have== a party.", "– We ==aren't going to travel== this year.", "? ==Are you going to== cook? Yes, I am. / No, I'm not.", "Wh- ==What are you going to do== on Saturday?"],
+      "examples": [
+        { "en": "On my birthday ==I'm going to go out== to dinner.", "es": "En mi cumpleaños voy a salir a cenar." },
+        { "en": "My parents ==are going to visit== us ==in December==.", "es": "Mis papás nos van a visitar en diciembre." },
+        { "en": "==Is== she ==going to== bring a present? Yes, ==she is==.", "es": "¿Va a traer un regalo? Sí." }
+      ],
+      "tip": "Al hablar rápido *going to* suena **“gonna”**: *I'm gonna call you.* Se dice así, pero en exámenes escríbelo completo.",
+      "common_error": { "wrong": "I ~~going to~~ travel.", "right": "I=='m going to== travel. (falta *am*)" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "0_-8yPyCDHI", "title": "GOING TO future tense in English", "channel": "Francisco Ochoa Inglés Fácil", "duration": "9:19" },
+        { "youtube": "TIRR-U2FPeg", "title": "Números ordinales y cardinales en inglés", "channel": "Inglés con el Güero", "duration": "15:49" },
+        { "youtube": "mewbwwwmMik", "title": "Cómo decir la fecha en inglés", "channel": "Inglés Paso a Paso con Lucie", "duration": "9:36" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-7b" },
+    {
+      "type": "speaking",
+      "title": "Planes para tu cumpleaños o el fin de semana",
+      "dialog": [
+        { "who": "A", "en": "==When's your birthday?==", "es": "¿Cuándo es tu cumpleaños?" },
+        { "who": "B", "en": "It's ==on July 21st==.", "es": "Es el 21 de julio." },
+        { "who": "A", "en": "==What are you going to do?==", "es": "¿Qué vas a hacer?" },
+        { "who": "B", "en": "==I'm going to have== a small party at home. ==Are you going to come?==", "es": "Voy a hacer una fiesta pequeña en casa. ¿Vas a venir?" },
+        { "who": "A", "en": "Of course! ==I'm going to bake== a cake.", "es": "¡Claro! Voy a hornear un pastel." }
+      ],
+      "items": ["My birthday is on ==…==.", "This weekend I'm going to ==…== and ==…==.", "I'm not going to ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "going to-future: uso y ejemplos", "url": "https://www.englisch-hilfen.de/en/grammar/going_to.htm" },
+        { "title": "Months, days of the week", "url": "https://www.englisch-hilfen.de/en/words/calendar1.htm" },
+        { "title": "Date: British and American English", "url": "https://www.englisch-hilfen.de/en/words/date.htm" },
+        { "title": "Be going to (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/be-going-to" }
+      ]
+    }
+  ]
+}

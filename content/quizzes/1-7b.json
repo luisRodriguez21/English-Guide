@@ -1,0 +1,16 @@
+{
+  "id": "1-7b",
+  "title": "Fechas y going to",
+  "book": 1,
+  "section": "7B",
+  "questions": [
+    { "type": "choice", "prompt": "Christmas is ___ December 25th.", "options": ["in", "on", "at"], "answer": 1, "why": "Fecha exacta: **on**." },
+    { "type": "choice", "prompt": "My birthday is ___ August.", "options": ["in", "on", "at"], "answer": 0, "why": "Mes solo: **in**." },
+    { "type": "choice", "prompt": "22 → ___", "options": ["twenty-twoth", "twenty-second", "twenty-two"], "answer": 1, "why": "Termina en 2 → **second**: twenty-second (22nd)." },
+    { "type": "choice", "prompt": "We ___ have a party on Saturday.", "options": ["going to", "are going to", "are go to"], "answer": 1, "why": "Falta el *be*: **are going to**." },
+    { "type": "choice", "prompt": "___ she going to travel in July?", "options": ["Is", "Does", "Are"], "answer": 0, "why": "*She* → **Is she going to…?**" },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["See you on monday.", "See you on Monday.", "See you in Monday."], "answer": 1, "why": "Día con mayúscula y con **on**: *on Monday*." },
+    { "type": "input", "prompt": "Escribe el ordinal: 3 = ___", "answer": "third", "accept": ["3rd"], "why": "3 → **third** (3rd)." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "are", "you", "going", "to", "do", "tonight"], "answer": "What are you going to do tonight", "why": "Wh- + **are you going to** + verbo." }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1-11b",
+  "title": "Familia y cuantificadores",
+  "book": 1,
+  "section": "11B",
+  "questions": [
+    { "type": "choice", "prompt": "My sister's son is my ___.", "options": ["niece", "nephew", "cousin"], "answer": 1, "why": "Hijo de tu hermana: **nephew** (sobrino)." },
+    { "type": "choice", "prompt": "My husband's mother is my ___.", "options": ["stepmother", "mother-in-law", "aunt"], "answer": 1, "why": "Suegra = **mother-in-law**." },
+    { "type": "choice", "prompt": "No one in my family ___ meat.", "options": ["eat", "eats", "doesn't eat"], "answer": 1, "why": "*No one* va con verbo afirmativo en singular: **eats**." },
+    { "type": "choice", "prompt": "___ my friends have pets. (75 %)", "options": ["All of", "Most of", "No one of"], "answer": 1, "why": "La mayoría: **Most of**." },
+    { "type": "choice", "prompt": "My brother ___ in Spain this year.", "options": ["lives", "is living", "live"], "answer": 1, "why": "Algo temporal de estos días: **is living**." },
+    { "type": "choice", "prompt": "Is your mom working these days? — No, ___.", "options": ["she doesn't", "she isn't", "she not"], "answer": 1, "why": "Respuesta corta con *is*: **No, she isn't.**" },
+    { "type": "input", "prompt": "Completa: ___ one in my class speaks Japanese. (nadie)", "answer": "No", "why": "Nadie = **No one**." }
+  ]
+}

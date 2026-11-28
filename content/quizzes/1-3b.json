@@ -1,0 +1,15 @@
+{
+  "id": "1-3b",
+  "title": "Nacionalidades y preguntas con be",
+  "book": 1,
+  "section": "3B",
+  "questions": [
+    { "type": "choice", "prompt": "Frida Kahlo is ___.", "options": ["mexican", "Mexican", "Mexico"], "answer": 1, "why": "Las nacionalidades van con **mayúscula**: **Mexican**." },
+    { "type": "choice", "prompt": "Pelé is from Brazil. He's ___.", "options": ["Brazil", "Brazilian", "Brazilish"], "answer": 1, "why": "Brazil → **Brazilian**." },
+    { "type": "choice", "prompt": "My sisters are very ___.", "options": ["tall", "talls", "the tall"], "answer": 0, "why": "Los adjetivos no cambian en plural: **tall**." },
+    { "type": "choice", "prompt": "___ your parents from Monterrey?", "options": ["Is", "Are", "Do"], "answer": 1, "why": "*Your parents* = they → **Are**." },
+    { "type": "choice", "prompt": "What's your boss like? — ___", "options": ["She's 1.70 m.", "She's serious but kind.", "She likes coffee."], "answer": 1, "why": "*What's she like?* pregunta por la **personalidad**." },
+    { "type": "input", "prompt": "Niega: He is shy. → He ___ shy.", "answer": "isn't", "accept": ["is not"], "why": "Negativo de *is*: **isn't** (is not)." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Where", "is", "your", "teacher", "from"], "answer": "Where is your teacher from", "why": "Wh- + be + sujeto + **from** al final." }
+  ]
+}

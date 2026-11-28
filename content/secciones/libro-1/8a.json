@@ -1,0 +1,100 @@
+{
+  "book": 1,
+  "section": "8A",
+  "title": "El cuerpo, la salud e imperativos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Partes del cuerpo",
+      "words": [
+        { "en": "head", "es": "cabeza", "img": "🗣️" },
+        { "en": "eye", "es": "ojo", "img": "👁️" },
+        { "en": "ear", "es": "oreja, oído", "img": "👂" },
+        { "en": "nose", "es": "nariz", "img": "👃" },
+        { "en": "mouth", "es": "boca", "img": "👄" },
+        { "en": "tooth (teeth)", "dict": "tooth", "es": "diente (dientes)", "img": "🦷" },
+        { "en": "arm", "es": "brazo", "img": "💪" },
+        { "en": "hand", "es": "mano", "img": "✋" },
+        { "en": "leg", "es": "pierna", "img": "🦵" },
+        { "en": "foot (feet)", "dict": "foot", "es": "pie (pies)", "img": "🦶" },
+        { "en": "back", "es": "espalda", "img": "🧍" },
+        { "en": "stomach", "es": "estómago", "img": "🫃" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Malestares y remedios",
+      "dictionary": false,
+      "words": [
+        { "en": "a headache", "es": "dolor de cabeza", "img": "🤕" },
+        { "en": "a stomachache", "es": "dolor de estómago", "img": "🤢" },
+        { "en": "a backache", "es": "dolor de espalda", "img": "🧍" },
+        { "en": "a sore throat", "es": "dolor de garganta", "img": "😷" },
+        { "en": "a cold", "es": "un resfriado", "img": "🤧" },
+        { "en": "a fever", "es": "fiebre", "img": "🤒" },
+        { "en": "a cough", "es": "tos", "img": "😮‍💨" },
+        { "en": "take a pill", "es": "tomar una pastilla", "img": "💊" },
+        { "en": "drink tea with honey", "es": "tomar té con miel", "img": "🍯" },
+        { "en": "see a doctor", "es": "ir al doctor", "img": "🩺" },
+        { "en": "get some rest", "es": "descansar", "img": "🛌" },
+        { "en": "put ice on it", "es": "ponerle hielo", "img": "🧊" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Adjetivos de cómo te sientes",
+      "words": [
+        { "en": "tired", "es": "cansado/a", "img": "🥱" },
+        { "en": "sick", "es": "enfermo/a", "img": "🤒" },
+        { "en": "happy", "es": "feliz", "img": "😄" },
+        { "en": "sad", "es": "triste", "img": "😢" },
+        { "en": "nervous", "es": "nervioso/a", "img": "😬" },
+        { "en": "stressed", "es": "estresado/a", "img": "😫" },
+        { "en": "bored", "es": "aburrido/a", "img": "😑" },
+        { "en": "hungry", "es": "con hambre", "img": "😋" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Imperativos: dar instrucciones y consejos",
+      "explain": "Para decirle a alguien qué hacer: el verbo **solo, al principio**, sin sujeto. Para decir qué **no** hacer: **Don't** + verbo. Agrega *please* para sonar amable.",
+      "formula": ["verbo + … → ==Take== this medicine. ==Drink== a lot of water.", "Don't + verbo → ==Don't go== to work today. ==Don't eat== spicy food.", "Please + verbo → ==Please sit== down."],
+      "examples": [
+        { "en": "I have a headache. — ==Take== an aspirin and ==get== some rest.", "es": "Tengo dolor de cabeza. Tómate una aspirina y descansa." },
+        { "en": "My back hurts. — ==Don't lift== heavy things.", "es": "Me duele la espalda. No cargues cosas pesadas." },
+        { "en": "==Be== careful! ==Don't be== nervous.", "es": "¡Ten cuidado! No te pongas nervioso." }
+      ],
+      "tip": "Para decir qué te duele: **I have a headache** o **My ___ hurts / My ___ hurt** (si es plural): *My feet hurt.*",
+      "common_error": { "wrong": "~~No eat~~ that! / ~~You take~~ this pill.", "right": "==Don't eat== that! / ==Take== this pill." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "lu9FG_NlZ-M", "title": "Imperative in English explained easily", "channel": "Francisco Ochoa Inglés Fácil", "duration": "15:06" },
+        { "youtube": "hND3SEMeHdY", "title": "Enfermedades y síntomas en inglés (parte 1)", "channel": "Inglés Paso a Paso con Lucie", "duration": "10:35" },
+        { "youtube": "EnkYZDIP5wU", "title": "Las partes del cuerpo en inglés", "channel": "7MLS - Inglés", "duration": "5:50" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-8a" },
+    {
+      "type": "speaking",
+      "title": "En el doctor",
+      "dialog": [
+        { "who": "A", "en": "==What's the matter?==", "es": "¿Qué te pasa?" },
+        { "who": "B", "en": "I ==have a sore throat== and ==a fever==. I feel ==terrible==.", "es": "Me duele la garganta y tengo fiebre. Me siento fatal." },
+        { "who": "A", "en": "==Take== this medicine twice a day and ==drink== warm tea.", "es": "Toma esta medicina dos veces al día y toma té tibio." },
+        { "who": "B", "en": "Can I go to work?", "es": "¿Puedo ir a trabajar?" },
+        { "who": "A", "en": "No. ==Don't go== to work. ==Stay== home and ==get some rest==.", "es": "No. No vayas. Quédate en casa y descansa." }
+      ],
+      "items": ["I have ==a…==. — ==(consejo con imperativo)==.", "When I'm ==stressed==, I ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "The imperative in English", "url": "https://www.englisch-hilfen.de/en/grammar/imperativ.htm" },
+        { "title": "Feelings: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/gefuehle.htm" },
+        { "title": "Imperatives (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/imperatives" }
+      ]
+    }
+  ]
+}

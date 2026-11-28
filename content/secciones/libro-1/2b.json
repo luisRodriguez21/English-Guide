@@ -1,0 +1,96 @@
+{
+  "book": 1,
+  "section": "2B",
+  "title": "Saludos, presentaciones y these / those",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Saludar y despedirse",
+      "dictionary": false,
+      "words": [
+        { "en": "Hello / Hi", "es": "Hola (Hi es más informal)", "img": "👋" },
+        { "en": "Good morning", "es": "Buenos días (hasta mediodía)", "img": "🌅" },
+        { "en": "Good afternoon", "es": "Buenas tardes (12 a 6 pm)", "img": "🌤️" },
+        { "en": "Good evening", "es": "Buenas noches (al llegar)", "img": "🌆" },
+        { "en": "Good night", "es": "Buenas noches (al irte o dormir)", "img": "🌙" },
+        { "en": "How are you?", "es": "¿Cómo estás?", "img": "🙂" },
+        { "en": "Nice to meet you", "es": "Mucho gusto", "img": "🤝" },
+        { "en": "Goodbye / Bye", "es": "Adiós", "img": "🚶" },
+        { "en": "See you later", "es": "Nos vemos", "img": "⏰" },
+        { "en": "Have a nice day", "es": "Que tengas buen día", "img": "☀️" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Títulos de personas",
+      "dictionary": false,
+      "words": [
+        { "en": "Mr. (mister)", "es": "señor" },
+        { "en": "Mrs. (misses)", "es": "señora (casada)" },
+        { "en": "Ms. (miz)", "es": "señora / señorita (sin decir si está casada)" },
+        { "en": "Miss", "es": "señorita" },
+        { "en": "Dr.", "es": "doctor/a" }
+      ],
+      "intro": "Van con el **apellido**: *Mr. Smith*, *Ms. García*. Nunca con el nombre de pila (*~~Mr. John~~*)."
+    },
+    {
+      "type": "grammar",
+      "title": "this / that · these / those",
+      "explain": "Dos preguntas: ¿es **uno o varios**? ¿Está **cerca o lejos**? Con eso eliges la palabra.",
+      "table": {
+        "columns": ["", "Cerca", "Lejos"],
+        "rows": [
+          ["Uno (singular)", "==this== (este/esto)", "==that== (ese/aquel)"],
+          ["Varios (plural)", "==these== (estos)", "==those== (esos/aquellos)"]
+        ]
+      },
+      "examples": [
+        { "en": "==This== is my friend Carlos.", "es": "Este es mi amigo Carlos. (presentar a alguien)" },
+        { "en": "==Those== people are my classmates.", "es": "Aquellas personas son mis compañeros." },
+        { "en": "==These== shoes are new, but ==those== are old.", "es": "Estos zapatos son nuevos, pero esos son viejos." }
+      ],
+      "tip": "Para presentar a alguien se usa **This is…**, nunca *He is…*: **This is my sister, Ana.**",
+      "common_error": { "wrong": "~~This~~ are my parents.", "right": "==These== are my parents." }
+    },
+    {
+      "type": "grammar",
+      "title": "Números del 50 al 100",
+      "explain": "Igual que antes: decena + guion + unidad. El 100 es **one hundred** (o *a hundred*).",
+      "formula": ["50 fifty · 60 sixty · 70 seventy · 80 eighty · 90 ninety · 100 one hundred", "57 fifty-seven · 68 sixty-eight · 99 ninety-nine"],
+      "examples": [
+        { "en": "My grandma is ==eighty-two==.", "es": "Mi abuela tiene 82 años." },
+        { "en": "Room ==ninety-five==, please.", "es": "El cuarto 95, por favor." }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "fbVEFymdUtk", "title": "Saludos y despedidas en inglés más comunes con ejemplos", "channel": "English2Me", "duration": "8:06" },
+        { "youtube": "WlF05dBhZQs", "title": "Frases útiles: cómo presentarse en inglés", "channel": "Inglés con el Güero", "duration": "8:12" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-2b" },
+    {
+      "type": "speaking",
+      "title": "Preséntate y presenta a alguien",
+      "dialog": [
+        { "who": "A", "en": "Hi! I'm Daniel. ==What's your name?==", "es": "¡Hola! Soy Daniel. ¿Cómo te llamas?" },
+        { "who": "B", "en": "Hi, Daniel. I'm Sofía. ==Nice to meet you.==", "es": "Hola, Daniel. Soy Sofía. Mucho gusto." },
+        { "who": "A", "en": "==Nice to meet you, too.== ==This is== my friend, Mr. Lee.", "es": "Igualmente. Este es mi amigo, el señor Lee." },
+        { "who": "C", "en": "Hello, Sofía. ==How are you?==", "es": "Hola, Sofía. ¿Cómo estás?" },
+        { "who": "B", "en": "==Fine, thanks.== And you?", "es": "Bien, gracias. ¿Y usted?" },
+        { "who": "A", "en": "What's your phone number?", "es": "¿Cuál es tu número?" },
+        { "who": "B", "en": "It's ==555-0172==. ==See you later!==", "es": "Es 555-0172. ¡Nos vemos!" }
+      ],
+      "items": ["Hi, I'm ==…==. Nice to meet you.", "This is my friend ==…==. He / She is ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Phrases – Meeting people", "url": "https://www.englisch-hilfen.de/en/words/meeting.htm" },
+        { "title": "this, that, these, those", "url": "https://www.englisch-hilfen.de/en/grammar/this_that.htm" },
+        { "title": "This, that, these, those (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/this-that-these-those" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1-13a",
+  "title": "How much / how many e in, on, at",
+  "book": 1,
+  "section": "13A",
+  "questions": [
+    { "type": "choice", "prompt": "How ___ supermarkets are there?", "options": ["much", "many"], "answer": 1, "why": "*Supermarkets* es plural contable: **many**." },
+    { "type": "choice", "prompt": "How ___ noise is there at night?", "options": ["much", "many"], "answer": 0, "why": "*Noise* es incontable: **much**." },
+    { "type": "choice", "prompt": "I live ___ Guadalajara.", "options": ["in", "on", "at"], "answer": 0, "why": "Ciudad: **in**." },
+    { "type": "choice", "prompt": "The bakery is ___ Juárez Avenue.", "options": ["in", "on", "at"], "answer": 1, "why": "Nombre de la calle: **on**." },
+    { "type": "choice", "prompt": "She lives ___ 14 Morelos Street.", "options": ["in", "on", "at"], "answer": 2, "why": "Dirección con número: **at**." },
+    { "type": "choice", "prompt": "Is there a gym near here? — Yes, there's ___ next to the bank.", "options": ["it", "one", "any"], "answer": 1, "why": "Para no repetir *a gym*: **one**." },
+    { "type": "input", "prompt": "Completa: Are there any cafés? — No, there aren't ___.", "answer": "any", "why": "Negativo plural: **any**." }
+  ]
+}

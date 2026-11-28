@@ -1,0 +1,15 @@
+{
+  "id": "1-2b",
+  "title": "Saludos, these y those",
+  "book": 1,
+  "section": "2B",
+  "questions": [
+    { "type": "choice", "prompt": "Son las 9 de la mañana y llegas a la oficina: “___, everyone!”", "options": ["Good night", "Good morning", "Goodbye"], "answer": 1, "why": "Hasta mediodía: **Good morning**. *Good night* es solo para despedirte en la noche." },
+    { "type": "choice", "prompt": "Nice to meet you. — ___", "options": ["Nice to meet you, too.", "Fine, thanks.", "See you later."], "answer": 0, "why": "La respuesta natural es **Nice to meet you, too.**" },
+    { "type": "choice", "prompt": "Look at ___ birds in that tree!", "options": ["this", "these", "those"], "answer": 2, "why": "Varios y lejos (en ese árbol): **those**." },
+    { "type": "choice", "prompt": "___ is my brother, Pablo.", "options": ["This", "These", "He"], "answer": 0, "why": "Para presentar a alguien: **This is…**" },
+    { "type": "choice", "prompt": "Este es el señor Brown, tu nuevo profesor: “This is ___.”", "options": ["Mr. Brown", "Mr. David", "Mister David Brown"], "answer": 0, "why": "Los títulos van con el **apellido**: **Mr. Brown**." },
+    { "type": "input", "prompt": "Escribe el número: 70 = ___", "answer": "seventy", "why": "70 = **seventy**." },
+    { "type": "order", "prompt": "Ordena la oración.", "words": ["These", "are", "my", "new", "classmates"], "answer": "These are my new classmates", "why": "Plural y cerca: **These are…**" }
+  ]
+}

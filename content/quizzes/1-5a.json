@@ -1,0 +1,16 @@
+{
+  "id": "1-5a",
+  "title": "Presente simple: rutinas",
+  "book": 1,
+  "section": "5A",
+  "questions": [
+    { "type": "choice", "prompt": "My brother ___ in a bank.", "options": ["work", "works", "working"], "answer": 1, "why": "*My brother* = he → **works**." },
+    { "type": "choice", "prompt": "She ___ English on Saturdays.", "options": ["studys", "studies", "study"], "answer": 1, "why": "Consonante + y → **ies**: studies." },
+    { "type": "choice", "prompt": "___ your parents live in Mexico City?", "options": ["Do", "Does", "Are"], "answer": 0, "why": "*Your parents* = they → **Do**." },
+    { "type": "choice", "prompt": "Does he ___ coffee?", "options": ["drinks", "drink", "drinking"], "answer": 1, "why": "Con *does* el verbo va sin -s: **drink**." },
+    { "type": "choice", "prompt": "My grandma ___ watch TV at night.", "options": ["don't", "doesn't", "isn't"], "answer": 1, "why": "He/she → **doesn't** + verbo base." },
+    { "type": "choice", "prompt": "Shakira ___ two sons.", "options": ["have", "has", "haves"], "answer": 1, "why": "*have* es irregular: she **has**." },
+    { "type": "input", "prompt": "Completa: He ___ (watch) the news every morning.", "answer": "watches", "why": "Termina en *ch* → **watches**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "time", "does", "your", "class", "start"], "answer": "What time does your class start", "why": "Wh- + **does** + sujeto + verbo base." }
+  ]
+}

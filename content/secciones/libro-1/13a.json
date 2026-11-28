@@ -1,0 +1,91 @@
+{
+  "book": 1,
+  "section": "13A",
+  "title": "Tu colonia: how much / how many, in / on / at",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "En el vecindario",
+      "words": [
+        { "en": "neighborhood", "es": "colonia, barrio", "img": "🏘️" },
+        { "en": "street", "es": "calle", "img": "🛣️" },
+        { "en": "block", "es": "cuadra", "img": "🧱" },
+        { "en": "corner", "es": "esquina", "img": "↪️" },
+        { "en": "traffic light", "es": "semáforo", "img": "🚦" },
+        { "en": "sidewalk", "es": "banqueta", "img": "🚶" },
+        { "en": "market", "es": "mercado", "img": "🧺" },
+        { "en": "laundromat", "es": "lavandería", "img": "🧺" },
+        { "en": "hair salon", "es": "estética", "img": "💇" },
+        { "en": "playground", "es": "juegos infantiles", "img": "🛝" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "there is / are con some, any y one",
+      "explain": "Repaso con dos detalles nuevos: para no repetir la cosa se usa **one** (singular) o **some / any** (plural).",
+      "examples": [
+        { "en": "Is there a bank near here? — Yes, there's ==one== on the corner.", "es": "¿Hay un banco cerca? Sí, hay uno en la esquina." },
+        { "en": "Are there any cafés? — Yes, there are ==some== on 5th Street.", "es": "¿Hay cafés? Sí, hay algunos en la calle 5." },
+        { "en": "Are there any parks? — No, there aren't ==any==.", "es": "¿Hay parques? No, no hay ninguno." }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "How many o how much",
+      "explain": "**How many** + plural contable (cosas que se cuentan). **How much** + incontable (o precio).",
+      "table": {
+        "columns": ["How many + plural", "How much + incontable"],
+        "rows": [
+          ["==How many== parks are there?", "==How much== traffic is there?"],
+          ["==How many== people live in your house?", "==How much== noise is there at night?"],
+          ["==How many== stores are on your street?", "==How much== is the rent? (precio)"]
+        ]
+      },
+      "tip": "Respuestas: *a lot (of)*, *a few* (contable), *a little* (incontable), *not many / not much*, *none*.",
+      "common_error": { "wrong": "How ~~much~~ cars do you have?", "right": "How ==many== cars do you have?" }
+    },
+    {
+      "type": "grammar",
+      "title": "in, on, at para lugares",
+      "table": {
+        "columns": ["Preposición", "Con…", "Ejemplo"],
+        "rows": [
+          ["==in==", "ciudad, colonia, país, espacio cerrado", "I live ==in== Coyoacán. / ==in== the kitchen"],
+          ["==on==", "nombre de la calle, piso", "The café is ==on== Insurgentes. / ==on== the 3rd floor"],
+          ["==at==", "dirección exacta con número, lugares puntuales", "I live ==at== 25 Hidalgo Street. / ==at== the bus stop"]
+        ]
+      },
+      "tip": "Piensa en un embudo: **in** = área grande, **on** = la calle, **at** = el punto exacto."
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "WcXgZvTUQ9M", "title": "How much vs. how many en inglés", "channel": "Francisco Ochoa Inglés Fácil", "duration": "13:31" },
+        { "youtube": "0zty7Tn-i7c", "title": "Preposiciones en inglés: in, on, at", "channel": "Inglés con el Güero", "duration": "12:09" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-13a" },
+    {
+      "type": "speaking",
+      "title": "Describe tu colonia",
+      "dialog": [
+        { "who": "A", "en": "==Where do you live?==", "es": "¿Dónde vives?" },
+        { "who": "B", "en": "I live ==in== Narvarte, ==on== Eugenia Street.", "es": "Vivo en la Narvarte, en la calle Eugenia." },
+        { "who": "A", "en": "==Are there any== good restaurants?", "es": "¿Hay buenos restaurantes?" },
+        { "who": "B", "en": "Yes, there are ==a lot==. And there's ==a big market== ==on the corner==.", "es": "Sí, muchos. Y hay un mercado grande en la esquina." },
+        { "who": "A", "en": "==How much== traffic is there?", "es": "¿Cuánto tráfico hay?" },
+        { "who": "B", "en": "==Too much==! But it's a great neighborhood.", "es": "¡Demasiado! Pero es una gran colonia." }
+      ],
+      "items": ["I live in ==…==, on ==…== Street.", "In my neighborhood there are ==a lot of / some / no== ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "much, many", "url": "https://www.englisch-hilfen.de/en/grammar/much_many.htm" },
+        { "title": "Prepositions in, at, on (place)", "url": "https://www.englisch-hilfen.de/en/grammar/preposition_in_at_on.htm" },
+        { "title": "At, in, on: place (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/at-in-on-place" },
+        { "title": "Much, many, a lot of (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1-3a",
+  "title": "Números grandes y preguntas con be",
+  "book": 1,
+  "section": "3A",
+  "questions": [
+    { "type": "choice", "prompt": "The laptop is ___ dollars. (900)", "options": ["nine hundreds", "nine hundred", "nine hundred of"], "answer": 1, "why": "*hundred* no lleva *s* después de un número: **nine hundred**." },
+    { "type": "choice", "prompt": "1,500 se lee…", "options": ["one point five hundred", "one thousand five hundred", "fifteen thousand"], "answer": 1, "why": "En inglés la coma separa los miles: **one thousand five hundred** (o *fifteen hundred*)." },
+    { "type": "choice", "prompt": "___ is your teacher? — Ms. Rivera.", "options": ["What", "Who", "Where"], "answer": 1, "why": "Preguntas por una persona: **Who**." },
+    { "type": "choice", "prompt": "___ are my glasses? — On your head!", "options": ["Where", "What", "How"], "answer": 0, "why": "Lugar: **Where**." },
+    { "type": "choice", "prompt": "Is this your umbrella? No, ___.", "options": ["it isn't", "it's not my", "isn't"], "answer": 0, "why": "Respuesta corta negativa: **No, it isn't.**" },
+    { "type": "choice", "prompt": "___ much is this backpack?", "options": ["What", "How", "Who"], "answer": 1, "why": "Para precios: **How much**." },
+    { "type": "input", "prompt": "Completa: Where ___ my keys?", "answer": "are", "why": "*My keys* es plural → **are**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["How", "old", "is", "your", "brother"], "answer": "How old is your brother", "why": "Wh- + **be** + sujeto: **How old is your brother?**" }
+  ]
+}

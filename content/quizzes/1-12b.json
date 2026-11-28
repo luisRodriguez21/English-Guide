@@ -1,0 +1,14 @@
+{
+  "id": "1-12b",
+  "title": "Vacaciones en pasado",
+  "book": 1,
+  "section": "12B",
+  "questions": [
+    { "type": "choice", "prompt": "Where ___ you go last summer?", "options": ["were", "did", "do"], "answer": 1, "why": "Verbo *go* en pasado → **did** + base." },
+    { "type": "choice", "prompt": "How ___ the food? — Delicious!", "options": ["did", "was", "were"], "answer": 1, "why": "Con *be*: **How was…?**" },
+    { "type": "choice", "prompt": "We traveled ___ plane.", "options": ["in", "on", "by"], "answer": 2, "why": "Medio de transporte: **by** plane." },
+    { "type": "choice", "prompt": "I stayed in Lima ___ five days.", "options": ["for", "during", "since"], "answer": 0, "why": "Duración: **for** + tiempo." },
+    { "type": "choice", "prompt": "Did you take a lot of photos? — Yes, ___.", "options": ["I took", "I did", "I was"], "answer": 1, "why": "Respuesta corta: **Yes, I did.**" },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Who", "did", "you", "travel", "with"], "answer": "Who did you travel with", "why": "Wh- + **did** + sujeto + verbo + *with* al final." }
+  ]
+}

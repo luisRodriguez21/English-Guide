@@ -1,0 +1,84 @@
+{
+  "book": 1,
+  "section": "8B",
+  "title": "La ciudad: preposiciones y direcciones",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Lugares de la ciudad",
+      "words": [
+        { "en": "supermarket", "es": "supermercado", "img": "🛒" },
+        { "en": "drugstore", "es": "farmacia", "img": "💊" },
+        { "en": "bakery", "es": "panadería", "img": "🥐" },
+        { "en": "gas station", "es": "gasolinera", "img": "⛽" },
+        { "en": "movie theater", "es": "cine", "img": "🎬" },
+        { "en": "museum", "es": "museo", "img": "🏛️" },
+        { "en": "library", "es": "biblioteca", "img": "📚" },
+        { "en": "bus stop", "es": "parada de camión", "img": "🚏" },
+        { "en": "subway station", "es": "estación de metro", "img": "🚇" },
+        { "en": "gym", "es": "gimnasio", "img": "🏋️" },
+        { "en": "mall", "es": "centro comercial", "img": "🛍️" },
+        { "en": "coffee shop", "es": "cafetería", "img": "☕" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Preposiciones de lugar",
+      "explain": "Dicen **dónde está** algo respecto a otra cosa.",
+      "table": {
+        "columns": ["Preposición", "Significa", "Ejemplo"],
+        "rows": [
+          ["==next to==", "al lado de", "The bank is next to the bakery."],
+          ["==across from==", "enfrente de (cruzando la calle)", "The gym is across from the park."],
+          ["==between==", "entre (dos cosas)", "The café is between the bank and the library."],
+          ["==on the corner of==", "en la esquina de", "It's on the corner of Juárez and 5th Street."],
+          ["==near==", "cerca de", "Is there a drugstore near here?"],
+          ["==behind==", "detrás de", "The parking lot is behind the mall."],
+          ["==in front of==", "delante de (del mismo lado)", "I'm in front of the museum."],
+          ["==on== + calle", "en (la calle)", "The library is on Morelos Street."]
+        ]
+      },
+      "tip": "*Across from* = del otro lado de la calle. *In front of* = justo delante, del mismo lado.",
+      "common_error": { "wrong": "The bank is ~~in~~ Morelos Street.", "right": "The bank is ==on== Morelos Street." }
+    },
+    {
+      "type": "grammar",
+      "title": "Dar direcciones con imperativos",
+      "explain": "Para guiar a alguien se usan **imperativos**: el verbo solo, al principio.",
+      "formula": ["==Go straight== (ahead) for two blocks.", "==Turn left / right== on Hidalgo Street.", "==Walk past== the church.", "==Cross== the street.", "It's ==on your left / right==."],
+      "examples": [
+        { "en": "Excuse me, ==how do I get to== the museum?", "es": "Disculpe, ¿cómo llego al museo?" },
+        { "en": "==Go straight== for two blocks and ==turn right==. It's ==on your left==, ==across from== the park.", "es": "Siga derecho dos cuadras y dé vuelta a la derecha. Está a su izquierda, enfrente del parque." }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "7SXVXDulbyo", "title": "Cómo dar direcciones en inglés", "channel": "Alejo Lopera Inglés", "duration": "5:56" },
+        { "youtube": "_Lh9hIG8-AM", "title": "Prepositions of place: explicación fácil", "channel": "Mr. Rivera", "duration": "15:22" },
+        { "youtube": "flIZQs6wiIE", "title": "Conversaciones en inglés: cómo pedir y dar direcciones", "channel": "Inglés con el Güero", "duration": "13:39" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-8b" },
+    {
+      "type": "speaking",
+      "title": "Pedir y dar direcciones",
+      "dialog": [
+        { "who": "A", "en": "Excuse me. ==Is there a drugstore near here?==", "es": "Disculpe, ¿hay una farmacia por aquí?" },
+        { "who": "B", "en": "Yes, there's one ==on Reforma Avenue==.", "es": "Sí, hay una en Avenida Reforma." },
+        { "who": "A", "en": "==How do I get there?==", "es": "¿Cómo llego?" },
+        { "who": "B", "en": "==Go straight== for one block and ==turn left==. It's ==next to== the bank.", "es": "Siga una cuadra y dé vuelta a la izquierda. Está junto al banco." },
+        { "who": "A", "en": "Thank you so much!", "es": "¡Muchas gracias!" }
+      ],
+      "items": ["My house is ==near / next to / across from== ==…==.", "To get to my favorite ==…==, go ==…== and turn ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Asking the way: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/asking_the_way_vocabulary.htm" },
+        { "title": "Asking the way: frases útiles", "url": "https://www.englisch-hilfen.de/en/words/asking_the_way_questions.htm" },
+        { "title": "Prepositions of place and direction", "url": "https://www.englisch-hilfen.de/en/grammar/prepositions_place.htm" }
+      ]
+    }
+  ]
+}

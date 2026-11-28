@@ -1,0 +1,89 @@
+{
+  "book": 1,
+  "section": "10A",
+  "title": "Invitaciones y pronombres objeto",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Pronombres sujeto y objeto",
+      "explain": "El **sujeto** hace la acción y va **antes** del verbo. El **objeto** recibe la acción y va **después** del verbo o de una preposición (*with, for, to*).",
+      "table": {
+        "columns": ["Sujeto", "Objeto", "Ejemplo"],
+        "rows": [
+          ["I", "==me==", "Call ==me== later."],
+          ["you", "==you==", "I'll see ==you== tomorrow."],
+          ["he", "==him==", "I like ==him==."],
+          ["she", "==her==", "Come with ==her==."],
+          ["it", "==it==", "I love ==it==!"],
+          ["we", "==us==", "Do you want to come with ==us==?"],
+          ["they", "==them==", "This gift is for ==them==."]
+        ]
+      },
+      "examples": [
+        { "en": "==She== loves ==him==, but ==he== doesn't love ==her==.", "es": "Ella lo ama, pero él no la ama." },
+        { "en": "Bad Bunny has a new song. Do you like ==it==?", "es": "Bad Bunny tiene una canción nueva. ¿Te gusta?" }
+      ],
+      "common_error": { "wrong": "Do you want to come with ~~we~~?", "right": "Do you want to come with ==us==?" }
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con preposición: dónde está alguien",
+      "explain": "Para decir dónde está alguien se usan frases fijas con preposición.",
+      "table": {
+        "columns": ["Frase", "Significa"],
+        "rows": [
+          ["==at== home / ==at== work / ==at== school", "en casa / en el trabajo / en la escuela"],
+          ["==at== the doctor's / ==at== a party", "en el doctor / en una fiesta"],
+          ["==in== class / ==in== bed / ==in== the car", "en clase / en la cama / en el coche"],
+          ["==on== vacation / ==on== the phone / ==on== the bus", "de vacaciones / al teléfono / en el camión"],
+          ["==downtown== / ==out of town==", "en el centro / fuera de la ciudad"]
+        ]
+      },
+      "examples": [
+        { "en": "Where's Ana? — She's ==at work==. And Paco is ==on vacation==.", "es": "¿Dónde está Ana? En el trabajo. Y Paco está de vacaciones." }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Invitar, aceptar y rechazar",
+      "explain": "**Do you want to…?** es informal (amigos). **Would you like to…?** es más amable (cualquier persona). Las dos van seguidas de **to + verbo**.",
+      "formula": ["Invitar: ==Do you want to== see a movie? / ==Would you like to== have dinner?", "Aceptar: Sure! / I'd love to. / Sounds great!", "Rechazar: ==I'm sorry, I can't.== I have to work. / ==I'd like to, but== I'm busy."],
+      "examples": [
+        { "en": "==Would you like to== come to my party on Friday?", "es": "¿Te gustaría venir a mi fiesta el viernes?" },
+        { "en": "==I'd love to==! What time?", "es": "¡Me encantaría! ¿A qué hora?" },
+        { "en": "==I'm sorry, I can't.== I ==have to== study.", "es": "Lo siento, no puedo. Tengo que estudiar." }
+      ],
+      "tip": "Verbos que van seguidos de **to + verbo**: *want to, like to, need to, have to, would like to*. **I'd like** = *I would like* (me gustaría).",
+      "common_error": { "wrong": "Do you want ~~go~~ to the park?", "right": "Do you want ==to go== to the park?" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "ofGCW3GPsk0", "title": "Pronombres objeto en inglés explicados fácil", "channel": "Francisco Ochoa Inglés Fácil", "duration": "5:55" },
+        { "youtube": "xAIo-eyzwOc", "title": "Cómo hacer, aceptar y rechazar invitaciones en inglés", "channel": "Spikinglish Academy", "duration": "8:18" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-10a" },
+    {
+      "type": "speaking",
+      "title": "Invitar por teléfono",
+      "dialog": [
+        { "who": "A", "en": "Hi, Marco! ==Do you want to== see the new Marvel movie tonight?", "es": "¡Hola, Marco! ¿Quieres ver la nueva película de Marvel hoy?" },
+        { "who": "B", "en": "==I'd like to, but== I'm ==at work== until 9.", "es": "Me gustaría, pero estoy en el trabajo hasta las 9." },
+        { "who": "A", "en": "OK. ==Would you like to== go on Saturday?", "es": "Ok. ¿Te gustaría ir el sábado?" },
+        { "who": "B", "en": "==Sure!== Can my sister come with ==us==?", "es": "¡Claro! ¿Puede venir mi hermana con nosotros?" },
+        { "who": "A", "en": "Of course. Tell ==her== the movie is at 7.", "es": "Claro. Dile que la película es a las 7." }
+      ],
+      "items": ["Would you like to ==…== on ==…==?", "I'm sorry, I can't. I have to ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Personal pronouns (subject and object)", "url": "https://www.englisch-hilfen.de/en/grammar/pronomen.htm" },
+        { "title": "Infinitive with to", "url": "https://www.englisch-hilfen.de/en/grammar/infinitiv_to.htm" },
+        { "title": "Invitations (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/invitations" },
+        { "title": "Object pronouns (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/object-pronouns" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "book": 1,
+  "section": "7A",
+  "title": "Deportes, habilidades y can",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Deportes",
+      "words": [
+        { "en": "soccer", "es": "fútbol", "img": "⚽" },
+        { "en": "basketball", "es": "básquetbol", "img": "🏀" },
+        { "en": "baseball", "es": "béisbol", "img": "⚾" },
+        { "en": "tennis", "es": "tenis", "img": "🎾" },
+        { "en": "volleyball", "es": "voleibol", "img": "🏐" },
+        { "en": "swimming", "es": "natación", "img": "🏊" },
+        { "en": "cycling", "es": "ciclismo", "img": "🚴" },
+        { "en": "running", "es": "correr", "img": "🏃" },
+        { "en": "boxing", "es": "box", "img": "🥊" },
+        { "en": "yoga", "es": "yoga", "img": "🧘" },
+        { "en": "karate", "es": "karate", "img": "🥋" },
+        { "en": "skiing", "es": "esquí", "img": "⛷️" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "play, go o do + deporte",
+      "explain": "En inglés no se dice “hacer deporte” igual para todo. Depende del tipo:",
+      "table": {
+        "columns": ["Verbo", "Con…", "Ejemplos"],
+        "rows": [
+          ["==play==", "deportes con pelota y en equipo", "play soccer, play tennis, play basketball"],
+          ["==go==", "actividades que terminan en -ing", "go swimming, go running, go cycling"],
+          ["==do==", "artes marciales y ejercicio individual", "do yoga, do karate, do exercise"]
+        ]
+      },
+      "common_error": { "wrong": "I ~~practice~~ soccer on Sundays.", "right": "I ==play== soccer on Sundays." }
+    },
+    {
+      "type": "grammar",
+      "title": "can / can't: habilidades",
+      "explain": "**can** = poder / saber hacer algo. Es igual para todas las personas (sin *-s*) y va seguido del verbo **sin to**.",
+      "formula": ["sujeto + can + verbo → She ==can swim==.", "sujeto + can't + verbo → I ==can't ski==.", "Can + sujeto + verbo? → ==Can you cook==? Yes, I ==can==. / No, I ==can't==.", "Wh- + can + sujeto + verbo? → ==What can you do==?"],
+      "examples": [
+        { "en": "Lionel Messi ==can== play soccer really well.", "es": "Messi juega fútbol muy bien." },
+        { "en": "My grandpa ==can't== use a smartphone.", "es": "Mi abuelo no sabe usar un smartphone." },
+        { "en": "==Can== you ==speak== French? No, I ==can't==, but I ==can speak== English.", "es": "¿Hablas francés? No, pero hablo inglés." }
+      ],
+      "tip": "Pronunciación: en afirmativo **can** suena débil (/kən/) y el verbo se acentúa: *I kən SWIM*. **Can't** se dice fuerte y largo: *I CAN'T swim*.",
+      "common_error": { "wrong": "She ~~cans~~ dance. / I can ~~to~~ swim.", "right": "She ==can dance==. / I ==can swim==." }
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas: who, when, where, how often, what time",
+      "table": {
+        "columns": ["Pregunta", "Respuesta"],
+        "rows": [
+          ["==Who== do you play tennis with?", "With my brother."],
+          ["==When== do you go running?", "On weekends."],
+          ["==Where== does she do yoga?", "At a gym near her house."],
+          ["==How often== do you play soccer?", "Twice a week."],
+          ["==What time== does the game start?", "At 8:00."]
+        ]
+      },
+      "tip": "**How often** pide frecuencia (*every day, once a week*). **When** pide un momento (*on Monday, in the morning*)."
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "rB4GnEBoqKY", "title": "The modal verb CAN in English: its 4 uses explained", "channel": "Francisco Ochoa Inglés Fácil", "duration": "6:42" },
+        { "youtube": "q_TvpiuIGfg", "title": "Collocations with DO, PLAY, GO + sports or activities", "channel": "Alejo Lopera Inglés", "duration": "7:07" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-7a" },
+    {
+      "type": "speaking",
+      "title": "Tus deportes y lo que sabes hacer",
+      "dialog": [
+        { "who": "A", "en": "==Do you play== any sports?", "es": "¿Practicas algún deporte?" },
+        { "who": "B", "en": "Yes, I ==play volleyball== and I ==go swimming==.", "es": "Sí, juego voleibol y nado." },
+        { "who": "A", "en": "==How often== do you go swimming?", "es": "¿Qué tan seguido nadas?" },
+        { "who": "B", "en": "==Three times a week==. ==Can you swim==?", "es": "Tres veces por semana. ¿Sabes nadar?" },
+        { "who": "A", "en": "No, ==I can't==! But I ==can ride== a bike.", "es": "¡No! Pero sé andar en bici." }
+      ],
+      "items": ["I can ==…==, but I can't ==…==.", "I ==play / go / do== ==…== ==(frecuencia)==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "can: to be able to / to be allowed to", "url": "https://www.englisch-hilfen.de/en/grammar/can.htm" },
+        { "title": "Questions and answers with can", "url": "https://www.englisch-hilfen.de/en/grammar/questions_can.htm" },
+        { "title": "do, go, play: confusing words", "url": "https://www.englisch-hilfen.de/en/words/do_go_play.htm" },
+        { "title": "Sports: vocabulario con imágenes", "url": "https://www.englisch-hilfen.de/en/words/sports_pictures.htm" },
+        { "title": "Can (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/can" }
+      ]
+    }
+  ]
+}

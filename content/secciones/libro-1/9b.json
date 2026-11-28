@@ -1,0 +1,105 @@
+{
+  "book": 1,
+  "section": "9B",
+  "title": "Biografías: was / were y los años",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Para contar una vida",
+      "dictionary": false,
+      "words": [
+        { "en": "be born", "es": "nacer", "img": "👶" },
+        { "en": "grow up", "es": "crecer", "img": "🌱" },
+        { "en": "go to school", "es": "ir a la escuela", "img": "🏫" },
+        { "en": "graduate", "es": "graduarse", "img": "🎓" },
+        { "en": "get a job", "es": "conseguir trabajo", "img": "💼" },
+        { "en": "move to", "es": "mudarse a", "img": "📦" },
+        { "en": "get married", "es": "casarse", "img": "💍" },
+        { "en": "have children", "es": "tener hijos", "img": "👪" },
+        { "en": "retire", "es": "jubilarse", "img": "🏖️" },
+        { "en": "die", "es": "morir", "img": "🕯️" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Cómo se dicen los años",
+      "explain": "Los años se leen **en dos pares**. Del 2000 al 2009 se dice *two thousand (and)…*; desde 2010 las dos formas son correctas.",
+      "table": {
+        "columns": ["Año", "Se dice"],
+        "rows": [
+          ["1907", "nineteen ==oh== seven"],
+          ["1985", "nineteen eighty-five"],
+          ["1999", "nineteen ninety-nine"],
+          ["2005", "two thousand (and) five"],
+          ["2018", "twenty eighteen / two thousand eighteen"],
+          ["2027", "twenty twenty-seven"]
+        ]
+      },
+      "tip": "Las décadas: **the 80s** = *the eighties*, **the 90s** = *the nineties*."
+    },
+    {
+      "type": "grammar",
+      "title": "El pasado de be: was / were",
+      "explain": "**was** para I, he, she, it. **were** para you, we, they. Para negar: **wasn't / weren't**. Para preguntar: el verbo va primero.",
+      "table": {
+        "columns": ["", "I / he / she / it", "you / we / they"],
+        "rows": [
+          ["+", "==was==", "==were=="],
+          ["–", "==wasn't== (was not)", "==weren't== (were not)"],
+          ["?", "==Was== he…?", "==Were== they…?"]
+        ]
+      },
+      "examples": [
+        { "en": "Frida Kahlo ==was born== in Coyoacán ==in 1907==.", "es": "Frida Kahlo nació en Coyoacán en 1907. (*nacer* = **be born**)" },
+        { "en": "My grandparents ==weren't== rich, but they ==were== happy.", "es": "Mis abuelos no eran ricos, pero eran felices." },
+        { "en": "==Were== you a good student? Yes, ==I was==. / No, ==I wasn't==.", "es": "¿Eras buen estudiante? Sí. / No." }
+      ],
+      "common_error": { "wrong": "I ~~born~~ in 1995.", "right": "I ==was born== in 1995." }
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas Wh- en pasado",
+      "explain": "Con **be**: Wh- + was/were + sujeto. Con **otros verbos**: Wh- + did + sujeto + verbo base.",
+      "table": {
+        "columns": ["Pregunta", "Respuesta"],
+        "rows": [
+          ["==Where were== you born?", "I was born in Veracruz."],
+          ["==When was== she born?", "In 1990."],
+          ["==Where did== you ==grow up==?", "In Querétaro."],
+          ["==What did== you ==study==?", "Engineering."],
+          ["==Who was== your favorite teacher?", "Ms. Ortiz."]
+        ]
+      },
+      "common_error": { "wrong": "Where ~~you were born~~?", "right": "Where ==were you born==?" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "r8Hv3GOv_b0", "title": "How to use WAS and WERE in English", "channel": "Francisco Ochoa Inglés Fácil", "duration": "10:54" },
+        { "youtube": "u9tQ-Tn09G0", "title": "How to say years in English", "channel": "Alejo Lopera Inglés", "duration": "7:29" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-9b" },
+    {
+      "type": "speaking",
+      "title": "Cuéntame de ti",
+      "dialog": [
+        { "who": "A", "en": "==Where were you born?==", "es": "¿Dónde naciste?" },
+        { "who": "B", "en": "I ==was born== in Mérida ==in 1998==.", "es": "Nací en Mérida en 1998." },
+        { "who": "A", "en": "==Where did you grow up?==", "es": "¿Dónde creciste?" },
+        { "who": "B", "en": "In Cancún. My school ==was== near the beach!", "es": "En Cancún. ¡Mi escuela estaba cerca de la playa!" },
+        { "who": "A", "en": "==Were you== a good student?", "es": "¿Eras buen estudiante?" },
+        { "who": "B", "en": "Not really. I ==wasn't== good at math.", "es": "No mucho. No era bueno para las mates." }
+      ],
+      "items": ["I was born in ==(ciudad)== in ==(año)==.", "When I was a child, my favorite ==…== was ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "The verb be in different tenses", "url": "https://www.englisch-hilfen.de/en/grammar/be_tenses.htm" },
+        { "title": "Questions in the simple past", "url": "https://www.englisch-hilfen.de/en/grammar/frage5.htm" },
+        { "title": "Short / contracted forms", "url": "https://www.englisch-hilfen.de/en/grammar/kurzformen.htm" }
+      ]
+    }
+  ]
+}

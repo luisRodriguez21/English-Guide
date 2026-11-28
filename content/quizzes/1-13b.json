@@ -1,0 +1,15 @@
+{
+  "id": "1-13b",
+  "title": "Describir personas",
+  "book": 1,
+  "section": "13B",
+  "questions": [
+    { "type": "choice", "prompt": "What does your dad look like? — ___", "options": ["He's very kind.", "He's tall and bald.", "He likes soccer."], "answer": 1, "why": "*Look like* = físico: **tall and bald**." },
+    { "type": "choice", "prompt": "What's your boss like? — ___", "options": ["She's serious but fair.", "She has long hair.", "She's 40."], "answer": 0, "why": "*What's she like?* = personalidad." },
+    { "type": "choice", "prompt": "She ___ green eyes.", "options": ["is", "has", "have"], "answer": 1, "why": "Ojos y pelo van con **have**: she **has**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["He has hair black long.", "He has long black hair.", "He has black long hairs."], "answer": 1, "why": "Tamaño → color → *hair* (sin s): **long black hair**." },
+    { "type": "choice", "prompt": "Pelo chino =", "options": ["straight hair", "curly hair", "bald"], "answer": 1, "why": "**curly** = chino; *straight* = lacio." },
+    { "type": "choice", "prompt": "___ one is your cousin? — The one with the glasses.", "options": ["What", "Which", "Who"], "answer": 1, "why": "Para identificar entre varios: **Which one**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "does", "your", "brother", "look", "like"], "answer": "What does your brother look like", "why": "**What does** + persona + **look like?**" }
+  ]
+}

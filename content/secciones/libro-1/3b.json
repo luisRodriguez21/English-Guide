@@ -1,0 +1,87 @@
+{
+  "book": 1,
+  "section": "3B",
+  "title": "Países, nacionalidades y cómo es alguien",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Países y nacionalidades",
+      "intro": "En inglés los países **y las nacionalidades** van con mayúscula: *She's **M**exican.*",
+      "dictionary": false,
+      "words": [
+        { "en": "Mexico → Mexican", "es": "México → mexicano/a", "img": "🇲🇽" },
+        { "en": "the United States → American", "es": "Estados Unidos → estadounidense", "img": "🇺🇸" },
+        { "en": "Canada → Canadian", "es": "Canadá → canadiense", "img": "🇨🇦" },
+        { "en": "Colombia → Colombian", "es": "Colombia → colombiano/a", "img": "🇨🇴" },
+        { "en": "Argentina → Argentinian", "es": "Argentina → argentino/a", "img": "🇦🇷" },
+        { "en": "Brazil → Brazilian", "es": "Brasil → brasileño/a", "img": "🇧🇷" },
+        { "en": "Spain → Spanish", "es": "España → español/a", "img": "🇪🇸" },
+        { "en": "France → French", "es": "Francia → francés/a", "img": "🇫🇷" },
+        { "en": "England → English", "es": "Inglaterra → inglés/a", "img": "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
+        { "en": "Germany → German", "es": "Alemania → alemán/a", "img": "🇩🇪" },
+        { "en": "Japan → Japanese", "es": "Japón → japonés/a", "img": "🇯🇵" },
+        { "en": "China → Chinese", "es": "China → chino/a", "img": "🇨🇳" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Adjetivos: cómo es alguien",
+      "words": [
+        { "en": "tall", "es": "alto/a", "img": "🦒" },
+        { "en": "short", "es": "bajo/a", "img": "🐁" },
+        { "en": "young", "es": "joven", "img": "🧒" },
+        { "en": "old", "es": "mayor, viejo/a", "img": "👴" },
+        { "en": "friendly", "es": "amigable", "img": "😊" },
+        { "en": "funny", "es": "chistoso/a", "img": "😂" },
+        { "en": "smart", "es": "inteligente", "img": "🧠" },
+        { "en": "shy", "es": "tímido/a", "img": "😳" },
+        { "en": "serious", "es": "serio/a", "img": "😐" },
+        { "en": "kind", "es": "amable", "img": "🤗" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Negativos y preguntas con be",
+      "explain": "Con *be* todo es sencillo: para negar agregas **not** (isn't / aren't), para preguntar mueves el verbo **al principio**. Los adjetivos **no cambian** en plural: *They're tall* (no *talls*).",
+      "formula": ["sujeto + be + not → She ==isn't== shy.", "Be + sujeto…? → ==Is== he Canadian? Yes, he is. / No, he isn't.", "Wh- + be + sujeto? → ==Where are== you from?"],
+      "examples": [
+        { "en": "Messi ==isn't== Spanish. He's ==Argentinian==.", "es": "Messi no es español. Es argentino." },
+        { "en": "==Are== your parents ==tall==? No, ==they aren't==.", "es": "¿Tus papás son altos? No." },
+        { "en": "==Where's== Shakira ==from==? She's from ==Colombia==.", "es": "¿De dónde es Shakira? De Colombia." },
+        { "en": "==What's== your teacher ==like==? She's ==friendly and funny==.", "es": "¿Cómo es tu maestra? Es amigable y chistosa." }
+      ],
+      "tip": "**What is she like?** pregunta por la personalidad. **What does she look like?** pregunta por el físico.",
+      "common_error": { "wrong": "They are ~~smarts~~.", "right": "They are ==smart==. (el adjetivo no lleva s)" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "JM5RVUJp5qs", "title": "Countries and nationalities in English", "channel": "The Gringlish Academy", "duration": "12:03" },
+        { "youtube": "_iUJhd4Na2U", "title": "Cómo describir personas en inglés fácil", "channel": "Alejo Lopera Inglés", "duration": "3:04" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-3b" },
+    {
+      "type": "speaking",
+      "title": "¿De dónde eres? ¿Cómo es?",
+      "dialog": [
+        { "who": "A", "en": "==Where are you from?==", "es": "¿De dónde eres?" },
+        { "who": "B", "en": "I'm from ==Brazil==. I'm ==Brazilian==.", "es": "Soy de Brasil. Soy brasileña." },
+        { "who": "A", "en": "==Is== your boyfriend Brazilian too?", "es": "¿Tu novio también es brasileño?" },
+        { "who": "B", "en": "No, ==he isn't==. He's ==Japanese==.", "es": "No. Es japonés." },
+        { "who": "A", "en": "==What's he like?==", "es": "¿Cómo es?" },
+        { "who": "B", "en": "He's ==tall==, ==quiet== and very ==kind==.", "es": "Es alto, callado y muy amable." }
+      ],
+      "items": ["I'm from ==…==. I'm ==(nacionalidad)==.", "My best friend is ==…== and ==…==. He / She isn't ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Countries in the world – South America", "url": "https://www.englisch-hilfen.de/en/words/countries_sa.htm" },
+        { "title": "Countries in the world – North and Central America", "url": "https://www.englisch-hilfen.de/en/words/countries_na.htm" },
+        { "title": "Questions without question words and be", "url": "https://www.englisch-hilfen.de/en/grammar/frage1.htm" },
+        { "title": "Yes-no questions (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/questions-yes-no-questions" }
+      ]
+    }
+  ]
+}

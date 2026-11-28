@@ -1,0 +1,121 @@
+{
+  "book": 1,
+  "section": "4A",
+  "title": "Ropa, colores, clima y posesivos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Ropa",
+      "words": [
+        { "en": "shirt", "es": "camisa", "img": "👔" },
+        { "en": "T-shirt", "es": "playera", "img": "👕" },
+        { "en": "pants", "es": "pantalones", "img": "👖" },
+        { "en": "dress", "es": "vestido", "img": "👗" },
+        { "en": "skirt", "es": "falda", "img": "🩳" },
+        { "en": "jacket", "es": "chamarra", "img": "🧥" },
+        { "en": "sweater", "es": "suéter", "img": "🧶" },
+        { "en": "shoes", "es": "zapatos", "img": "👞" },
+        { "en": "sneakers", "es": "tenis", "img": "👟" },
+        { "en": "hat", "es": "sombrero", "img": "👒" },
+        { "en": "cap", "es": "gorra", "img": "🧢" },
+        { "en": "socks", "es": "calcetines", "img": "🧦" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Colores y clima",
+      "words": [
+        { "en": "red", "es": "rojo", "img": "🟥" },
+        { "en": "blue", "es": "azul", "img": "🟦" },
+        { "en": "green", "es": "verde", "img": "🟩" },
+        { "en": "yellow", "es": "amarillo", "img": "🟨" },
+        { "en": "black", "es": "negro", "img": "⬛" },
+        { "en": "white", "es": "blanco", "img": "⬜" },
+        { "en": "brown", "es": "café", "img": "🟫" },
+        { "en": "purple", "es": "morado", "img": "🟪" },
+        { "en": "sunny", "es": "soleado", "img": "☀️" },
+        { "en": "cloudy", "es": "nublado", "img": "☁️" },
+        { "en": "rainy", "es": "lluvioso", "img": "🌧️" },
+        { "en": "windy", "es": "con viento", "img": "💨" },
+        { "en": "hot", "es": "caluroso", "img": "🥵" },
+        { "en": "cold", "es": "frío", "img": "🥶" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adjetivos posesivos y pronombres posesivos",
+      "explain": "El **adjetivo** posesivo va **antes** de la cosa (*my bag*). El **pronombre** posesivo **reemplaza** la cosa (*it's mine*). Para nombres se usa **'s**: *Ana's bag*.",
+      "table": {
+        "columns": ["Pronombre", "Adjetivo (+ cosa)", "Pronombre (solo)"],
+        "rows": [
+          ["I", "==my== jacket", "==mine=="],
+          ["you", "==your== jacket", "==yours=="],
+          ["he", "==his== jacket", "==his=="],
+          ["she", "==her== jacket", "==hers=="],
+          ["it", "==its== color", "—"],
+          ["we", "==our== jacket", "==ours=="],
+          ["they", "==their== jacket", "==theirs=="]
+        ]
+      },
+      "examples": [
+        { "en": "Is this ==your== cap? Yes, it's ==mine==.", "es": "¿Es tu gorra? Sí, es mía." },
+        { "en": "That isn't ==Maria's== umbrella. ==Hers== is red.", "es": "Ese no es el paraguas de María. El suyo es rojo." }
+      ],
+      "tip": "**its** (sin apóstrofo) = su, de una cosa. **it's** = it is.",
+      "common_error": { "wrong": "This is ~~the car of my brother~~.", "right": "This is ==my brother's== car." }
+    },
+    {
+      "type": "grammar",
+      "title": "Presente continuo: lo que pasa ahora",
+      "explain": "Para algo que está pasando **en este momento** (o la ropa que traes puesta): **be + verbo-ing**.",
+      "formula": ["sujeto + am/is/are + verbo-**ing** → She's ==wearing== a blue dress.", "negativo: + not → It ==isn't raining==.", "pregunta: Am/Is/Are + sujeto + -ing? → ==Are you wearing== a jacket?"],
+      "examples": [
+        { "en": "It's ==raining== in Guadalajara today.", "es": "Está lloviendo en Guadalajara hoy." },
+        { "en": "I'm ==wearing== black pants and a white shirt.", "es": "Traigo pantalón negro y camisa blanca." },
+        { "en": "==Is== it ==snowing==? No, it ==isn't==. It's sunny.", "es": "¿Está nevando? No. Está soleado." }
+      ],
+      "tip": "Reglas del -ing: *make* → **making** (se va la e), *run* → **running** (se dobla la consonante), *play* → **playing**."
+    },
+    {
+      "type": "grammar",
+      "title": "El adjetivo va antes del sustantivo",
+      "explain": "Al revés que en español: **color o descripción primero, luego la cosa**. Y el adjetivo nunca se hace plural.",
+      "examples": [
+        { "from": "a shirt blue", "en": "a ==blue== shirt", "es": "una camisa azul" },
+        { "from": "shoes blacks", "en": "==black== shoes", "es": "zapatos negros" },
+        { "en": "It's a ==cold, windy== day.", "es": "Es un día frío y con viento." }
+      ],
+      "common_error": { "wrong": "I have a car ~~red~~.", "right": "I have a ==red== car." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "8CizVFqoBxs", "title": "Adjetivos posesivos y pronombres posesivos en inglés", "channel": "Inglés con el Güero", "duration": "15:48" },
+        { "youtube": "oqT3evE9k14", "title": "Present continuous in English", "channel": "Alejo Lopera Inglés", "duration": "4:04" },
+        { "youtube": "2eNk6zKidrU", "title": "Aprende la ropa en inglés", "channel": "7MLS - Inglés", "duration": "5:23" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-4a" },
+    {
+      "type": "speaking",
+      "title": "¿Qué traes puesto? ¿Cómo está el clima?",
+      "dialog": [
+        { "who": "A", "en": "==What's the weather like== in your city today?", "es": "¿Cómo está el clima en tu ciudad hoy?" },
+        { "who": "B", "en": "It's ==cloudy and cold==. It's ==raining== a little.", "es": "Está nublado y frío. Está lloviendo un poco." },
+        { "who": "A", "en": "==Are you wearing== a jacket?", "es": "¿Traes chamarra?" },
+        { "who": "B", "en": "Yes, I'm wearing ==my brown jacket== and a ==gray== sweater.", "es": "Sí, traigo mi chamarra café y un suéter gris." }
+      ],
+      "items": ["Today I'm wearing ==…== and ==…==.", "In my city it's usually ==…== in ==(mes / estación)==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Possessive pronouns and determiners", "url": "https://www.englisch-hilfen.de/en/grammar/pronomen.htm" },
+        { "title": "s-genitive (Ana's bag)", "url": "https://www.englisch-hilfen.de/en/grammar/genitiv.htm" },
+        { "title": "Present progressive: resumen", "url": "https://www.englisch-hilfen.de/en/grammar/pres_pro.htm" },
+        { "title": "Weather: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/weather.htm" },
+        { "title": "Colours: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/colours.htm" }
+      ]
+    }
+  ]
+}

@@ -246,3 +246,51 @@ svg{ display:inline-block }
 .review-flag{ font-size:.86rem; color:var(--muted); display:flex; gap:8px; align-items:flex-start }
 .qtext mark, .topic b mark{ font-weight:inherit }
 @media (prefers-reduced-motion:no-preference){ html{ scroll-behavior:smooth } }
+
+/* ---------- fase 3b: vocabulario con imagen, videos, enlaces, recursos ---------- */
+.tiles{ display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:10px }
+.tile{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:2px; padding:14px 10px 12px; border-radius:14px; background:var(--surface); border:1px solid var(--line); color:var(--ink); text-decoration:none; min-height:118px; justify-content:center }
+a.tile:hover, a.word:hover{ border-color:var(--accent) }
+.tile .pic{ font-size:2.4rem; line-height:1.15; margin-bottom:4px }
+.tile b{ font-family:var(--display); font-size:1.02rem; line-height:1.2 }
+.tile small{ color:var(--muted); font-size:.85rem; line-height:1.3 }
+a.word{ color:var(--ink); text-decoration:none }
+.videos{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px }
+.video{ margin:0; display:flex; flex-direction:column; gap:8px }
+.video .frame{ position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000 }
+.video iframe{ position:absolute; inset:0; width:100%; height:100%; border:0 }
+.video .poster{ position:absolute; inset:0; border:0; padding:0; cursor:pointer; background:#000 }
+.video .poster img{ width:100%; height:100%; object-fit:cover; display:block; opacity:.92 }
+.video .playbtn{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:64px; height:64px; border-radius:50%; background:var(--sky); color:#fff; display:grid; place-items:center; box-shadow:0 6px 20px rgba(0,0,0,.35) }
+.video .poster:hover .playbtn{ background:var(--accent) }
+.video .dur{ position:absolute; right:8px; bottom:8px; background:rgba(0,0,0,.75); color:#fff; font-size:.75rem; font-weight:700; padding:2px 7px; border-radius:6px }
+.video figcaption{ display:flex; flex-direction:column; gap:2px; font-size:.92rem }
+.video figcaption .muted{ font-size:.82rem }
+.list-link.ext .chev{ opacity:.7 }
+.answer{ width:100%; min-height:58px; padding:0 16px; border-radius:14px; border:2px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; font-size:1.1rem; outline:none }
+.answer:focus{ border-color:var(--accent) }
+.answer.right{ border-color:var(--ok); background:var(--ok-soft) } .answer.wrong{ border-color:var(--bad); background:var(--bad-soft) }
+a.checkpoint{ text-decoration:none }
+.rail-extra{ display:none }
+.mobile-only{ display:inline-flex }
+@media (min-width:960px){
+  .rail-extra{ display:flex; flex-direction:column; gap:6px; margin-top:16px; padding-top:12px; border-top:1px solid var(--line) }
+  .mobile-only{ display:none }
+}
+.dialog{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:flex; flex-direction:column; gap:6px }
+.dialog p{ display:flex; gap:10px } .dialog p b{ flex:none; min-width:24px; color:var(--accent); font-family:var(--display) }
+@media (max-width:420px){
+  .topbar-in{ gap:6px }
+  .iconbtn{ min-width:40px; height:40px; padding:0 8px }
+  .back{ width:40px; height:40px }
+  .brand{ font-size:1.05rem }
+  .tiles{ grid-template-columns:repeat(3,1fr); gap:8px }
+  .tile{ min-height:104px; padding:10px 6px }
+  .tile .pic{ font-size:2rem }
+  .tile b{ font-size:.92rem }
+  .tile small{ font-size:.78rem }
+}
+.select{ display:flex; flex-direction:column; gap:4px }
+.select select{ min-height:52px; padding:0 14px; border-radius:14px; border:2px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; font-weight:600 }
+.select select:focus{ border-color:var(--accent); outline:none }
+.sec .st{ font-weight:600; font-size:.92rem; line-height:1.3 }

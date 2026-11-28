@@ -55,7 +55,7 @@
             @if ($decks)
                 <a class="list-link" href="{{ route('review') }}">
                     <span class="tag" style="background:var(--mark);color:var(--mark-ink)">Tarjetas</span>
-                    <span class="t"><b>Phrasal verbs de la {{ strtolower($decks[0]['label']) }}</b><span class="muted" style="font-size:.88rem">{{ count($decks[0]['cards']) }} tarjetas para voltear</span></span>
+                    <span class="t"><b>{{ $decks[0]['label'] }}</b><span class="muted" style="font-size:.88rem">{{ count($decks[0]['cards']) }} tarjetas para voltear</span></span>
                     <span class="chev">@include('partials.icon', ['name' => 'chev', 'size' => 20])</span>
                 </a>
             @endif

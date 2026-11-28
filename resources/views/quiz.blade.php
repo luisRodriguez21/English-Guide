@@ -42,7 +42,14 @@
             <p class="eyebrow">{{ $quiz['title'] }} · {{ $quiz['where'] }}</p>
             <p class="qtext" x-html="promptHtml"></p>
 
-            <template x-if="q.type !== 'order'">
+            <template x-if="q.type === 'input'">
+                <form class="stack" style="gap:12px" @submit.prevent="checkTyped()">
+                    <input class="answer" :class="answered && (ok ? 'right' : 'wrong')" type="text" x-model="typed" :disabled="answered" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe tu respuesta" aria-label="Tu respuesta" x-init="$nextTick(() => $el.focus({ preventScroll: true }))">
+                    <button type="submit" class="btn block" x-show="!answered" :disabled="!typed.trim()">Comprobar</button>
+                </form>
+            </template>
+
+            <template x-if="q.type === 'choice' || q.type === 'function'">
                 <div class="opts">
                     <template x-for="(o, idx) in q.options" :key="i + '-' + idx">
                         <button type="button" class="opt" :class="optClass(idx)" :disabled="answered" @click="choose(idx)">

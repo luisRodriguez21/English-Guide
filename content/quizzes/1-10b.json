@@ -1,0 +1,16 @@
+{
+  "id": "1-10b",
+  "title": "Compras y comparativos",
+  "book": 1,
+  "section": "10B",
+  "questions": [
+    { "type": "choice", "prompt": "___ are these boots? — $90.", "options": ["How much is", "How much are", "How many are"], "answer": 1, "why": "Precio de algo plural: **How much are**." },
+    { "type": "choice", "prompt": "This store is ___ than the mall.", "options": ["cheap", "cheaper", "more cheap"], "answer": 1, "why": "Adjetivo corto: + er → **cheaper**." },
+    { "type": "choice", "prompt": "A Rolex is ___ than a Casio.", "options": ["expensiver", "more expensive", "most expensive"], "answer": 1, "why": "Adjetivo largo: **more expensive**." },
+    { "type": "choice", "prompt": "This pizza is ___ than the other one.", "options": ["gooder", "more good", "better"], "answer": 2, "why": "Irregular: good → **better**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["a jacket of leather", "a leather jacket", "a leathers jacket"], "answer": 1, "why": "El material va antes: **a leather jacket**." },
+    { "type": "choice", "prompt": "Do you like the red shoes or the black ___?", "options": ["one", "ones", "—"], "answer": 1, "why": "Plural → **ones**." },
+    { "type": "input", "prompt": "Comparativo: big → ___", "answer": "bigger", "why": "Consonante-vocal-consonante se dobla: **bigger**." },
+    { "type": "input", "prompt": "Comparativo: easy → ___", "answer": "easier", "why": "Termina en y → **ier**: easier." }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1-8a",
+  "title": "Salud e imperativos",
+  "book": 1,
+  "section": "8A",
+  "questions": [
+    { "type": "choice", "prompt": "I have a fever. — ___ to the doctor.", "options": ["You go", "Go", "Going"], "answer": 1, "why": "Imperativo: el verbo solo, sin sujeto: **Go**." },
+    { "type": "choice", "prompt": "___ eat too much candy!", "options": ["No", "Not", "Don't"], "answer": 2, "why": "Imperativo negativo: **Don't** + verbo." },
+    { "type": "choice", "prompt": "My feet ___.", "options": ["hurt", "hurts", "is hurt"], "answer": 0, "why": "*Feet* es plural → **hurt**." },
+    { "type": "choice", "prompt": "Dolor de garganta =", "options": ["a sore throat", "a throat pain", "a throatache"], "answer": 0, "why": "Se dice **a sore throat**." },
+    { "type": "choice", "prompt": "one tooth → two ___", "options": ["tooths", "teeth", "teeths"], "answer": 1, "why": "Plural irregular: **teeth** (como *foot → feet*)." },
+    { "type": "choice", "prompt": "I didn't sleep. I'm very ___.", "options": ["tired", "hungry", "happy"], "answer": 0, "why": "No dormiste: **tired**." },
+    { "type": "input", "prompt": "Completa en negativo: ___ lift heavy boxes. Your back hurts.", "answer": "Don't", "accept": ["Do not"], "why": "Consejo negativo: **Don't** lift…" }
+  ]
+}

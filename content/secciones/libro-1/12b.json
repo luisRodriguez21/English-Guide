@@ -1,0 +1,84 @@
+{
+  "book": 1,
+  "section": "12B",
+  "title": "Vacaciones: preguntas en pasado",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Tipos de vacaciones",
+      "dictionary": false,
+      "words": [
+        { "en": "a beach vacation", "es": "vacaciones de playa", "img": "🏖️" },
+        { "en": "a road trip", "es": "viaje en carretera", "img": "🚗" },
+        { "en": "a camping trip", "es": "ir de campamento", "img": "🏕️" },
+        { "en": "a city break", "es": "escapada a una ciudad", "img": "🏙️" },
+        { "en": "a cruise", "es": "un crucero", "img": "🛳️" },
+        { "en": "a ski trip", "es": "viaje para esquiar", "img": "🎿" },
+        { "en": "a staycation", "es": "vacaciones en casa", "img": "🛋️" },
+        { "en": "a sightseeing tour", "es": "recorrido turístico", "img": "🗺️" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pasado simple completo: preguntas Wh- y respuestas",
+      "explain": "Repaso: con *be* → **was / were**. Con otros verbos → **did** + verbo base. Las respuestas cortas usan **did / didn't**, **was / wasn't**.",
+      "table": {
+        "columns": ["Pregunta", "Respuesta"],
+        "rows": [
+          ["==Where did== you ==go== on vacation?", "We went to Cancún."],
+          ["==How long did== you ==stay==?", "For a week."],
+          ["==Who did== you ==go== with?", "With my family."],
+          ["==What did== you ==do== there?", "We swam and ate a lot."],
+          ["==How was== the weather?", "It was hot and sunny."],
+          ["==Did== you ==like== it?", "Yes, I did. / No, I didn't."],
+          ["==Was== the hotel nice?", "Yes, it was. / No, it wasn't."]
+        ]
+      },
+      "common_error": { "wrong": "Where ~~you went~~? / How ~~did be~~ the trip?", "right": "Where ==did you go==? / How ==was== the trip?" }
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con preposición para viajes",
+      "table": {
+        "columns": ["Frase", "Ejemplo"],
+        "rows": [
+          ["==by== car / plane / bus", "We went ==by car==."],
+          ["==on== foot", "We explored the city ==on foot==."],
+          ["==for== + tiempo", "I stayed there ==for== two weeks."],
+          ["==in== + lugar grande", "We were ==in== Italy ==in== June."],
+          ["==at== a hotel / ==at== a friend's house", "We stayed ==at== a small hotel."]
+        ]
+      },
+      "tip": "Opinar del pasado: *It was **amazing / fun / relaxing / boring / terrible**.*"
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "n6ScysagzoE", "title": "Regular and irregular verbs in simple past", "channel": "LearnFree en Español", "duration": "3:47" },
+        { "youtube": "ANkjJm4iZgU", "title": "Let's talk about vacations: easy English conversation", "channel": "Mr. English Channel", "duration": "17:41" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-12b" },
+    {
+      "type": "speaking",
+      "title": "Tus últimas vacaciones",
+      "dialog": [
+        { "who": "A", "en": "==Where did you go== on your last vacation?", "es": "¿A dónde fuiste en tus últimas vacaciones?" },
+        { "who": "B", "en": "I went ==on a road trip== to Chiapas ==with my friends==.", "es": "Fui de viaje en carretera a Chiapas con mis amigos." },
+        { "who": "A", "en": "==How long did you stay?==", "es": "¿Cuánto tiempo se quedaron?" },
+        { "who": "B", "en": "==For ten days==. We stayed ==at small hotels==.", "es": "Diez días. Nos quedamos en hotelitos." },
+        { "who": "A", "en": "==How was it?==", "es": "¿Qué tal estuvo?" },
+        { "who": "B", "en": "==It was amazing!== But it ==rained== a lot.", "es": "¡Increíble! Pero llovió mucho." }
+      ],
+      "items": ["Last year I went to ==…== ==by / for / with== ==…==.", "It was ==…== because ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Questions in the simple past", "url": "https://www.englisch-hilfen.de/en/grammar/frage5.htm" },
+        { "title": "Sentences – At the travel agency", "url": "https://www.englisch-hilfen.de/en/words/reisen.htm" },
+        { "title": "Phrases – At a hotel", "url": "https://www.englisch-hilfen.de/en/words/hotel.htm" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1-6a",
+  "title": "Trabajos y preguntas Wh-",
+  "book": 1,
+  "section": "6A",
+  "questions": [
+    { "type": "choice", "prompt": "What do you do? — ___", "options": ["I'm cooking.", "I'm a chef.", "I do a chef."], "answer": 1, "why": "*What do you do?* pregunta por tu profesión: **I'm a chef.**" },
+    { "type": "choice", "prompt": "She works ___ a hospital.", "options": ["at", "on", "for"], "answer": 0, "why": "Lugar: **at / in** a hospital. *For* va con empresas." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["He has a job boring.", "He has a boring job.", "He has a borings job."], "answer": 1, "why": "Adjetivo antes del sustantivo: **a boring job**." },
+    { "type": "choice", "prompt": "It's ___ interesting job.", "options": ["a", "an", "—"], "answer": 1, "why": "*interesting* empieza con vocal: **an**." },
+    { "type": "choice", "prompt": "___ do you get to work? — By bus.", "options": ["What", "Where", "How"], "answer": 2, "why": "Manera / transporte: **How**." },
+    { "type": "choice", "prompt": "Where ___ your sister work?", "options": ["do", "does", "is"], "answer": 1, "why": "*Your sister* = she → **does**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "time", "do", "you", "start", "work"], "answer": "What time do you start work", "why": "Wh- + **do** + sujeto + verbo." }
+  ]
+}

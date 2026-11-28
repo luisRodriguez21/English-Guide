@@ -1,0 +1,16 @@
+{
+  "id": "1-14a",
+  "title": "Present perfect, for y since",
+  "book": 1,
+  "section": "14A",
+  "questions": [
+    { "type": "choice", "prompt": "Have you ever ___ sushi?", "options": ["ate", "eaten", "eat"], "answer": 1, "why": "Present perfect: have + **participio** (eaten)." },
+    { "type": "choice", "prompt": "She ___ been to Paris three times.", "options": ["have", "has", "is"], "answer": 1, "why": "*She* → **has**." },
+    { "type": "choice", "prompt": "Have you ever met a famous person? — No, ___.", "options": ["I didn't", "I haven't", "I don't"], "answer": 1, "why": "Respuesta corta: **No, I haven't.**" },
+    { "type": "choice", "prompt": "I've worked here ___ 2020.", "options": ["for", "since", "ago"], "answer": 1, "why": "Momento de inicio: **since**." },
+    { "type": "choice", "prompt": "They've been married ___ fifteen years.", "options": ["for", "since", "from"], "answer": 0, "why": "Cantidad de tiempo: **for**." },
+    { "type": "choice", "prompt": "I ___ to Cancún last year.", "options": ["have gone", "went", "have been"], "answer": 1, "why": "Dice **cuándo** (*last year*) → pasado simple: **went**." },
+    { "type": "input", "prompt": "Participio: see → ___", "answer": "seen", "why": "see → saw → **seen**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Have", "you", "ever", "ridden", "a", "horse"], "answer": "Have you ever ridden a horse", "why": "**Have you ever** + participio…?" }
+  ]
+}

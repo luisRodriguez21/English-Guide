@@ -1,0 +1,16 @@
+{
+  "id": "1-1b",
+  "title": "Plurales, these y they",
+  "book": 1,
+  "section": "1B",
+  "questions": [
+    { "type": "choice", "prompt": "one strawberry → two ___", "options": ["strawberrys", "strawberries", "strawberryes"], "answer": 1, "why": "Consonante + **y** → **ies**: strawberr**ies**." },
+    { "type": "choice", "prompt": "one sandwich → two ___", "options": ["sandwichs", "sandwiches", "sandwich"], "answer": 1, "why": "Termina en **ch** → se agrega **es**." },
+    { "type": "choice", "prompt": "one child → three ___", "options": ["childs", "childrens", "children"], "answer": 2, "why": "Irregular: child → **children**." },
+    { "type": "choice", "prompt": "I have two ___ on my farm.", "options": ["sheep", "sheeps", "sheepes"], "answer": 0, "why": "*Sheep* es igual en singular y plural." },
+    { "type": "choice", "prompt": "___ are my dogs.", "options": ["This", "These", "It"], "answer": 1, "why": "Plural y cerca: **these**." },
+    { "type": "choice", "prompt": "Are these your keys? Yes, ___.", "options": ["it is", "they are", "they're"], "answer": 1, "why": "Plural → **they**. En respuesta corta afirmativa no se contrae: **Yes, they are.**" },
+    { "type": "input", "prompt": "Escribe el número: 15 = ___", "answer": "fifteen", "why": "Es **fifteen** (no *fiveteen*)." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Are", "these", "apples", "or", "oranges"], "answer": "Are these apples or oranges", "why": "En preguntas con *be* el verbo va primero: **Are these…?**" }
+  ]
+}

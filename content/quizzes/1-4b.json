@@ -1,0 +1,15 @@
+{
+  "id": "1-4b",
+  "title": "La hora y el presente continuo",
+  "book": 1,
+  "section": "4B",
+  "questions": [
+    { "type": "choice", "prompt": "8:30 =", "options": ["half to eight", "half past eight", "eight o'clock thirty"], "answer": 1, "why": "Media hora después: **half past eight** (o *eight thirty*)." },
+    { "type": "choice", "prompt": "5:45 =", "options": ["a quarter past five", "a quarter to six", "five quarter"], "answer": 1, "why": "Faltan 15 para las 6: **a quarter to six** (o *five forty-five*)." },
+    { "type": "choice", "prompt": "The movie starts ___ 9:00.", "options": ["in", "on", "at"], "answer": 2, "why": "Hora exacta: **at**." },
+    { "type": "choice", "prompt": "I study ___ night.", "options": ["in the", "at", "on"], "answer": 1, "why": "Es la excepción: **at night**." },
+    { "type": "choice", "prompt": "3:00 PM es…", "options": ["de madrugada", "de la tarde", "de la mañana"], "answer": 1, "why": "**PM** = después del mediodía." },
+    { "type": "choice", "prompt": "What ___ doing? — I'm cooking.", "options": ["you are", "are you", "do you"], "answer": 1, "why": "En la pregunta el verbo va antes: **What are you doing?**" },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Where", "is", "your", "sister", "going"], "answer": "Where is your sister going", "why": "Wh- + **is** + sujeto + verbo-ing." }
+  ]
+}

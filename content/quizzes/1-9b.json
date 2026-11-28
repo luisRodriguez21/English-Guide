@@ -1,0 +1,15 @@
+{
+  "id": "1-9b",
+  "title": "was / were y preguntas en pasado",
+  "book": 1,
+  "section": "9B",
+  "questions": [
+    { "type": "choice", "prompt": "I ___ born in 2001.", "options": ["am", "was", "were"], "answer": 1, "why": "*Nacer* en pasado: **I was born**." },
+    { "type": "choice", "prompt": "My parents ___ at home yesterday.", "options": ["was", "were", "did"], "answer": 1, "why": "*Parents* = they → **were**." },
+    { "type": "choice", "prompt": "The test ___ difficult. It was easy!", "options": ["wasn't", "weren't", "didn't"], "answer": 0, "why": "*The test* = it → **wasn't**." },
+    { "type": "choice", "prompt": "Where ___ you grow up?", "options": ["were", "did", "was"], "answer": 1, "why": "*Grow up* es otro verbo → **did** + verbo base." },
+    { "type": "choice", "prompt": "1999 se dice…", "options": ["one thousand nine hundred ninety-nine", "nineteen ninety-nine", "nine nine nine one"], "answer": 1, "why": "En pares: **nineteen ninety-nine**." },
+    { "type": "choice", "prompt": "When ___ Benito Juárez born?", "options": ["did", "was", "were"], "answer": 1, "why": "*Be born* usa **was**: *When was he born?*" },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Where", "were", "you", "born"], "answer": "Where were you born", "why": "Wh- + **were** + sujeto + born." }
+  ]
+}

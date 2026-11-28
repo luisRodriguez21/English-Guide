@@ -1,0 +1,97 @@
+{
+  "book": 1,
+  "section": "3A",
+  "title": "Objetos personales y el verbo be completo",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Objetos personales",
+      "words": [
+        { "en": "keys", "es": "llaves", "img": "🔑" },
+        { "en": "wallet", "es": "cartera (hombre)", "img": "👛" },
+        { "en": "bag", "es": "bolsa", "img": "👜" },
+        { "en": "backpack", "es": "mochila", "img": "🎒" },
+        { "en": "phone", "es": "teléfono", "img": "📱" },
+        { "en": "glasses", "es": "lentes", "img": "👓" },
+        { "en": "umbrella", "es": "paraguas", "img": "☂️" },
+        { "en": "watch", "es": "reloj (de pulsera)", "img": "⌚" },
+        { "en": "notebook", "es": "cuaderno", "img": "📓" },
+        { "en": "pen", "es": "pluma", "img": "🖊️" },
+        { "en": "laptop", "es": "laptop", "img": "💻" },
+        { "en": "headphones", "es": "audífonos", "img": "🎧" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Números grandes: del 100 al millón",
+      "explain": "Se leen por bloques. **hundred, thousand, million** no llevan *s* cuando van después de un número. En inglés británico se agrega **and** antes de las decenas; en EE. UU. casi no.",
+      "table": {
+        "columns": ["Número", "Se dice"],
+        "rows": [
+          ["100", "one hundred"],
+          ["250", "two hundred (and) fifty"],
+          ["1,000", "one thousand"],
+          ["3,500", "three thousand five hundred"],
+          ["10,000", "ten thousand"],
+          ["100,000", "one hundred thousand"],
+          ["1,000,000", "one million"]
+        ]
+      },
+      "tip": "En inglés la **coma** separa miles y el **punto** los decimales: 1,500 = mil quinientos; 1.5 = uno punto cinco.",
+      "common_error": { "wrong": "two ~~hundreds~~ dollars", "right": "two ==hundred== dollars" }
+    },
+    {
+      "type": "grammar",
+      "title": "El verbo be: respuestas cortas y preguntas Wh-",
+      "explain": "Las preguntas **Wh-** piden información (no se responden con sí o no). Van así: **palabra Wh- + be + sujeto**.",
+      "table": {
+        "columns": ["Palabra", "Pregunta por", "Ejemplo"],
+        "rows": [
+          ["What", "qué / cuál", "==What is== your name?"],
+          ["Where", "dónde", "==Where are== my keys?"],
+          ["Who", "quién", "==Who is== that man?"],
+          ["How", "cómo", "==How are== you?"],
+          ["How old", "edad", "==How old is== your son?"],
+          ["How much", "precio", "==How much is== this bag?"]
+        ]
+      },
+      "examples": [
+        { "en": "==Where are== my glasses? They're ==on the table==.", "es": "¿Dónde están mis lentes? En la mesa." },
+        { "en": "==Is this== your wallet? No, ==it isn't==. It's ==Tom's==.", "es": "¿Es tu cartera? No, es de Tom." },
+        { "en": "==What's== in your bag? My laptop and ==a notebook==.", "es": "¿Qué hay en tu bolsa? Mi laptop y un cuaderno." }
+      ],
+      "tip": "Preposiciones básicas para decir dónde: **in** (dentro), **on** (sobre), **under** (debajo), **next to** (al lado).",
+      "common_error": { "wrong": "Where ~~my keys are~~?", "right": "Where ==are my keys==? (be antes del sujeto)" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "vsk6Khgglxs", "title": "Cómo decir números grandes en inglés", "channel": "Inglés Fácil con Monica Cely", "duration": "9:27" },
+        { "youtube": "SB88z7v_MgI", "title": "WH-Questions with the verb to be", "channel": "Aprende Ingles con Karina", "duration": "5:19" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-3a" },
+    {
+      "type": "speaking",
+      "title": "¿Dónde está…? ¿De quién es?",
+      "dialog": [
+        { "who": "A", "en": "==Where are== my keys?", "es": "¿Dónde están mis llaves?" },
+        { "who": "B", "en": "They're ==in== your bag.", "es": "Están en tu bolsa." },
+        { "who": "A", "en": "And ==where's== my phone?", "es": "¿Y mi teléfono?" },
+        { "who": "B", "en": "It's ==on== the table, ==next to== the laptop.", "es": "Está en la mesa, junto a la laptop." },
+        { "who": "A", "en": "==How much is== that umbrella?", "es": "¿Cuánto cuesta ese paraguas?" },
+        { "who": "B", "en": "It's ==twelve dollars==.", "es": "Doce dólares." }
+      ],
+      "items": ["In my bag there's ==a / an== ==…== and ==…==.", "My phone is ==on / in / under== the ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Questions with question words and be", "url": "https://www.englisch-hilfen.de/en/grammar/frage2.htm" },
+        { "title": "Yes/No questions with be", "url": "https://www.englisch-hilfen.de/en/grammar/frage1.htm" },
+        { "title": "Short answers (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/short-answers" },
+        { "title": "Numbers: cardinal and ordinal", "url": "https://www.englisch-hilfen.de/en/grammar/zahlen.htm" }
+      ]
+    }
+  ]
+}

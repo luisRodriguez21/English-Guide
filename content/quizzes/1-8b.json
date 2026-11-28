@@ -1,0 +1,15 @@
+{
+  "id": "1-8b",
+  "title": "Preposiciones y direcciones",
+  "book": 1,
+  "section": "8B",
+  "questions": [
+    { "type": "choice", "prompt": "The café is ___ the bank and the library.", "options": ["between", "next", "across"], "answer": 0, "why": "Entre dos cosas: **between**." },
+    { "type": "choice", "prompt": "The school is ___ the park. Just cross the street.", "options": ["behind", "across from", "on"], "answer": 1, "why": "Del otro lado de la calle: **across from**." },
+    { "type": "choice", "prompt": "The museum is ___ Madero Street.", "options": ["in", "on", "at"], "answer": 1, "why": "Calle: **on** + nombre de la calle." },
+    { "type": "choice", "prompt": "___ left at the gas station.", "options": ["Turn", "You turn", "Turning"], "answer": 0, "why": "Direcciones con imperativo: **Turn**." },
+    { "type": "choice", "prompt": "Excuse me, how do I ___ the subway station?", "options": ["get to", "go", "arrive"], "answer": 0, "why": "La frase es **How do I get to…?**" },
+    { "type": "input", "prompt": "Completa: The bank is ___ to the bakery. (al lado)", "answer": "next", "why": "Al lado de = **next to**." },
+    { "type": "order", "prompt": "Ordena la instrucción.", "words": ["Go", "straight", "for", "two", "blocks"], "answer": "Go straight for two blocks", "why": "Imperativo: **Go straight…**" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1-2a",
+  "title": "Pronombres y el verbo be",
+  "book": 1,
+  "section": "2A",
+  "questions": [
+    { "type": "choice", "prompt": "Maria and I ___ friends.", "options": ["am", "is", "are"], "answer": 2, "why": "*Maria and I* = **we** → **are**." },
+    { "type": "choice", "prompt": "___ is my sister. Her name is Laura.", "options": ["He", "She", "It"], "answer": 1, "why": "Mujer → **she**." },
+    { "type": "choice", "prompt": "The phone is new. ___'s very fast.", "options": ["He", "It", "They"], "answer": 1, "why": "Cosas → **it**." },
+    { "type": "choice", "prompt": "I ___ hungry. (negativo)", "options": ["amn't", "'m not", "isn't"], "answer": 1, "why": "La forma correcta es **I'm not**; *amn't* no existe." },
+    { "type": "choice", "prompt": "___ they at home? No, they aren't.", "options": ["Is", "Are", "Am"], "answer": 1, "why": "*They* va con **are**, y en la pregunta va primero: **Are they…?**" },
+    { "type": "choice", "prompt": "Is your father a doctor? Yes, ___.", "options": ["he's", "he is", "it is"], "answer": 1, "why": "Respuesta corta afirmativa sin contraer: **Yes, he is.**" },
+    { "type": "input", "prompt": "Escribe el número: 40 = ___", "answer": "forty", "why": "Se escribe **forty**, sin *u* (aunque *four* sí la lleva)." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["Is", "your", "teacher", "from", "Canada"], "answer": "Is your teacher from Canada", "why": "Pregunta con *be*: el verbo **Is** va primero." }
+  ]
+}

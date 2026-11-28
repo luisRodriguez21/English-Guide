@@ -1,0 +1,16 @@
+{
+  "id": "1-1a",
+  "title": "a, an, the · this · it",
+  "book": 1,
+  "section": "1A",
+  "questions": [
+    { "type": "choice", "prompt": "She is ___ engineer.", "options": ["a", "an", "the"], "answer": 1, "why": "*engineer* empieza con sonido de vocal, entonces **an**." },
+    { "type": "choice", "prompt": "He is ___ doctor.", "options": ["a", "an", "—"], "answer": 0, "why": "Las profesiones llevan **a/an**. *Doctor* empieza con consonante: **a doctor**." },
+    { "type": "choice", "prompt": "It's ___ hour from the airport.", "options": ["a", "an"], "answer": 1, "why": "En *hour* la **h no suena**: empieza con sonido de vocal, entonces **an**." },
+    { "type": "choice", "prompt": "I study at ___ university.", "options": ["a", "an"], "answer": 0, "why": "*University* suena **iu**, sonido de consonante: **a university**." },
+    { "type": "choice", "prompt": "There's a park near my house. ___ park is big.", "options": ["A", "An", "The"], "answer": 2, "why": "La segunda vez ya sabemos de qué parque hablamos: **the**." },
+    { "type": "choice", "prompt": "Is this your pen? Yes, ___.", "options": ["it's", "it is", "is"], "answer": 1, "why": "En respuestas cortas afirmativas no se contrae: **Yes, it is.**" },
+    { "type": "input", "prompt": "Completa: ___ is a hospital. (esto, cerca de ti)", "answer": "This", "why": "**this** = esto, algo cerca." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What's", "that", "building", "over", "there"], "answer": "What's that building over there", "why": "*that* = eso/aquello, porque está lejos (*over there*)." }
+  ]
+}

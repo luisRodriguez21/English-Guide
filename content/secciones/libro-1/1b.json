@@ -1,0 +1,128 @@
+{
+  "book": 1,
+  "section": "1B",
+  "title": "Comida y animales en plural: these, they",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Fruta, comida y bebidas",
+      "words": [
+        { "en": "apple", "es": "manzana", "img": "🍎" },
+        { "en": "banana", "es": "plátano", "img": "🍌" },
+        { "en": "orange", "es": "naranja", "img": "🍊" },
+        { "en": "strawberry", "es": "fresa", "img": "🍓" },
+        { "en": "grapes", "es": "uvas", "img": "🍇" },
+        { "en": "lemon", "es": "limón", "img": "🍋" },
+        { "en": "bread", "es": "pan", "img": "🍞" },
+        { "en": "egg", "es": "huevo", "img": "🥚" },
+        { "en": "sandwich", "es": "sándwich", "img": "🥪" },
+        { "en": "water", "es": "agua", "img": "💧" },
+        { "en": "coffee", "es": "café", "img": "☕" },
+        { "en": "juice", "es": "jugo", "img": "🧃" },
+        { "en": "milk", "es": "leche", "img": "🥛" },
+        { "en": "tea", "es": "té", "img": "🍵" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Animales",
+      "words": [
+        { "en": "dog", "es": "perro", "img": "🐶" },
+        { "en": "cat", "es": "gato", "img": "🐱" },
+        { "en": "horse", "es": "caballo", "img": "🐴" },
+        { "en": "cow", "es": "vaca", "img": "🐮" },
+        { "en": "bird", "es": "pájaro", "img": "🐦" },
+        { "en": "fish", "es": "pez", "img": "🐟" },
+        { "en": "mouse", "es": "ratón", "img": "🐭" },
+        { "en": "sheep", "es": "oveja", "img": "🐑" },
+        { "en": "chicken", "es": "gallina, pollo", "img": "🐔" },
+        { "en": "elephant", "es": "elefante", "img": "🐘" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Números del 11 al 20",
+      "explain": "Del 13 al 19 terminan en **-teen** y el acento va al final: thir**TEEN**. Las decenas (30, 40…) terminan en **-ty** y el acento va al principio: **THIR**ty. Así distingues 13 de 30.",
+      "table": {
+        "columns": ["Número", "En inglés", "Ojo"],
+        "rows": [
+          ["11", "eleven", ""],
+          ["12", "twelve", ""],
+          ["13", "thirteen", "no *threeteen*"],
+          ["14", "fourteen", ""],
+          ["15", "fifteen", "no *fiveteen*"],
+          ["16", "sixteen", ""],
+          ["17", "seventeen", ""],
+          ["18", "eighteen", "una sola *t*"],
+          ["19", "nineteen", ""],
+          ["20", "twenty", ""]
+        ]
+      },
+      "tip": "Si no entiendes un número, pregunta: *Thirteen or thirty?* — *One-three or three-oh?*"
+    },
+    {
+      "type": "grammar",
+      "title": "Plurales: -s, -es, -ies e irregulares",
+      "explain": "Casi todo se hace plural agregando **-s**. Algunas palabras cambian un poco y otras son totalmente diferentes; esas hay que memorizarlas.",
+      "table": {
+        "columns": ["Regla", "Singular → plural", "Cuándo"],
+        "rows": [
+          ["+ s", "apple → ==apples==", "la mayoría"],
+          ["+ es", "sandwich → ==sandwiches==, glass → ==glasses==", "termina en s, sh, ch, x, z (y *tomato, potato*)"],
+          ["y → ies", "strawberry → ==strawberries==", "consonante + y"],
+          ["+ s", "toy → ==toys==", "vocal + y"],
+          ["f → ves", "knife → ==knives==", "algunas en f / fe"],
+          ["irregular", "man → ==men==, woman → ==women==, child → ==children==, mouse → ==mice==, person → ==people==", "de memoria"],
+          ["igual", "fish → ==fish==, sheep → ==sheep==", "no cambian"]
+        ]
+      },
+      "common_error": { "wrong": "two ~~sheeps~~, three ~~childs~~", "right": "two ==sheep==, three ==children==" }
+    },
+    {
+      "type": "grammar",
+      "title": "these are · they · preguntas con be",
+      "explain": "**these** = estos/estas (plural de *this*). Para no repetir cosas o personas en plural usamos **they** (ellos/ellas/esas cosas). En las preguntas con *be* el verbo va **antes** del sujeto.",
+      "formula": ["These are + plural → These are apples.", "Are these + plural? → Are these oranges? Yes, **they are**. / No, **they aren't**.", "Is it…? / Are they…? → Is it a cat? Are they dogs?"],
+      "examples": [
+        { "en": "==These are== my cats. ==They're== very small.", "es": "Estos son mis gatos. Son muy pequeños." },
+        { "en": "==Are these== your keys? Yes, ==they are==.", "es": "¿Son estas tus llaves? Sí." },
+        { "en": "==Is it== a mouse? No, ==it isn't==. ==It's== a bird.", "es": "¿Es un ratón? No. Es un pájaro." },
+        { "en": "What are these? ==They're== strawberries.", "es": "¿Qué son estos? Son fresas." }
+      ],
+      "tip": "Con plural nunca va *a / an*: **These are ~~an~~ apples** → **These are apples**.",
+      "common_error": { "wrong": "~~These is~~ my dogs.", "right": "These ==are== my dogs." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "QWvx1czzG4Y", "title": "Singular y plural en inglés", "channel": "Inglés con el Güero", "duration": "7:37" },
+        { "youtube": "vNy4xYiG7q8", "title": "Explicación de This, That, These, Those", "channel": "Inglés Paso a Paso con Lucie", "duration": "8:50" },
+        { "youtube": "qLXX1EaOzBE", "title": "50 nombres de animales en inglés", "channel": "7MLS - Inglés", "duration": "7:04" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-1b" },
+    {
+      "type": "speaking",
+      "title": "Nombra cosas en plural",
+      "dialog": [
+        { "who": "A", "en": "What are ==these==?", "es": "¿Qué son estos?" },
+        { "who": "B", "en": "==They're== grapes.", "es": "Son uvas." },
+        { "who": "A", "en": "==Are they== sweet?", "es": "¿Son dulces?" },
+        { "who": "B", "en": "Yes, ==they are==. And these are ==strawberries==.", "es": "Sí. Y estas son fresas." },
+        { "who": "A", "en": "What's your phone number?", "es": "¿Cuál es tu número de teléfono?" },
+        { "who": "B", "en": "It's ==five-five, one-three, one-eight, two-oh==.", "es": "" }
+      ],
+      "items": ["These are my ==…==. They're ==…==.", "I have ==two / three== ==(animal en plural)==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Plural of nouns: reglas y ejercicios", "url": "https://www.englisch-hilfen.de/en/grammar/plural.htm" },
+        { "title": "this, that, these, those", "url": "https://www.englisch-hilfen.de/en/grammar/this_that.htm" },
+        { "title": "Fruit: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/fruit.htm" },
+        { "title": "Animals: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/animals.htm" },
+        { "title": "Nouns: singular and plural (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-singular-and-plural" }
+      ]
+    }
+  ]
+}

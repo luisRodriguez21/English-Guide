@@ -1,0 +1,15 @@
+{
+  "id": "1-6b",
+  "title": "Contables, some / any y frecuencia",
+  "book": 1,
+  "section": "6B",
+  "questions": [
+    { "type": "choice", "prompt": "Can I have ___ water, please?", "options": ["a", "some", "any"], "answer": 1, "why": "*Water* es incontable y es una petición: **some**." },
+    { "type": "choice", "prompt": "There isn't ___ cheese.", "options": ["some", "any", "a"], "answer": 1, "why": "Negativo: **any**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["I need two breads.", "I need two loaves of bread.", "I need a bread."], "answer": 1, "why": "*Bread* es incontable; se cuenta con **a loaf / a slice of bread**." },
+    { "type": "choice", "prompt": "Are there ___ eggs?", "options": ["any", "some", "a"], "answer": 0, "why": "Pregunta con plural: **any**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["She drinks always tea.", "She always drinks tea.", "Always she drinks tea."], "answer": 1, "why": "El adverbio va **antes del verbo**: *always drinks*." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["He is never late.", "He never is late.", "Never he is late."], "answer": 0, "why": "Con *be* el adverbio va **después**: *is never*." },
+    { "type": "input", "prompt": "Completa con un adverbio (0 %): I ___ eat fish. I hate it!", "answer": "never", "why": "0 % = **never**." }
+  ]
+}

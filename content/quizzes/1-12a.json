@@ -1,0 +1,14 @@
+{
+  "id": "1-12a",
+  "title": "Preguntas con How y good at",
+  "book": 1,
+  "section": "12A",
+  "questions": [
+    { "type": "choice", "prompt": "___ do you go swimming? — Twice a week.", "options": ["How long", "How often", "How well"], "answer": 1, "why": "Frecuencia: **How often**." },
+    { "type": "choice", "prompt": "___ is your yoga class? — One hour.", "options": ["How long", "How often", "How much"], "answer": 0, "why": "Duración: **How long**." },
+    { "type": "choice", "prompt": "I'm really good ___ dancing.", "options": ["in", "for", "at"], "answer": 2, "why": "La frase es **good at**." },
+    { "type": "choice", "prompt": "He's bad at ___.", "options": ["cook", "cooking", "to cook"], "answer": 1, "why": "Después de *at* va verbo-**ing**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["I go hardly ever to the gym.", "I hardly ever go to the gym.", "Hardly ever I go to the gym."], "answer": 1, "why": "El adverbio va **antes del verbo**: *hardly ever go*." },
+    { "type": "input", "prompt": "Completa: How ___ do you speak English? — Pretty well.", "answer": "well", "why": "Nivel de una habilidad: **How well**." }
+  ]
+}

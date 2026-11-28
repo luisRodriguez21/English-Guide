@@ -13,9 +13,9 @@ class GuideController extends Controller
     {
         return view('home', [
             'books' => $this->content->books(),
-            'quizzes' => array_slice($this->content->quizzes(), 0, 2, true),
+            'quizzes' => array_filter([$this->content->quiz('1-1a'), $this->content->quiz('checkpoint-1')]),
             'decks' => $this->content->decks(),
-            'start' => ['n' => 3, 'id' => '8A', 'title' => $this->content->rich(3, '8A')['title'] ?? 'Libro 3 · 8A'],
+            'start' => ['n' => 1, 'id' => '1A', 'title' => $this->content->rich(1, '1A')['title'] ?? 'Libro 1 · 1A'],
         ]);
     }
 
@@ -35,6 +35,18 @@ class GuideController extends Controller
             'quizzes' => $this->content->quizzes(),
             'otherTitle' => $found['other'] ? $this->content->sectionTitle($found['other'], $this->content->rich($book, $found['other']['id'])) : null,
         ]);
+    }
+
+    public function checkpoint(int $book)
+    {
+        $cp = $this->content->checkpoint($book) ?? abort(404);
+
+        return view('checkpoint', $cp + ['content' => $this->content]);
+    }
+
+    public function resources()
+    {
+        return view('resources');
     }
 
     public function search(Request $request)
@@ -67,7 +79,8 @@ class GuideController extends Controller
         return view('quiz', [
             'quiz' => $data,
             'client' => $this->content->quizForClient($data),
-            'back' => isset($data['section']) ? Content::sectionUrl($data['book'], $data['section']) : route('practice'),
+            'back' => isset($data['section']) ? Content::sectionUrl($data['book'], $data['section'])
+                : ($data['kind'] === 'checkpoint' ? route('checkpoint', $data['book']) : route('practice')),
         ]);
     }
 

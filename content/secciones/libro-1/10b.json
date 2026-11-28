@@ -1,0 +1,106 @@
+{
+  "book": 1,
+  "section": "10B",
+  "title": "De compras: precios y comparativos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cosas para comprar y materiales",
+      "dictionary": false,
+      "words": [
+        { "en": "a leather jacket", "es": "chamarra de piel", "img": "🧥" },
+        { "en": "a cotton T-shirt", "es": "playera de algodón", "img": "👕" },
+        { "en": "a wool sweater", "es": "suéter de lana", "img": "🧶" },
+        { "en": "a silk scarf", "es": "mascada de seda", "img": "🧣" },
+        { "en": "a gold ring", "es": "anillo de oro", "img": "💍" },
+        { "en": "a silver necklace", "es": "collar de plata", "img": "📿" },
+        { "en": "sunglasses", "es": "lentes de sol", "img": "🕶️" },
+        { "en": "a plastic bag", "es": "bolsa de plástico", "img": "🛍️" },
+        { "en": "a wallet", "es": "cartera", "img": "👛" },
+        { "en": "boots", "es": "botas", "img": "👢" }
+      ],
+      "intro": "El material va **antes** de la cosa, como un adjetivo: *a **leather** jacket* (no *a jacket of leather*)."
+    },
+    {
+      "type": "grammar",
+      "title": "Precios y frases para comprar",
+      "formula": ["==How much is== this jacket? — ==It's== $45.99 (forty-five ninety-nine).", "==How much are== these boots? — ==They're== $80.", "Can I ==try it on==? · Do you have it ==in a smaller size==? · ==I'll take it==."],
+      "examples": [
+        { "en": "==How much is that== watch? — ==It's== $120.", "es": "¿Cuánto cuesta ese reloj? 120 dólares." },
+        { "en": "Excuse me, ==do you have this in blue==?", "es": "Disculpe, ¿lo tiene en azul?" }
+      ],
+      "tip": "Los precios se dicen rápido: **$12.50** = *twelve fifty*; **$3.99** = *three ninety-nine*."
+    },
+    {
+      "type": "grammar",
+      "title": "this one, that one, these, those (sin repetir la cosa)",
+      "explain": "Si ya sabemos de qué hablamos, no repetimos la cosa: usamos **this / that** solos o con **one / ones**.",
+      "examples": [
+        { "en": "Which bag do you like? — ==This one==. ==That one== is too expensive.", "es": "¿Cuál bolsa te gusta? Esta. Esa es demasiado cara." },
+        { "en": "I like ==these==, but ==those== are cheaper.", "es": "Me gustan estos, pero esos son más baratos." },
+        { "en": "The black shoes or the brown ==ones==? — The black ==ones==.", "es": "¿Los zapatos negros o los cafés? Los negros." }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Comparativos: más… que",
+      "explain": "Para comparar dos cosas: adjetivo corto + **-er than**; adjetivo largo: **more** + adjetivo + **than**.",
+      "table": {
+        "columns": ["Tipo", "Regla", "Ejemplo"],
+        "rows": [
+          ["1 sílaba", "+ er", "cheap → ==cheaper than==, old → ==older than=="],
+          ["termina en e", "+ r", "nice → ==nicer than=="],
+          ["consonante-vocal-consonante", "se dobla", "big → ==bigger than==, hot → ==hotter than=="],
+          ["termina en y", "y → ier", "pretty → ==prettier than==, easy → ==easier than=="],
+          ["2+ sílabas", "more + adj", "expensive → ==more expensive than=="],
+          ["irregulares", "de memoria", "good → ==better==, bad → ==worse=="]
+        ]
+      },
+      "examples": [
+        { "en": "The leather jacket is ==more expensive than== the cotton one.", "es": "La chamarra de piel es más cara que la de algodón." },
+        { "en": "This store is ==better than== that one.", "es": "Esta tienda es mejor que esa." }
+      ],
+      "common_error": { "wrong": "This is ~~more cheap~~ / ~~more cheaper~~.", "right": "This is ==cheaper==." }
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso de plurales difíciles",
+      "explain": "En compras aparecen muchos plurales con reglas especiales.",
+      "examples": [
+        { "en": "one dress → two ==dresses==; one watch → two ==watches==", "es": "s, sh, ch, x → **es**" },
+        { "en": "one scarf → two ==scarves==", "es": "f → **ves**" },
+        { "en": "pants, jeans, shorts, glasses, sunglasses ==are== always plural", "es": "Siempre plurales: *These jeans **are** nice.*" }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "IE2PnyNAgFI", "title": "Adjetivos comparativos en inglés: reglas y ejemplos", "channel": "Mr. Rivera", "duration": "16:51" },
+        { "youtube": "CL8kqtjMV5Y", "title": "Inglés para comprar ropa: oraciones y preguntas", "channel": "inglesamericano101", "duration": "11:54" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-10b" },
+    {
+      "type": "speaking",
+      "title": "En la tienda",
+      "dialog": [
+        { "who": "A", "en": "Can I help you?", "es": "¿Le ayudo?" },
+        { "who": "B", "en": "Yes. ==How much is== this wool sweater?", "es": "Sí. ¿Cuánto cuesta este suéter de lana?" },
+        { "who": "A", "en": "==It's== $60. ==This one== is cotton. It's ==cheaper==: $35.", "es": "60 dólares. Este es de algodón. Es más barato: 35." },
+        { "who": "B", "en": "Hmm, the wool one is ==warmer==. ==Can I try it on?==", "es": "Mmm, el de lana es más calientito. ¿Me lo puedo probar?" },
+        { "who": "A", "en": "Sure. The fitting rooms are over there.", "es": "Claro. Los probadores están allá." },
+        { "who": "B", "en": "It's perfect. ==I'll take it.==", "es": "Está perfecto. Me lo llevo." }
+      ],
+      "items": ["I think ==…== is ==…er / more…== than ==…==.", "How much ==is / are== ==…==?"]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Comparison of adjectives", "url": "https://www.englisch-hilfen.de/en/grammar/adjektive_steig.htm" },
+        { "title": "one, ones", "url": "https://www.englisch-hilfen.de/en/grammar/one.htm" },
+        { "title": "Sentences – At a souvenir shop", "url": "https://www.englisch-hilfen.de/en/words/souvenir.htm" },
+        { "title": "Comparison: adjectives (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "book": 1,
+  "section": "11B",
+  "title": "Familias: cuantificadores y no one",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Más familia",
+      "words": [
+        { "en": "aunt", "es": "tía", "img": "👩" },
+        { "en": "uncle", "es": "tío", "img": "👨" },
+        { "en": "niece", "es": "sobrina", "img": "👧" },
+        { "en": "nephew", "es": "sobrino", "img": "👦" },
+        { "en": "grandchildren", "es": "nietos", "img": "🧒" },
+        { "en": "mother-in-law", "es": "suegra", "img": "👵" },
+        { "en": "father-in-law", "es": "suegro", "img": "👴" },
+        { "en": "stepfather", "es": "padrastro", "img": "🧔" },
+        { "en": "twins", "es": "gemelos", "img": "👯" },
+        { "en": "only child", "dict": "only-child", "es": "hijo/a único/a", "img": "🧍" },
+        { "en": "single", "es": "soltero/a", "img": "🙋" },
+        { "en": "divorced", "es": "divorciado/a", "img": "💔" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Presente continuo: qué está pasando estos días",
+      "explain": "Además de “ahora mismo”, el presente continuo sirve para cosas **temporales** de estos días: *I'm living with my parents this year.*",
+      "formula": ["==Is== your sister ==working== these days? — Yes, ==she is==. / No, ==she isn't==.", "==What are== your kids ==doing== this summer? — ==They're taking== swimming classes."],
+      "examples": [
+        { "en": "My cousin ==is studying== in Canada this year.", "es": "Mi primo está estudiando en Canadá este año." },
+        { "en": "==Are== your parents ==living== in Monterrey now? — No, ==they aren't==.", "es": "¿Tus papás viven en Monterrey ahora? No." }
+      ],
+      "tip": "Compara: *She **works** in a bank* (siempre, permanente) vs. *She**'s working** from home this week* (temporal)."
+    },
+    {
+      "type": "grammar",
+      "title": "Cuantificadores: all, most, many, some, few, no one",
+      "explain": "Dicen **cuántos** de un grupo. Con personas: *of* + grupo.",
+      "table": {
+        "columns": ["Cuantificador", "%", "Ejemplo"],
+        "rows": [
+          ["==all== (of)", "100 %", "==All== my cousins live in Puebla."],
+          ["==nearly all== / ==most== (of)", "90 % / 75 %", "==Most== families eat together on Sundays."],
+          ["==many== / ==a lot of==", "60 %", "==A lot of== people have pets."],
+          ["==some==", "40 %", "==Some== couples don't have kids."],
+          ["==not many== / ==few==", "15 %", "==Few== people have ten children today."],
+          ["==no one== / ==nobody==", "0 %", "==No one== in my family smokes."]
+        ]
+      },
+      "tip": "**No one** ya es negativo: va con el verbo en **afirmativo** y en singular: *No one **lives** here.*",
+      "common_error": { "wrong": "No one ~~doesn't~~ ~~speak~~ English.", "right": "No one ==speaks== English." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "eoVzl9UWtXk", "title": "Todos / algunos / la mayoría / ninguno", "channel": "Aula de Inglés con Roberto", "duration": "7:33" },
+        { "youtube": "qfImtPRIRGc", "title": "Present continuous and past continuous in English", "channel": "Inglés con el Güero", "duration": "18:17" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-11b" },
+    {
+      "type": "speaking",
+      "title": "Habla de tu familia",
+      "dialog": [
+        { "who": "A", "en": "Do you have a big family?", "es": "¿Tienes una familia grande?" },
+        { "who": "B", "en": "Yes! I have ==six aunts== and ==a lot of cousins==.", "es": "¡Sí! Tengo seis tías y muchos primos." },
+        { "who": "A", "en": "==Are== your cousins ==studying==?", "es": "¿Tus primos están estudiando?" },
+        { "who": "B", "en": "==Most of them== are working. ==No one== is studying right now.", "es": "La mayoría trabaja. Nadie está estudiando ahorita." }
+      ],
+      "items": ["In my family, ==all / most / some== of us ==…==.", "No one in my family ==…s==.", "These days my ==…== is ==…ing==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Family, relatives: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/family1.htm" },
+        { "title": "Present tenses contrasted", "url": "https://www.englisch-hilfen.de/en/grammar/present_tenses_contrasted.htm" },
+        { "title": "Quantifiers (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/quantifiers" },
+        { "title": "No one, nobody (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/no-one-nobody" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1-9a",
+  "title": "Pasado simple",
+  "book": 1,
+  "section": "9A",
+  "questions": [
+    { "type": "choice", "prompt": "Yesterday I ___ English for two hours.", "options": ["studyed", "studied", "studed"], "answer": 1, "why": "Consonante + y → **ied**: studied." },
+    { "type": "choice", "prompt": "We ___ to the beach last summer.", "options": ["goed", "went", "go"], "answer": 1, "why": "*go* es irregular: **went**." },
+    { "type": "choice", "prompt": "Did you ___ the movie?", "options": ["saw", "see", "seen"], "answer": 1, "why": "Con *did* el verbo va en base: **see**." },
+    { "type": "choice", "prompt": "She ___ call me last night.", "options": ["doesn't", "didn't", "don't"], "answer": 1, "why": "Pasado negativo: **didn't**." },
+    { "type": "choice", "prompt": "Did they have fun? — Yes, ___.", "options": ["they had", "they did", "they do"], "answer": 1, "why": "Respuesta corta: **Yes, they did.**" },
+    { "type": "choice", "prompt": "¿Cómo suena la -ed de *visited*?", "options": ["/t/", "/d/", "/id/"], "answer": 2, "why": "Después de **t** o **d** suena **/id/**: visit-id." },
+    { "type": "input", "prompt": "Escribe el pasado: buy → ___", "answer": "bought", "why": "buy → **bought** (irregular)." },
+    { "type": "input", "prompt": "Escribe el pasado: stop → ___", "answer": "stopped", "why": "Consonante-vocal-consonante: se dobla la p → **stopped**." }
+  ]
+}

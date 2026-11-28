@@ -1,0 +1,100 @@
+{
+  "book": 1,
+  "section": "6B",
+  "title": "Comida: contables, some / any y frecuencia",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Grupos de alimentos",
+      "words": [
+        { "en": "cheese", "es": "queso", "img": "🧀" },
+        { "en": "yogurt", "es": "yogur", "img": "🥛" },
+        { "en": "butter", "es": "mantequilla", "img": "🧈" },
+        { "en": "rice", "es": "arroz", "img": "🍚" },
+        { "en": "pasta", "es": "pasta", "img": "🍝" },
+        { "en": "cereal", "es": "cereal", "img": "🥣" },
+        { "en": "tortillas", "es": "tortillas", "img": "🫓" },
+        { "en": "beans", "es": "frijoles", "img": "🫘" },
+        { "en": "chicken", "es": "pollo", "img": "🍗" },
+        { "en": "beef", "es": "carne de res", "img": "🥩" },
+        { "en": "fish", "es": "pescado", "img": "🐟" },
+        { "en": "eggs", "es": "huevos", "img": "🥚" },
+        { "en": "oil", "es": "aceite", "img": "🫗" },
+        { "en": "avocado", "es": "aguacate", "img": "🥑" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Contables e incontables",
+      "explain": "**Contables**: se pueden contar (*one egg, two eggs*); usan *a/an* y plural. **Incontables**: no se cuentan por unidades (*rice, milk, cheese*); no llevan *a/an* ni *s*. Para contarlos usas un recipiente: *a glass of milk*.",
+      "table": {
+        "columns": ["Contables", "Incontables", "Para contar los incontables"],
+        "rows": [
+          ["an apple, two apples", "rice", "==a bag of== rice"],
+          ["an egg, six eggs", "milk", "==a glass of== milk"],
+          ["a tortilla, ten tortillas", "bread", "==a loaf / a slice of== bread"],
+          ["a bean, beans", "cheese", "==a piece of== cheese"],
+          ["a cookie, cookies", "water", "==a bottle of== water"]
+        ]
+      },
+      "common_error": { "wrong": "I want ~~a rice~~ / two ~~breads~~.", "right": "I want ==some rice== / two ==slices of bread==." }
+    },
+    {
+      "type": "grammar",
+      "title": "some y any",
+      "explain": "**some** = algo de, unos: en **afirmativos** (y al ofrecer algo). **any** = nada de, ningún: en **negativos y preguntas**. Funcionan con plurales e incontables.",
+      "formula": ["+ There's ==some== cheese. I have ==some== eggs.", "– There isn't ==any== milk. We don't have ==any== beans.", "? Is there ==any== yogurt? Do you have ==any== tortillas?"],
+      "examples": [
+        { "en": "Would you like ==some== coffee?", "es": "¿Quieres café? (al ofrecer se usa *some*)" },
+        { "en": "We don't have ==any== oil. Let's buy ==some==.", "es": "No tenemos aceite. Compremos." }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbios de frecuencia",
+      "explain": "Dicen **qué tan seguido** haces algo. Van **antes del verbo**, pero **después de be**.",
+      "table": {
+        "columns": ["Adverbio", "%", "Ejemplo"],
+        "rows": [
+          ["always", "100 %", "I ==always== have breakfast."],
+          ["usually", "80 %", "We ==usually== eat chicken on Sundays."],
+          ["often", "60 %", "She ==often== drinks tea."],
+          ["sometimes", "40 %", "I ==sometimes== cook pasta."],
+          ["hardly ever", "10 %", "He ==hardly ever== eats fish."],
+          ["never", "0 %", "My kids are ==never== hungry in the morning."]
+        ]
+      },
+      "common_error": { "wrong": "I eat ~~always~~ rice.", "right": "I ==always eat== rice. (antes del verbo)" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "_QB5m-07tJg", "title": "When to use SOME and ANY in English", "channel": "Francisco Ochoa Inglés Fácil", "duration": "6:41" },
+        { "youtube": "70aq3hZhrXw", "title": "Adverbs of frequency in the simple present", "channel": "Francisco Ochoa Inglés Fácil", "duration": "11:53" },
+        { "youtube": "rYLM2xM3ybM", "title": "Countable and uncountable nouns in English", "channel": "Clases de inglés en español", "duration": "8:40" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-6b" },
+    {
+      "type": "speaking",
+      "title": "¿Qué comes normalmente?",
+      "dialog": [
+        { "who": "A", "en": "What do you ==usually== have for breakfast?", "es": "¿Qué desayunas normalmente?" },
+        { "who": "B", "en": "I ==usually== have ==some eggs== and coffee. I ==never== eat cereal.", "es": "Normalmente huevos y café. Nunca como cereal." },
+        { "who": "A", "en": "Is there ==any== milk in the fridge?", "es": "¿Hay leche en el refri?" },
+        { "who": "B", "en": "No, there isn't ==any==. But there's ==some== juice.", "es": "No hay. Pero hay jugo." }
+      ],
+      "items": ["For breakfast I ==always / usually== have ==…==.", "I ==never== eat ==…== because ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Countables and uncountables", "url": "https://www.englisch-hilfen.de/en/grammar/nouns_uncountables.htm" },
+        { "title": "some / any: explicación", "url": "https://www.englisch-hilfen.de/en/grammar/some_any.htm" },
+        { "title": "Adverbs of frequency", "url": "https://www.englisch-hilfen.de/en/grammar/adverbien1.htm" },
+        { "title": "Vegetables: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/vegetables.htm" },
+        { "title": "Countable and uncountable nouns (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "book": 1,
+  "section": "13B",
+  "title": "Describir a las personas",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Características físicas",
+      "dictionary": false,
+      "words": [
+        { "en": "short / long hair", "es": "pelo corto / largo", "img": "💇" },
+        { "en": "straight hair", "es": "pelo lacio", "img": "👩" },
+        { "en": "curly hair", "es": "pelo chino", "img": "👩‍🦱" },
+        { "en": "wavy hair", "es": "pelo ondulado", "img": "🌊" },
+        { "en": "blond / dark / red hair", "es": "pelo rubio / oscuro / pelirrojo", "img": "👱" },
+        { "en": "bald", "es": "calvo", "img": "👨‍🦲" },
+        { "en": "gray hair", "es": "canas", "img": "👴" },
+        { "en": "a beard / a mustache", "es": "barba / bigote", "img": "🧔" },
+        { "en": "brown / blue / green eyes", "es": "ojos cafés / azules / verdes", "img": "👀" },
+        { "en": "tall / short / medium height", "es": "alto / bajo / estatura media", "img": "📏" },
+        { "en": "slim / heavy", "es": "delgado / robusto", "img": "🧍" },
+        { "en": "in his twenties / thirties", "es": "de veintitantos / treinta y tantos", "img": "🎂" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas para describir a alguien",
+      "explain": "Cada pregunta pide un dato distinto. Ojo: **look like** es el físico; **be like** es la personalidad.",
+      "table": {
+        "columns": ["Pregunta", "Pide", "Respuesta"],
+        "rows": [
+          ["==What does== she ==look like==?", "físico en general", "She's tall and has curly hair."],
+          ["==What's== he ==like==?", "personalidad", "He's friendly and funny."],
+          ["==How tall is== he?", "estatura", "He's 1.80 m (five eleven)."],
+          ["==How old is== she?", "edad", "She's in her thirties."],
+          ["==What color is== his hair?", "color", "It's dark brown."],
+          ["==What is== she ==wearing==?", "ropa ahora", "A red dress and white sneakers."],
+          ["==Which one is== your brother?", "identificar", "The one with the glasses."]
+        ]
+      },
+      "examples": [
+        { "en": "She ==has== long, ==straight== hair and ==brown== eyes.", "es": "Tiene el pelo largo y lacio y ojos cafés. (pelo y ojos van con **have**)" },
+        { "en": "Which one is Luis? — ==The tall guy with the beard==.", "es": "¿Cuál es Luis? El alto de barba." }
+      ],
+      "tip": "Orden de adjetivos para el pelo: tamaño → forma → color: *long **curly** black hair*.",
+      "common_error": { "wrong": "She ~~is~~ blue eyes. / He has ~~hairs~~ black.", "right": "She ==has== blue eyes. / He has ==black hair==." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "x26avfZR5XI", "title": "How to describe people in English", "channel": "Archipelago School", "duration": "13:51" },
+        { "youtube": "NwwrFJ2H2xA", "title": "Cómo usar “look like” para hablar de apariencia", "channel": "Aula de Inglés con Roberto", "duration": "4:57" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-13b" },
+    {
+      "type": "speaking",
+      "title": "¿Cuál es? Encuentra a la persona",
+      "dialog": [
+        { "who": "A", "en": "I'm meeting your sister at the airport. ==What does she look like?==", "es": "Voy por tu hermana al aeropuerto. ¿Cómo es físicamente?" },
+        { "who": "B", "en": "She's ==medium height== and ==slim==. She has ==short, wavy, red hair==.", "es": "Es de estatura media y delgada. Tiene el pelo corto, ondulado y pelirrojo." },
+        { "who": "A", "en": "==How old is she?==", "es": "¿Cuántos años tiene?" },
+        { "who": "B", "en": "She's ==in her twenties==. Today ==she's wearing== a green jacket.", "es": "Veintitantos. Hoy trae una chamarra verde." }
+      ],
+      "items": ["My best friend is ==…==. He / She has ==…== hair and ==…== eyes.", "He / She is ==…== (personalidad)."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Order of adjectives", "url": "https://www.englisch-hilfen.de/en/grammar/adjectives_order.htm" },
+        { "title": "Describing a picture", "url": "https://www.englisch-hilfen.de/en/words/describing_pictures.htm" },
+        { "title": "Questions with who and what", "url": "https://www.englisch-hilfen.de/en/grammar/frage6.htm" }
+      ]
+    }
+  ]
+}

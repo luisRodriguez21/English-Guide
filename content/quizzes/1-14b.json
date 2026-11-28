@@ -1,0 +1,16 @@
+{
+  "id": "1-14b",
+  "title": "Conjunciones, adverbios y should",
+  "book": 1,
+  "section": "14B",
+  "questions": [
+    { "type": "choice", "prompt": "Paris is beautiful, ___ it's very expensive.", "options": ["and", "but", "so"], "answer": 1, "why": "Contraste: **but**." },
+    { "type": "choice", "prompt": "The museum was closed, ___ we went to a café.", "options": ["because", "so", "or"], "answer": 1, "why": "Resultado: **so** (por eso)." },
+    { "type": "choice", "prompt": "I love New York ___ there's always something to do.", "options": ["because", "so", "but"], "answer": 0, "why": "Razón: **because**." },
+    { "type": "choice", "prompt": "Please drive ___.", "options": ["careful", "carefully", "care"], "answer": 1, "why": "Cómo se hace → adverbio: **carefully**." },
+    { "type": "choice", "prompt": "She speaks English very ___.", "options": ["good", "well", "goodly"], "answer": 1, "why": "Adverbio irregular: good → **well**." },
+    { "type": "choice", "prompt": "You ___ try the croissants. They're delicious!", "options": ["should", "should to", "shoulds"], "answer": 0, "why": "*should* + verbo base, sin *to*." },
+    { "type": "input", "prompt": "Adverbio: quick → ___", "answer": "quickly", "why": "quick + **ly** = quickly." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "should", "I", "see", "in", "Paris"], "answer": "What should I see in Paris", "why": "Wh- + **should** + sujeto + verbo." }
+  ]
+}

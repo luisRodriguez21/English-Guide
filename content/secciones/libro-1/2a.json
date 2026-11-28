@@ -1,0 +1,92 @@
+{
+  "book": 1,
+  "section": "2A",
+  "title": "Pronombres personales y el verbo be",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Pronombres personales (sujeto)",
+      "explain": "Son las palabras que hacen la acción. En inglés **siempre** se dicen; no se pueden quitar como en español (*Soy de México* → *I am from Mexico*).",
+      "table": {
+        "columns": ["Inglés", "Español", "Ejemplo"],
+        "rows": [
+          ["I", "yo", "==I=='m Luis."],
+          ["you", "tú / usted / ustedes", "==You=='re late."],
+          ["he", "él", "==He=='s a doctor."],
+          ["she", "ella", "==She=='s from Peru."],
+          ["it", "eso (cosas, animales)", "==It=='s cold."],
+          ["we", "nosotros/as", "==We=='re friends."],
+          ["they", "ellos / ellas", "==They=='re at school."]
+        ]
+      },
+      "tip": "**I** siempre va con mayúscula, aunque esté a mitad de la oración.",
+      "common_error": { "wrong": "~~Is~~ very tall.", "right": "==He's== very tall. (el sujeto no se quita)" }
+    },
+    {
+      "type": "grammar",
+      "title": "El verbo be: afirmativo, negativo y preguntas",
+      "explain": "*Be* es **ser** y **estar** al mismo tiempo. Tiene tres formas en presente: **am, is, are**. Para negar se agrega **not**; para preguntar se pone el verbo **antes** del sujeto.",
+      "table": {
+        "columns": ["Afirmativo", "Negativo", "Pregunta"],
+        "rows": [
+          ["I ==am== (I'm)", "I ==am not== (I'm not)", "==Am== I…?"],
+          ["you / we / they ==are== (you're)", "==are not== (aren't)", "==Are== you…?"],
+          ["he / she / it ==is== (he's)", "==is not== (isn't)", "==Is== she…?"]
+        ]
+      },
+      "examples": [
+        { "en": "Shakira ==is== from Colombia.", "es": "Shakira es de Colombia." },
+        { "en": "We ==aren't== tired.", "es": "No estamos cansados." },
+        { "en": "==Are== you a student? Yes, I ==am==. / No, I'==m not==.", "es": "¿Eres estudiante? Sí. / No." },
+        { "en": "==Is== it expensive? No, it ==isn't==.", "es": "¿Es caro? No." }
+      ],
+      "tip": "Para responder rápido, repite el verbo de la pregunta: **Are** you…? → Yes, I **am**. **Is** he…? → No, he **isn't**.",
+      "common_error": { "wrong": "I ~~amn't~~ hungry.", "right": "I'==m not== hungry. (*amn't* no existe)" }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Números del 21 al 50",
+      "dictionary": false,
+      "intro": "Las decenas se unen con guion: **twenty-one**, **thirty-five**. El 40 es **forty** (sin *u*).",
+      "words": [
+        { "en": "21 twenty-one", "es": "veintiuno" },
+        { "en": "22 twenty-two", "es": "veintidós" },
+        { "en": "25 twenty-five", "es": "veinticinco" },
+        { "en": "30 thirty", "es": "treinta" },
+        { "en": "33 thirty-three", "es": "treinta y tres" },
+        { "en": "40 forty", "es": "cuarenta" },
+        { "en": "44 forty-four", "es": "cuarenta y cuatro" },
+        { "en": "48 forty-eight", "es": "cuarenta y ocho" },
+        { "en": "50 fifty", "es": "cincuenta" }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "rFZQmXjALbU", "title": "All English pronouns explained easily", "channel": "Alejo Lopera Inglés", "duration": "9:46" },
+        { "youtube": "xeoYcCAnQlU", "title": "Sentences with the verb to be: affirmative, negative and interrogative", "channel": "Ingles Fácil - ALEMA", "duration": "6:03" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-2a" },
+    {
+      "type": "speaking",
+      "title": "Preguntas de sí o no",
+      "dialog": [
+        { "who": "A", "en": "==Are you== from Mexico City?", "es": "¿Eres de la Ciudad de México?" },
+        { "who": "B", "en": "No, ==I'm not==. I'm from Puebla. ==Are you== a teacher?", "es": "No. Soy de Puebla. ¿Eres maestra?" },
+        { "who": "A", "en": "Yes, ==I am==. ==Is== your brother a student?", "es": "Sí. ¿Tu hermano es estudiante?" },
+        { "who": "B", "en": "Yes, ==he is==. He's twenty-two.", "es": "Sí. Tiene veintidós." }
+      ],
+      "items": ["I'm ==…== years old.", "I'm not ==…==. I'm ==…==.", "My best friend is ==…==. She / He is from ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Personal pronouns: explicación", "url": "https://www.englisch-hilfen.de/en/grammar/pronomen.htm" },
+        { "title": "The verb be: forms and short forms", "url": "https://www.englisch-hilfen.de/en/grammar/be.htm" },
+        { "title": "Be (Cambridge Grammar)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/be" },
+        { "title": "Numbers: cardinal and ordinal", "url": "https://www.englisch-hilfen.de/en/grammar/zahlen.htm" }
+      ]
+    }
+  ]
+}

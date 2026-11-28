@@ -33,6 +33,9 @@ class GuideTest extends TestCase
             foreach ($quiz['questions'] as $q) {
                 if ($q['type'] === 'order') {
                     $this->assertEqualsCanonicalizing(explode(' ', $q['answer']), $q['words'], "$id: palabras y respuesta no coinciden");
+                } elseif ($q['type'] === 'input') {
+                    $this->assertIsString($q['answer'], "$id: la respuesta escrita debe ser texto");
+                    $this->assertStringContainsString('___', $q['prompt'], "$id: falta el espacio ___");
                 } else {
                     $this->assertArrayHasKey($q['answer'], $q['options'], "$id: la respuesta no está entre las opciones");
                 }

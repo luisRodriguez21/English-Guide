@@ -1,0 +1,15 @@
+{
+  "id": "1-5b",
+  "title": "There is / there are",
+  "book": 1,
+  "section": "5B",
+  "questions": [
+    { "type": "choice", "prompt": "___ a big sofa in the living room.", "options": ["There is", "There are", "Have"], "answer": 0, "why": "Uno: **There is** (there's)." },
+    { "type": "choice", "prompt": "___ three bedrooms in my house.", "options": ["There is", "There are", "It has"], "answer": 1, "why": "Varios: **There are**." },
+    { "type": "choice", "prompt": "There aren't ___ chairs in the kitchen.", "options": ["a", "some", "any"], "answer": 2, "why": "Negativo con plural: **any**." },
+    { "type": "choice", "prompt": "___ a garage? — No, there isn't.", "options": ["Are there", "Is there", "There is"], "answer": 1, "why": "Pregunta en singular: **Is there…?**" },
+    { "type": "choice", "prompt": "How many windows ___?", "options": ["are there", "there are", "is there"], "answer": 0, "why": "En la pregunta se invierte: **are there**." },
+    { "type": "choice", "prompt": "Do you have a yard? — Yes, ___.", "options": ["I have", "I do", "I am"], "answer": 1, "why": "Respuesta corta con *do*: **Yes, I do.**" },
+    { "type": "input", "prompt": "Completa: There ___ a refrigerator, but there isn't a stove.", "answer": "is", "accept": ["'s"], "why": "Uno: **There is** a refrigerator." }
+  ]
+}

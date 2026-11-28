@@ -1,0 +1,78 @@
+{
+  "book": 1,
+  "section": "11A",
+  "title": "Música, películas y planes: How about…?",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Música, películas y TV",
+      "dictionary": false,
+      "words": [
+        { "en": "pop", "es": "pop", "img": "🎤" },
+        { "en": "rock", "es": "rock", "img": "🎸" },
+        { "en": "reggaeton", "es": "reguetón", "img": "💃" },
+        { "en": "classical music", "es": "música clásica", "img": "🎻" },
+        { "en": "jazz", "es": "jazz", "img": "🎷" },
+        { "en": "an action movie", "es": "película de acción", "img": "💥" },
+        { "en": "a comedy", "es": "comedia", "img": "😂" },
+        { "en": "a horror movie", "es": "película de terror", "img": "👻" },
+        { "en": "a romantic movie", "es": "película romántica", "img": "❤️" },
+        { "en": "an animated movie", "es": "película animada", "img": "🧸" },
+        { "en": "a series", "es": "una serie", "img": "📺" },
+        { "en": "the news", "es": "las noticias", "img": "📰" },
+        { "en": "a reality show", "es": "reality show", "img": "🎥" },
+        { "en": "a game show", "es": "programa de concursos", "img": "🎲" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Gustos: love, like, don't like, hate",
+      "explain": "Del más positivo al más negativo. Después de estos verbos puedes poner una **cosa** o un **verbo-ing**.",
+      "formula": ["😍 I ==love== jazz. · 🙂 I ==like== comedies. · 😐 I ==don't mind== the news. · 🙁 I ==don't like== horror movies. · 😠 I ==hate== reality shows.", "I love ==watching== series. / She hates ==dancing==."],
+      "examples": [
+        { "en": "==Do you like== Taylor Swift? — Yes, I ==love her==!", "es": "¿Te gusta Taylor Swift? ¡Sí, me encanta!" },
+        { "en": "==What kind of== movies ==do you like==? — I like ==action movies==.", "es": "¿Qué tipo de películas te gustan? Me gustan las de acción." }
+      ],
+      "tip": "Para opinar: **I think** it's great / boring / funny. Para estar de acuerdo: **Me too.** / **Me neither.** (con negativo).",
+      "common_error": { "wrong": "~~I like it the horror movies~~.", "right": "I like ==horror movies==. (sin *the* para hablar en general)" }
+    },
+    {
+      "type": "grammar",
+      "title": "Invitar con How about…? y Would you like…?",
+      "explain": "**How about…?** propone algo de forma casual; va seguido de un **sustantivo o verbo-ing**. **Would you like to…?** es más formal; va con **to + verbo**.",
+      "formula": ["==How about== a movie tonight? / ==How about going== to a concert?", "==Would you like to== go to a concert? — I'd love to! / I'm sorry, I can't."],
+      "examples": [
+        { "en": "I'm bored. — ==How about watching== a series?", "es": "Estoy aburrido. ¿Qué tal si vemos una serie?" },
+        { "en": "==Would you like to== see Coldplay with me? — ==I'd love to, but== I ==have to== work.", "es": "¿Te gustaría ir a ver a Coldplay conmigo? Me encantaría, pero tengo que trabajar." }
+      ],
+      "common_error": { "wrong": "How about ~~go~~ to the movies?", "right": "How about ==going== to the movies?" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "DZMAtPNSsRs", "title": "Conversación: likes y dislikes en inglés", "channel": "Inglés 3.0", "duration": "2:04" },
+        { "youtube": "dzXGGntTkmM", "title": "Tipos de películas en inglés", "channel": "Lexicon Learner", "duration": "3:17" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-11a" },
+    {
+      "type": "speaking",
+      "title": "Gustos e invitaciones",
+      "dialog": [
+        { "who": "A", "en": "==What kind of music do you like?==", "es": "¿Qué tipo de música te gusta?" },
+        { "who": "B", "en": "I ==love== rock, but I ==don't like== reggaeton.", "es": "Me encanta el rock, pero no me gusta el reguetón." },
+        { "who": "A", "en": "==Me neither!== ==How about going== to a rock concert on Saturday?", "es": "¡A mí tampoco! ¿Qué tal si vamos a un concierto de rock el sábado?" },
+        { "who": "B", "en": "==I'd love to.== What time?", "es": "Me encantaría. ¿A qué hora?" }
+      ],
+      "items": ["I love ==…== but I hate ==…==.", "How about ==…ing== this weekend?"]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Sentences – At the cinema", "url": "https://www.englisch-hilfen.de/en/words/kino.htm" },
+        { "title": "Gerund (verb + -ing)", "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm" },
+        { "title": "Would like (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-like" }
+      ]
+    }
+  ]
+}

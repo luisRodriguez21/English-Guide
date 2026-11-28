@@ -1,0 +1,107 @@
+{
+  "book": 1,
+  "section": "6A",
+  "title": "Trabajos, lugares de trabajo y preguntas",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Trabajos y dónde se hacen",
+      "dictionary": false,
+      "words": [
+        { "en": "cashier → store", "es": "cajero/a → tienda", "img": "🏪" },
+        { "en": "waiter → restaurant", "es": "mesero/a → restaurante", "img": "🍽️" },
+        { "en": "receptionist → hotel", "es": "recepcionista → hotel", "img": "🛎️" },
+        { "en": "accountant → office", "es": "contador/a → oficina", "img": "📊" },
+        { "en": "salesperson → mall", "es": "vendedor/a → centro comercial", "img": "🛍️" },
+        { "en": "dentist → clinic", "es": "dentista → consultorio", "img": "🦷" },
+        { "en": "pharmacist → pharmacy", "es": "farmacéutico/a → farmacia", "img": "💊" },
+        { "en": "programmer → company", "es": "programador/a → empresa", "img": "💻" },
+        { "en": "construction worker → building site", "es": "albañil → obra", "img": "🏗️" },
+        { "en": "flight attendant → airplane", "es": "sobrecargo → avión", "img": "🛫" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Para describir un trabajo",
+      "words": [
+        { "en": "interesting", "es": "interesante" },
+        { "en": "boring", "es": "aburrido" },
+        { "en": "easy", "es": "fácil" },
+        { "en": "difficult", "es": "difícil" },
+        { "en": "dangerous", "es": "peligroso" },
+        { "en": "stressful", "es": "estresante" },
+        { "en": "well-paid", "es": "bien pagado" },
+        { "en": "exciting", "es": "emocionante" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Hablar de tu trabajo en presente simple",
+      "explain": "El trabajo es una rutina, así que va en **presente simple**. Tres verbos útiles: **work** (trabajar), **do** (hacer) y **be** (ser).",
+      "formula": ["I ==work== in / at + lugar → I work ==at a bank== / ==in an office==.", "I ==work for== + empresa → I work for Bimbo.", "I'm ==a / an== + profesión → I'm an accountant."],
+      "examples": [
+        { "en": "==What do you do?== — ==I'm a== nurse. I ==work at== a hospital.", "es": "¿A qué te dedicas? Soy enfermera. Trabajo en un hospital." },
+        { "en": "My uncle ==works for== a big company. He ==sells== cars.", "es": "Mi tío trabaja para una empresa grande. Vende coches." },
+        { "en": "Does she ==like== her job? Yes, she ==does==.", "es": "¿Le gusta su trabajo? Sí." }
+      ],
+      "tip": "**What do you do?** = ¿A qué te dedicas? (no es “¿qué estás haciendo?”).",
+      "common_error": { "wrong": "I ~~am work~~ in a store.", "right": "I ==work== in a store." }
+    },
+    {
+      "type": "grammar",
+      "title": "El adjetivo: después de be o antes del sustantivo",
+      "explain": "El adjetivo puede ir **después de be** o **antes de la cosa**. Nunca después de la cosa, y nunca en plural.",
+      "examples": [
+        { "en": "My job ==is interesting==.", "es": "Mi trabajo es interesante. (después de *be*)" },
+        { "en": "I have ==an interesting job==.", "es": "Tengo un trabajo interesante. (antes del sustantivo)" },
+        { "from": "a job difficult", "en": "a ==difficult job==", "es": "un trabajo difícil" }
+      ],
+      "tip": "Ojo con el artículo: *a* job pero *an* interesting job, porque ahora la siguiente palabra empieza con vocal."
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas con where, what y how",
+      "table": {
+        "columns": ["Pregunta", "Para saber", "Respuesta"],
+        "rows": [
+          ["==What== do you do?", "profesión", "I'm a waiter."],
+          ["==Where== do you work?", "lugar", "At a restaurant downtown."],
+          ["==How== do you get to work?", "transporte / manera", "By bus. / I walk."],
+          ["==What time== do you start?", "hora", "At 8:00."],
+          ["==How== do you like it?", "opinión", "I love it! It's exciting."]
+        ]
+      },
+      "common_error": { "wrong": "Where ~~you work~~?", "right": "Where ==do you work==?" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "Xb-4r2I_e2M", "title": "Las profesiones en inglés: occupations", "channel": "Inglés Paso a Paso con Lucie", "duration": "22:31" },
+        { "youtube": "Pqean81lpS4", "title": "Práctica interactiva en inglés básico de trabajo", "channel": "Kale Anders", "duration": "26:32" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-6a" },
+    {
+      "type": "speaking",
+      "title": "¿A qué te dedicas?",
+      "dialog": [
+        { "who": "A", "en": "==What do you do?==", "es": "¿A qué te dedicas?" },
+        { "who": "B", "en": "I'm ==a programmer==. I work ==for a software company==.", "es": "Soy programador. Trabajo para una empresa de software." },
+        { "who": "A", "en": "==Where== is your office?", "es": "¿Dónde está tu oficina?" },
+        { "who": "B", "en": "I ==work from home== on Mondays and Fridays.", "es": "Trabajo desde casa lunes y viernes." },
+        { "who": "A", "en": "==How do you like== it?", "es": "¿Qué te parece?" },
+        { "who": "B", "en": "It's ==interesting==, but it's ==stressful== sometimes.", "es": "Es interesante, pero a veces es estresante." }
+      ],
+      "items": ["I'm ==a / an== ==…==. I work ==at / in / for== ==…==.", "My job is ==…== and ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Jobs: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/jobs1.htm" },
+        { "title": "Work and employment", "url": "https://www.englisch-hilfen.de/en/words/jobs.htm" },
+        { "title": "Questions in the simple present", "url": "https://www.englisch-hilfen.de/en/grammar/frage4.htm" },
+        { "title": "Wh- questions (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/questions-wh-questions" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1-10a",
+  "title": "Pronombres objeto e invitaciones",
+  "book": 1,
+  "section": "10A",
+  "questions": [
+    { "type": "choice", "prompt": "Is that your brother? I don't know ___.", "options": ["he", "him", "his"], "answer": 1, "why": "Después del verbo va el objeto: **him**." },
+    { "type": "choice", "prompt": "Can you help ___? We're lost.", "options": ["we", "our", "us"], "answer": 2, "why": "Objeto de *we*: **us**." },
+    { "type": "choice", "prompt": "These flowers are for my grandparents. I bought ___ for ___.", "options": ["it / they", "them / them", "they / them"], "answer": 1, "why": "Las flores = **them**; para ellos = **for them**." },
+    { "type": "choice", "prompt": "Would you like ___ dinner with me?", "options": ["have", "to have", "having"], "answer": 1, "why": "*Would like* + **to** + verbo." },
+    { "type": "choice", "prompt": "Respuesta amable para aceptar:", "options": ["I'd love to!", "No, I don't.", "I like."], "answer": 0, "why": "**I'd love to!** = ¡Me encantaría!" },
+    { "type": "choice", "prompt": "She can't talk now. She's ___ the phone.", "options": ["in", "at", "on"], "answer": 2, "why": "Frase fija: **on the phone**." },
+    { "type": "input", "prompt": "Completa: I'm sorry, I can't. I have ___ work late.", "answer": "to", "why": "*have* + **to** + verbo = tener que." }
+  ]
+}

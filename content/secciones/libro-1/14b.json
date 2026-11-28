@@ -1,0 +1,86 @@
+{
+  "book": 1,
+  "section": "14B",
+  "title": "Recomendar lugares: conjunciones, adverbios y should",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Conjunciones: and, but, or, so, because",
+      "explain": "Unen dos ideas en una oración y hacen que hables con más fluidez.",
+      "table": {
+        "columns": ["Conjunción", "Sirve para", "Ejemplo"],
+        "rows": [
+          ["==and==", "agregar", "Paris is beautiful ==and== romantic."],
+          ["==but==", "contrastar", "New York is exciting, ==but== it's expensive."],
+          ["==or==", "opciones", "You can take the subway ==or== a taxi."],
+          ["==so==", "resultado (por eso)", "It was raining, ==so== we visited a museum."],
+          ["==because==", "razón (porque)", "I love Lyon ==because== the food is amazing."]
+        ]
+      },
+      "tip": "**so** = consecuencia; **because** = causa. *I was tired, **so** I slept.* / *I slept **because** I was tired.*",
+      "common_error": { "wrong": "I stayed home ~~because of~~ I was sick.", "right": "I stayed home ==because== I was sick." }
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbios de modo e intensificadores",
+      "explain": "Los **adverbios de modo** dicen **cómo** se hace algo; casi todos son adjetivo + **-ly** y van **después** del verbo. Los **intensificadores** (*very, really, pretty, too*) van antes de un adjetivo o adverbio.",
+      "table": {
+        "columns": ["Adjetivo", "Adverbio", "Ejemplo"],
+        "rows": [
+          ["slow", "==slowly==", "Please speak ==slowly==."],
+          ["quick", "==quickly==", "The waiter served us ==quickly==."],
+          ["careful", "==carefully==", "Drive ==carefully== in Paris!"],
+          ["easy", "==easily==", "You can ==easily== walk there."],
+          ["good", "==well== (irregular)", "She speaks French ==well==."],
+          ["fast / hard", "==fast== / ==hard== (iguales)", "He works ==hard==."]
+        ]
+      },
+      "examples": [
+        { "en": "The Eiffel Tower is ==really== tall, and the view is ==pretty== amazing.", "es": "La Torre Eiffel es altísima y la vista es bastante increíble." },
+        { "en": "Times Square is ==too== crowded for me.", "es": "Times Square está demasiado lleno para mí. (**too** = demasiado, algo negativo)" }
+      ],
+      "common_error": { "wrong": "She sings ~~good~~.", "right": "She sings ==well==." }
+    },
+    {
+      "type": "grammar",
+      "title": "can y should para sugerencias",
+      "explain": "**can** = opción posible (*puedes*). **should** = recomendación (*deberías*). Las dos van con verbo base, sin *to* y sin *-s*.",
+      "formula": ["You ==can== take a boat tour on the Seine.", "You ==should== visit the Louvre early in the morning.", "You ==shouldn't== go to Times Square at night. It's too crowded.", "==What should== I see in New York? — You ==should== see Central Park."],
+      "examples": [
+        { "en": "In New York you ==can== see a Broadway show, and you ==should== try a bagel!", "es": "En Nueva York puedes ver un show de Broadway y deberías probar un bagel." },
+        { "en": "==Should== I take a taxi? — No, you ==should== take the subway. It's cheaper.", "es": "¿Tomo un taxi? No, deberías tomar el metro. Es más barato." }
+      ],
+      "common_error": { "wrong": "You should ~~to visit~~ / She ~~shoulds~~ go.", "right": "You should ==visit== / She ==should go==." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "rne5VwOH538", "title": "Cómo usar and, but, or y because: linking ideas", "channel": "Gr8 inglés", "duration": "3:56" },
+        { "youtube": "nOSFjbfLE0A", "title": "Adverbios de modo en inglés", "channel": "Inglés con el Güero", "duration": "14:27" },
+        { "youtube": "260nyXu5bWc", "title": "Cómo usar SHOULD y SHOULDN'T correctamente", "channel": "Francisco Ochoa Inglés Fácil", "duration": "8:10" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-14b" },
+    {
+      "type": "speaking",
+      "title": "Recomienda una ciudad",
+      "dialog": [
+        { "who": "A", "en": "I'm going to New York next month. ==What should I do?==", "es": "Voy a Nueva York el próximo mes. ¿Qué debería hacer?" },
+        { "who": "B", "en": "You ==should== walk across the Brooklyn Bridge. It's ==really== beautiful.", "es": "Deberías cruzar caminando el puente de Brooklyn. Es muy bonito." },
+        { "who": "A", "en": "==Can== I visit the Statue of Liberty?", "es": "¿Puedo visitar la Estatua de la Libertad?" },
+        { "who": "B", "en": "Yes, you ==can== take a ferry, ==but== buy tickets ==early== ==because== they sell out ==quickly==.", "es": "Sí, puedes tomar un ferry, pero compra boletos temprano porque se acaban rápido." }
+      ],
+      "items": ["If you go to ==(ciudad)==, you should ==…== because ==…==.", "You can ==…== or ==…==, but you shouldn't ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Conjunctions and fillers", "url": "https://www.englisch-hilfen.de/en/grammar/conjunctions.htm" },
+        { "title": "Adverbs: form and position", "url": "https://www.englisch-hilfen.de/en/grammar/adverbien.htm" },
+        { "title": "good or well", "url": "https://www.englisch-hilfen.de/en/words/good_well.htm" },
+        { "title": "Should (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/should" },
+        { "title": "Conjunctions (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions" }
+      ]
+    }
+  ]
+}

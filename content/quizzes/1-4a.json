@@ -1,0 +1,16 @@
+{
+  "id": "1-4a",
+  "title": "Posesivos, presente continuo y adjetivos",
+  "book": 1,
+  "section": "4A",
+  "questions": [
+    { "type": "choice", "prompt": "Is this Carlos's jacket? Yes, it's ___.", "options": ["him", "his", "he's"], "answer": 1, "why": "Pronombre posesivo de *he*: **his**." },
+    { "type": "choice", "prompt": "We love ___ new apartment.", "options": ["our", "ours", "us"], "answer": 0, "why": "Antes de una cosa va el adjetivo: **our** apartment." },
+    { "type": "choice", "prompt": "That umbrella isn't mine. It's ___.", "options": ["her", "hers", "she"], "answer": 1, "why": "Sin cosa después: pronombre **hers**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["I have a car red.", "I have a red car.", "I have a reds car."], "answer": 1, "why": "El adjetivo va **antes** del sustantivo y no cambia: **a red car**." },
+    { "type": "choice", "prompt": "Look! It ___.", "options": ["snows", "is snowing", "snowing"], "answer": 1, "why": "Pasa **ahora**: presente continuo, **is snowing**." },
+    { "type": "choice", "prompt": "This is ___ car.", "options": ["my father's", "the car of my father", "my father"], "answer": 0, "why": "Para personas se usa **'s**: **my father's car**." },
+    { "type": "input", "prompt": "Completa con -ing: She is ___ (wear) a black dress.", "answer": "wearing", "why": "wear + ing = **wearing**." },
+    { "type": "input", "prompt": "Completa con -ing: They are ___ (run) in the park.", "answer": "running", "why": "*run* termina en consonante-vocal-consonante: se dobla la n → **running**." }
+  ]
+}

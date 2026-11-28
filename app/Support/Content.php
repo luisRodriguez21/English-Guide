@@ -101,6 +101,41 @@ class Content
         return route('section', ['book' => $n, 'section' => strtolower($id)]);
     }
 
+    /** Enlace al diccionario Cambridge inglés–español para una palabra o expresión corta. */
+    public static function dictionaryUrl(string $word): string
+    {
+        $slug = trim(preg_replace('/[^a-z0-9]+/', '-', strtolower(preg_replace('/\s*\(.*?\)/', '', $word))), '-');
+
+        return 'https://dictionary.cambridge.org/dictionary/english-spanish/'.$slug;
+    }
+
+    /** Nombre corto del sitio de un enlace externo, para la etiqueta. */
+    public static function sourceName(string $url): string
+    {
+        $host = parse_url($url, PHP_URL_HOST) ?? '';
+
+        return match (true) {
+            str_contains($host, 'cambridge.org') => 'Cambridge',
+            str_contains($host, 'englisch-hilfen.de') => 'Englisch-hilfen',
+            str_contains($host, 'youtube.com') => 'YouTube',
+            str_contains($host, 'britishcouncil.org') => 'British Council',
+            default => preg_replace('/^www\./', '', $host),
+        };
+    }
+
+    /** Checkpoint de un libro: lecciones que repasa y su quiz mixto (si existe). */
+    public function checkpoint(int $n): ?array
+    {
+        $book = $this->book($n);
+        $cp = $book ? collect($book['lessons'])->firstWhere('checkpoint', true) : null;
+        if (! $cp) {
+            return null;
+        }
+        $lessons = collect($book['lessons'])->filter(fn ($l) => ! $l['checkpoint'] && $l['number'] <= $cp['after'])->values()->all();
+
+        return ['book' => $book, 'after' => $cp['after'], 'lessons' => $lessons, 'quiz' => $this->quiz("checkpoint-$n")];
+    }
+
     /* ---------------- quizzes ---------------- */
 
     /** @return array<string, array> todos los quizzes, ya resueltos (los mixtos traen sus preguntas) */
@@ -121,6 +156,7 @@ class Content
                     ->all();
             }
             $all[$id]['where'] = $q['label'] ?? 'Libro '.$q['book'].' · '.$q['section'];
+            $all[$id]['kind'] = isset($q['mixed_from']) ? (str_starts_with($id, 'checkpoint') ? 'checkpoint' : 'mix') : 'topic';
         }
         // Por tema primero (en orden de libro y sección), luego los mixtos.
         uasort($all, fn ($a, $b) => [isset($a['mixed_from']), $a['book'], (int) ($a['section'] ?? 0)] <=> [isset($b['mixed_from']), $b['book'], (int) ($b['section'] ?? 0)]);
@@ -147,6 +183,7 @@ class Content
                 'options' => $q['options'] ?? null,
                 'words' => $q['words'] ?? null,
                 'answer' => $q['answer'],
+                'accept' => $q['accept'] ?? null,
                 'why' => Inline::toHtml($q['why']),
             ])->all(),
         ];
@@ -154,31 +191,42 @@ class Content
 
     /* ---------------- tarjetas (flashcards) ---------------- */
 
-    /** Un mazo por cada bloque de phrasal verbs del contenido propio. */
+    /**
+     * Mazos de tarjetas: uno por lección con el vocabulario (Libro 1) y uno por bloque de phrasal verbs.
+     * Cada tarjeta: front (inglés), img opcional, es, y extras opcionales (meaning, forms, example).
+     */
     public function decks(): array
     {
         $decks = [];
         foreach ($this->richSections() as $r) {
+            $lesson = (int) $r['section'];
             foreach ($r['data']['blocks'] as $block) {
-                if ($block['type'] !== 'phrasal_verbs') {
-                    continue;
+                if ($block['type'] === 'phrasal_verbs') {
+                    $decks[$r['book'].'-pv-'.strtolower($r['section'])] = [
+                        'id' => $r['book'].'-pv-'.strtolower($r['section']),
+                        'book' => $r['book'],
+                        'label' => 'Phrasal verbs · Lección '.$lesson,
+                        'kind' => 'Phrasal verb',
+                        'cards' => collect($block['items'])->map(fn ($p) => [
+                            'front' => $p['verb'],
+                            'es' => $p['es'],
+                            'meaning' => $p['meaning'],
+                            'forms' => implode(' · ', [$p['forms']['past'], $p['forms']['participle'], $p['forms']['ing']]),
+                            'example' => Inline::plain($p['example']),
+                        ])->all(),
+                    ];
                 }
-                $decks[] = [
-                    'id' => $r['book'].'-'.strtolower($r['section']),
-                    'label' => 'Lección '.(int) $r['section'],
-                    'where' => 'Libro '.$r['book'].' · '.$r['section'],
-                    'cards' => collect($block['items'])->map(fn ($p) => [
-                        'front' => $p['verb'],
-                        'es' => $p['es'],
-                        'meaning' => $p['meaning'],
-                        'forms' => implode(' · ', [$p['forms']['past'], $p['forms']['participle'], $p['forms']['ing']]),
-                        'example' => Inline::plain($p['example']),
-                    ])->all(),
-                ];
+                if ($block['type'] === 'vocabulary') {
+                    $id = $r['book'].'-voc-'.strtolower($r['section']);
+                    $decks[$id] ??= ['id' => $id, 'book' => $r['book'], 'label' => 'Vocabulario · '.$r['section'], 'kind' => 'Vocabulario', 'cards' => []];
+                    foreach ($block['words'] as $w) {
+                        $decks[$id]['cards'][] = ['front' => $w['en'], 'img' => $w['img'] ?? null, 'es' => $w['es']];
+                    }
+                }
             }
         }
 
-        return $decks;
+        return collect($decks)->sortBy(fn ($d) => sprintf('%d-%s-%03d', $d['book'], $d['kind'], (int) preg_replace('/\D/', '', $d['label'])))->values()->all();
     }
 
     /* ---------------- buscador ---------------- */

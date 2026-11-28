@@ -7,26 +7,32 @@
     <section class="stack" x-data="flashcards(@js($decks))">
         <div class="section-h">
             <h2>Tarjetas</h2>
-            <div class="chips">
-                <template x-for="d in decks" :key="d.id">
-                    <button type="button" class="chip" :class="deck === d.id && 'on'" @click="choose(d.id)" x-text="d.label"></button>
-                </template>
-            </div>
         </div>
+        <label class="select">
+            <span class="muted" style="font-size:.85rem">Mazo</span>
+            <select x-model="deck" @change="reset()">
+                @foreach (collect($decks)->groupBy('book')->sortKeys() as $bookN => $group)
+                    <optgroup label="Libro {{ $bookN }}">
+                        @foreach ($group as $d)<option value="{{ $d['id'] }}">{{ $d['label'] }} ({{ count($d['cards']) }})</option>@endforeach
+                    </optgroup>
+                @endforeach
+            </select>
+        </label>
         <template x-if="card">
             <div class="stack">
                 <div class="fc" :class="flip && 'flip'" role="button" tabindex="0" aria-label="Voltear tarjeta" @click="flip = !flip" @keydown.enter.prevent="flip = !flip" @keydown.space.prevent="flip = !flip">
                     <div class="fc-in">
                         <div class="fc-face">
-                            <span class="eyebrow" x-text="`Phrasal verb · quedan ${queue.length} de ${current.cards.length}`"></span>
+                            <span class="eyebrow" x-text="`${current.kind} · quedan ${queue.length} de ${current.cards.length}`"></span>
                             <span class="w" x-text="card.front"></span>
                             <span class="muted">¿Qué significa? Toca para voltear</span>
                         </div>
                         <div class="fc-face fc-back">
+                            <span class="pic" x-show="card.img" x-text="card.img" style="font-size:3rem;line-height:1"></span>
                             <span class="w" style="font-size:1.6rem" x-text="card.es"></span>
-                            <span class="muted"><i x-text="card.meaning"></i></span>
-                            <span style="font-family:var(--mono);font-size:.85rem" x-text="card.forms"></span>
-                            <span x-text="card.example"></span>
+                            <span class="muted" x-show="card.meaning"><i x-text="card.meaning"></i></span>
+                            <span style="font-family:var(--mono);font-size:.85rem" x-show="card.forms" x-text="card.forms"></span>
+                            <span x-show="card.example" x-text="card.example"></span>
                         </div>
                     </div>
                 </div>
@@ -39,7 +45,7 @@
         <template x-if="!card && current">
             <div class="card fc-done">
                 <h3>Terminaste este mazo</h3>
-                <p class="muted" x-text="`Te sabes las ${known} tarjetas de la ${current.label.toLowerCase()}.`"></p>
+                <p class="muted" x-text="`Te sabes las ${known} tarjetas de ${current.label}.`"></p>
                 <button type="button" class="btn" @click="reset()">Repasar otra vez</button>
             </div>
         </template>

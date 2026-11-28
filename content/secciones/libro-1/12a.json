@@ -1,0 +1,88 @@
+{
+  "book": 1,
+  "section": "12A",
+  "title": "Rutinas y ejercicio: How often…? good at",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Ejercicio y tiempo libre",
+      "dictionary": false,
+      "words": [
+        { "en": "go to the gym", "es": "ir al gimnasio", "img": "🏋️" },
+        { "en": "lift weights", "es": "levantar pesas", "img": "💪" },
+        { "en": "go for a walk", "es": "salir a caminar", "img": "🚶" },
+        { "en": "ride a bike", "es": "andar en bici", "img": "🚲" },
+        { "en": "do Pilates", "es": "hacer pilates", "img": "🧘" },
+        { "en": "play cards", "es": "jugar cartas", "img": "🃏" },
+        { "en": "hang out with friends", "es": "salir con amigos", "img": "🍻" },
+        { "en": "walk the dog", "es": "pasear al perro", "img": "🐕" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso: adverbios de frecuencia",
+      "explain": "Recuerda: **antes del verbo**, pero **después de be**. *Sometimes* y *usually* también pueden ir al principio.",
+      "formula": ["always · almost always · usually · often · sometimes · hardly ever · almost never · never"],
+      "examples": [
+        { "en": "I ==hardly ever== go to the gym on Sundays.", "es": "Casi nunca voy al gimnasio los domingos." },
+        { "en": "==Sometimes== I go for a walk after dinner.", "es": "A veces salgo a caminar después de cenar." },
+        { "en": "She's ==always== tired on Mondays.", "es": "Siempre está cansada los lunes." }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas con How",
+      "table": {
+        "columns": ["Pregunta", "Pide", "Respuesta"],
+        "rows": [
+          ["==How often== do you exercise?", "frecuencia", "Three times a week."],
+          ["==How long== do you spend at the gym?", "duración", "About an hour."],
+          ["==How well== do you swim?", "nivel", "Pretty well. / Not very well."],
+          ["==How good== are you at tennis?", "nivel", "I'm OK."],
+          ["==How many== hours do you sleep?", "cantidad (contable)", "Seven."]
+        ]
+      },
+      "common_error": { "wrong": "~~How much often~~ do you run?", "right": "==How often== do you run?" }
+    },
+    {
+      "type": "grammar",
+      "title": "be good at / be bad at",
+      "explain": "Para decir que algo **se te da**. Después de *at* va una **cosa** o un **verbo-ing**.",
+      "formula": ["be + good / great / bad / terrible + at + cosa o verbo-ing"],
+      "examples": [
+        { "en": "Serena Williams ==is great at== tennis.", "es": "Serena Williams es buenísima para el tenis." },
+        { "en": "I'==m terrible at== cooking.", "es": "Soy malísimo para cocinar." },
+        { "en": "==Are you good at== math? — Not really.", "es": "¿Eres bueno para las matemáticas? No mucho." }
+      ],
+      "common_error": { "wrong": "I'm good ~~in~~ / ~~for~~ soccer. / I'm good at ~~swim~~.", "right": "I'm good ==at== soccer. / I'm good at ==swimming==." }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "EJiUcCYrs-Y", "title": "Tipos de preguntas con HOW: how many, how much, how often, how long", "channel": "Englishbox", "duration": "5:21" },
+        { "youtube": "Kskzgq_pWn0", "title": "Good at / bad at: inglés en 3 minutos", "channel": "Daniel Welsch", "duration": "3:12" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-12a" },
+    {
+      "type": "speaking",
+      "title": "Tu rutina de ejercicio",
+      "dialog": [
+        { "who": "A", "en": "==How often== do you exercise?", "es": "¿Qué tan seguido haces ejercicio?" },
+        { "who": "B", "en": "I ==usually== go to the gym ==four times a week==.", "es": "Normalmente voy al gimnasio cuatro veces por semana." },
+        { "who": "A", "en": "Wow! ==How long== do you spend there?", "es": "¡Wow! ¿Cuánto tiempo pasas ahí?" },
+        { "who": "B", "en": "==About an hour==. And you? ==Are you good at== sports?", "es": "Como una hora. ¿Y tú? ¿Eres bueno para los deportes?" },
+        { "who": "A", "en": "No, ==I'm terrible at== sports, but I ==often== go for a walk.", "es": "No, soy malísimo, pero salgo a caminar seguido." }
+      ],
+      "items": ["I'm good at ==…== but I'm bad at ==…==.", "I ==…== ==(frecuencia)==, for about ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Adverbs of frequency: word order", "url": "https://www.englisch-hilfen.de/en/grammar/adverbien1.htm" },
+        { "title": "How (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/how" },
+        { "title": "Hobbies: conversación", "url": "https://www.englisch-hilfen.de/en/words/hobbies.htm" }
+      ]
+    }
+  ]
+}

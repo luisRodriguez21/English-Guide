@@ -1,0 +1,15 @@
+{
+  "id": "1-11a",
+  "title": "Gustos y How about…?",
+  "book": 1,
+  "section": "11A",
+  "questions": [
+    { "type": "choice", "prompt": "How about ___ pizza tonight?", "options": ["order", "ordering", "to order"], "answer": 1, "why": "*How about* + verbo-**ing**." },
+    { "type": "choice", "prompt": "Would you like ___ to the concert?", "options": ["come", "coming", "to come"], "answer": 2, "why": "*Would you like* + **to** + verbo." },
+    { "type": "choice", "prompt": "I don't like horror movies. — ___", "options": ["Me too.", "Me neither.", "I do too."], "answer": 1, "why": "Para estar de acuerdo con un negativo: **Me neither.**" },
+    { "type": "choice", "prompt": "She loves ___ to music.", "options": ["listen", "listening", "listens"], "answer": 1, "why": "*love* + verbo-**ing**." },
+    { "type": "choice", "prompt": "Elige la correcta:", "options": ["I like the comedies.", "I like comedies.", "I like comedy movies them."], "answer": 1, "why": "En general, sin *the*: **I like comedies.**" },
+    { "type": "choice", "prompt": "Rechazar amablemente:", "options": ["No.", "I'd like to, but I'm busy.", "I don't want."], "answer": 1, "why": "**I'd like to, but…** suena amable." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "kind", "of", "movies", "do", "you", "like"], "answer": "What kind of movies do you like", "why": "**What kind of** + cosa + do you like?" }
+  ]
+}

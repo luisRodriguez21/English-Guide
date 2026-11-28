@@ -5,7 +5,7 @@
     use App\Support\Content;
     $n = $book['n'];
     $url = Content::sectionUrl($n, $section['id']);
-    $jumpLabels = ['phrasal_verbs' => 'Expresiones', 'grammar' => 'Gramática', 'vocabulary' => 'Vocabulario', 'quiz' => 'Quiz', 'speaking' => 'Speaking'];
+    $jumpLabels = ['phrasal_verbs' => 'Expresiones', 'vocabulary' => 'Vocabulario', 'grammar' => 'Gramática', 'videos' => 'Video', 'quiz' => 'Quiz', 'speaking' => 'Speaking', 'links' => 'Más práctica'];
     $jumps = $rich ? collect($rich['blocks'])->pluck('type')->unique()->map(fn ($t) => [$t, $jumpLabels[$t] ?? $t])->values() : collect();
 @endphp
 <div class="wrap" x-data x-init="$store.progress.visit({{ $n }}, @js($section['id']), @js($title), @js($url))">

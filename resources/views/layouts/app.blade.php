@@ -24,6 +24,10 @@
     <nav class="rail" aria-label="Principal">
         <a class="brand" href="{{ route('home') }}">English <span>Guide</span></a>
         @include('partials.nav', ['active' => $tab ?? null, 'rail' => true])
+        <div class="rail-extra">
+            <a class="tab {{ ($tab ?? null) === 'resources' ? 'on' : '' }}" href="{{ route('resources') }}"><span class="ic">@include('partials.icon', ['name' => 'book'])</span>Recursos</a>
+            <a class="tab" href="https://dictionary.cambridge.org/dictionary/english-spanish/" target="_blank" rel="noopener"><span class="ic">@include('partials.icon', ['name' => 'external'])</span>Diccionario</a>
+        </div>
         <p class="foot">Sin cuenta: tu avance se guarda solo en este dispositivo.</p>
     </nav>
     <div class="main">
@@ -33,6 +37,7 @@
             @endisset
             <a class="brand" href="{{ route('home') }}">English <span>Guide</span></a>
             <span class="spacer"></span>
+            <a class="iconbtn mobile-only" href="{{ route('resources') }}" aria-label="Recursos: diccionario, páginas y videos" title="Recursos">@include('partials.icon', ['name' => 'book', 'size' => 22])</a>
             @include('partials.theme-buttons')
         </div></header>
         <main id="contenido">

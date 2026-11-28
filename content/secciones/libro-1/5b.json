@@ -1,0 +1,98 @@
+{
+  "book": 1,
+  "section": "5B",
+  "title": "La casa: there is / there are",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cuartos de la casa",
+      "words": [
+        { "en": "living room", "es": "sala", "img": "🛋️" },
+        { "en": "kitchen", "es": "cocina", "img": "🍳" },
+        { "en": "bedroom", "es": "recámara", "img": "🛏️" },
+        { "en": "bathroom", "es": "baño", "img": "🛁" },
+        { "en": "dining room", "es": "comedor", "img": "🍽️" },
+        { "en": "garage", "es": "cochera", "img": "🚗" },
+        { "en": "yard", "es": "patio, jardín", "img": "🌿" },
+        { "en": "apartment", "es": "departamento", "img": "🏢" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Muebles y cosas de la casa",
+      "words": [
+        { "en": "sofa", "es": "sillón", "img": "🛋️" },
+        { "en": "bed", "es": "cama", "img": "🛏️" },
+        { "en": "table", "es": "mesa", "img": "🪑" },
+        { "en": "chair", "es": "silla", "img": "🪑" },
+        { "en": "lamp", "es": "lámpara", "img": "💡" },
+        { "en": "mirror", "es": "espejo", "img": "🪞" },
+        { "en": "refrigerator", "es": "refrigerador", "img": "🧊" },
+        { "en": "stove", "es": "estufa", "img": "🔥" },
+        { "en": "shower", "es": "regadera", "img": "🚿" },
+        { "en": "closet", "es": "clóset", "img": "🚪" },
+        { "en": "window", "es": "ventana", "img": "🪟" },
+        { "en": "bookcase", "es": "librero", "img": "📚" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "There is / there are = hay",
+      "explain": "**there is** (there's) para **uno** o cosas que no se cuentan. **there are** para **varios**. Para negar: **there isn't a…** / **there aren't any…**",
+      "table": {
+        "columns": ["", "Singular", "Plural"],
+        "rows": [
+          ["Afirmativo", "There ==is a== sofa.", "There ==are two== bedrooms."],
+          ["Negativo", "There ==isn't a== garage.", "There ==aren't any== chairs."],
+          ["Pregunta", "==Is there a== yard?", "==Are there any== windows?"],
+          ["Respuesta corta", "Yes, there ==is==. / No, there ==isn't==.", "Yes, there ==are==. / No, there ==aren't==."]
+        ]
+      },
+      "examples": [
+        { "en": "==There's a== big mirror in the bathroom.", "es": "Hay un espejo grande en el baño." },
+        { "en": "==There are three== bedrooms in my house.", "es": "Hay tres recámaras en mi casa." },
+        { "en": "==There aren't any== chairs in the kitchen.", "es": "No hay sillas en la cocina." },
+        { "en": "==How many== bathrooms ==are there==? — ==There are two==.", "es": "¿Cuántos baños hay? Hay dos." }
+      ],
+      "tip": "**any** se usa en negativos y preguntas con plural: *Are there **any** windows?*",
+      "common_error": { "wrong": "~~Have~~ two bedrooms in my house.", "right": "==There are== two bedrooms in my house. (*hay* no se dice con *have*)" }
+    },
+    {
+      "type": "grammar",
+      "title": "Respuestas cortas en presente simple",
+      "explain": "A una pregunta con *do / does* se responde con **do / does / don't / doesn't**, sin repetir el verbo.",
+      "examples": [
+        { "en": "Do you live in a house? — No, I ==don't==. I live in an apartment.", "es": "¿Vives en una casa? No. Vivo en un departamento." },
+        { "en": "Does your apartment have a balcony? — Yes, it ==does==.", "es": "¿Tu depa tiene balcón? Sí." }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "iI_-rzo6cOE", "title": "Cómo usar “there is” y “there are” en inglés: cómo decir “hay”", "channel": "Inglés con el Güero", "duration": "13:03" },
+        { "youtube": "L67R0gX-h5A", "title": "Partes de la casa en inglés y español", "channel": "Inglés Paso a Paso con Lucie", "duration": "18:47" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-5b" },
+    {
+      "type": "speaking",
+      "title": "Describe tu casa",
+      "dialog": [
+        { "who": "A", "en": "Do you live in a house or an apartment?", "es": "¿Vives en casa o departamento?" },
+        { "who": "B", "en": "In an apartment. ==There are two bedrooms== and ==one bathroom==.", "es": "En un departamento. Hay dos recámaras y un baño." },
+        { "who": "A", "en": "==Is there a== balcony?", "es": "¿Hay balcón?" },
+        { "who": "B", "en": "Yes, ==there is==. But ==there isn't a== garage.", "es": "Sí. Pero no hay cochera." }
+      ],
+      "items": ["I live in a ==house / an apartment==. There are ==…== bedrooms.", "In my living room there's a ==…== and there are ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "there is / there are: explicación", "url": "https://www.englisch-hilfen.de/en/grammar/there_is_there_are.htm" },
+        { "title": "House, flat, apartment: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/house.htm" },
+        { "title": "Kitchen: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/kitchen.htm" },
+        { "title": "There is / there are (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-are" }
+      ]
+    }
+  ]
+}

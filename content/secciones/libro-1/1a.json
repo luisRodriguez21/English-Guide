@@ -1,0 +1,129 @@
+{
+  "book": 1,
+  "section": "1A",
+  "title": "Profesiones, artículos y this / it",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Profesiones",
+      "words": [
+        { "en": "teacher", "es": "maestro/a", "img": "👩‍🏫" },
+        { "en": "doctor", "es": "doctor/a", "img": "🧑‍⚕️" },
+        { "en": "nurse", "es": "enfermero/a", "img": "👩‍⚕️" },
+        { "en": "engineer", "es": "ingeniero/a", "img": "👷" },
+        { "en": "chef", "es": "chef, cocinero/a", "img": "🧑‍🍳" },
+        { "en": "police officer", "es": "policía", "img": "👮" },
+        { "en": "firefighter", "es": "bombero/a", "img": "🧑‍🚒" },
+        { "en": "student", "es": "estudiante", "img": "🧑‍🎓" },
+        { "en": "artist", "es": "artista", "img": "🧑‍🎨" },
+        { "en": "farmer", "es": "agricultor/a", "img": "🧑‍🌾" },
+        { "en": "mechanic", "es": "mecánico/a", "img": "🧑‍🔧" },
+        { "en": "pilot", "es": "piloto", "img": "🧑‍✈️" }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Edificios y lugares de la ciudad",
+      "words": [
+        { "en": "school", "es": "escuela", "img": "🏫" },
+        { "en": "hospital", "es": "hospital", "img": "🏥" },
+        { "en": "bank", "es": "banco", "img": "🏦" },
+        { "en": "hotel", "es": "hotel", "img": "🏨" },
+        { "en": "restaurant", "es": "restaurante", "img": "🍽️" },
+        { "en": "office", "es": "oficina", "img": "🏢" },
+        { "en": "airport", "es": "aeropuerto", "img": "✈️" },
+        { "en": "store", "es": "tienda", "img": "🏪" },
+        { "en": "park", "es": "parque", "img": "🌳" },
+        { "en": "house", "es": "casa", "img": "🏠" },
+        { "en": "post office", "es": "oficina de correos", "img": "🏤" },
+        { "en": "church", "es": "iglesia", "img": "⛪" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "El alfabeto y los números 0 a 10",
+      "explain": "Deletrear (*spell*) tu nombre es de lo primero que te piden: *How do you spell that?* Las letras que más confunden a quien habla español son las vocales y la **G / J**.",
+      "table": {
+        "columns": ["Letra", "Suena como", "Truco"],
+        "rows": [
+          ["A", "ei", "como en *day*"],
+          ["E", "i", "como en *see*"],
+          ["I", "ai", "como en *my*"],
+          ["G", "yi", "como en *jeans*"],
+          ["J", "yei", "como en *jay*"],
+          ["H", "eich", "la h no suena en *hour*"],
+          ["R", "ar", "como en *car*"],
+          ["W", "dábel-iu", "“doble u”"],
+          ["Y", "uai", "como *why*"],
+          ["Z", "zi (EE. UU.) / zed (UK)", "las dos son correctas"]
+        ]
+      },
+      "formula": ["0 zero (oh) · 1 one · 2 two · 3 three · 4 four · 5 five", "6 six · 7 seven · 8 eight · 9 nine · 10 ten"],
+      "examples": [
+        { "en": "My name is Ana. ==A-N-A==.", "es": "Me llamo Ana. A-N-A." },
+        { "en": "My phone number is ==five-five, two-oh-eight, nine-one-three==.", "es": "En los teléfonos el 0 se dice *oh*." }
+      ],
+      "tip": "En los números de teléfono el 0 casi siempre se dice **oh**, y los números se dicen uno por uno."
+    },
+    {
+      "type": "grammar",
+      "title": "Artículos: a, an, the",
+      "explain": "**a / an** = un, una: algo que se menciona por primera vez o uno cualquiera. **the** = el, la, los, las: algo específico, que ya sabemos cuál es. *An* va antes de **sonido** de vocal, no de letra.",
+      "formula": ["**a** + sonido de consonante → a doctor, a bank, a university (*iu*)", "**an** + sonido de vocal → an engineer, an apple, an hour (la h no suena)", "**the** + algo específico → the bank on Main Street, the sun"],
+      "examples": [
+        { "en": "She is ==a== nurse.", "es": "Ella es enfermera. (En inglés la profesión lleva *a/an*.)" },
+        { "en": "He is ==an== artist.", "es": "Él es artista." },
+        { "en": "It's ==an== hour from here.", "es": "Está a una hora de aquí. *Hour* empieza con sonido de vocal." },
+        { "en": "There's a hospital near my house. ==The== hospital is new.", "es": "Primera vez: *a*. Segunda vez, ya sabemos cuál: *the*." },
+        { "en": "Frida Kahlo is ==an== artist from Mexico.", "es": "Frida Kahlo es una artista de México." }
+      ],
+      "tip": "Escucha el sonido, no la letra: **a** university (suena *iu*), **an** hour (suena *aur*).",
+      "common_error": { "wrong": "She is ~~nurse~~.", "right": "She is ==a== nurse. (con profesiones siempre *a/an*)" }
+    },
+    {
+      "type": "grammar",
+      "title": "this is / that is · el pronombre it",
+      "explain": "**this** = esto/este (cerca de ti). **that** = eso/aquello (lejos). Para no repetir la cosa usamos **it** (no hay “él/ella” para cosas).",
+      "formula": ["This is + a/an + cosa → This is a pen.", "Is this + a/an + cosa? → Is this a pen? Yes, **it** is. / No, **it** isn't.", "That is (That's) + … → That's the airport."],
+      "examples": [
+        { "en": "==This is== my office. ==It's== small.", "es": "Esta es mi oficina. Es pequeña." },
+        { "en": "==Is this== your phone? Yes, ==it is==.", "es": "¿Es este tu teléfono? Sí." },
+        { "en": "==That's== the hotel. ==It's== very old.", "es": "Ese es el hotel. Es muy viejo." },
+        { "en": "What's ==that==? ==It's== a post office.", "es": "¿Qué es eso? Es una oficina de correos." }
+      ],
+      "tip": "En respuestas cortas no se contrae: **Yes, it is.** (no *Yes, it's*).",
+      "common_error": { "wrong": "~~Is a pen.~~", "right": "==It's== a pen. (en inglés siempre va sujeto)" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "b6nAjOS0XGo", "title": "Articles a, an and the", "channel": "LearnFree en Español", "duration": "2:32" },
+        { "youtube": "rsZ3-GpyKUM", "title": "Pronombres demostrativos: this, that, these, those", "channel": "Inglés con el Güero", "duration": "10:44" },
+        { "youtube": "I2SaZnEjmZw", "title": "Aprende el abecedario en inglés con un experto en pronunciación", "channel": "Marcus Carter", "duration": "14:14" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-1a" },
+    {
+      "type": "speaking",
+      "title": "Preséntate y nombra cosas",
+      "dialog": [
+        { "who": "A", "en": "What's ==this==?", "es": "¿Qué es esto?" },
+        { "who": "B", "en": "==It's a== bank.", "es": "Es un banco." },
+        { "who": "A", "en": "And what's ==that==?", "es": "¿Y eso?" },
+        { "who": "B", "en": "==That's an== airport.", "es": "Eso es un aeropuerto." },
+        { "who": "A", "en": "How do you spell *airport*?", "es": "¿Cómo se deletrea *airport*?" },
+        { "who": "B", "en": "A-I-R-P-O-R-T.", "es": "" }
+      ],
+      "items": ["I'm ==a / an== ==(tu profesión)==.", "My name is ==…==. That's ==(deletrea tu nombre)==.", "This is my ==…==. It's ==…==."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Indefinite article a / an (explicación y ejercicios)", "url": "https://www.englisch-hilfen.de/en/grammar/artikel2.htm" },
+        { "title": "Definite article the", "url": "https://www.englisch-hilfen.de/en/grammar/artikel.htm" },
+        { "title": "a, an and the: guía completa", "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the" },
+        { "title": "Jobs: vocabulario con ejercicios", "url": "https://www.englisch-hilfen.de/en/words/jobs1.htm" }
+      ]
+    }
+  ]
+}

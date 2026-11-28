@@ -1,0 +1,104 @@
+{
+  "book": 1,
+  "section": "4B",
+  "title": "La hora y qué está haciendo la gente",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Decir la hora",
+      "explain": "Hay dos formas. La **fácil**: dices la hora y los minutos tal cual (*nine fifteen*). La **clásica**: *past* (y pico) y *to* (para las). Las dos se entienden igual.",
+      "table": {
+        "columns": ["Hora", "Fácil", "Clásica"],
+        "rows": [
+          ["7:00", "seven ==o'clock==", "seven o'clock"],
+          ["7:05", "seven oh-five", "five ==past== seven"],
+          ["7:15", "seven fifteen", "a ==quarter past== seven"],
+          ["7:30", "seven thirty", "==half past== seven"],
+          ["7:45", "seven forty-five", "a ==quarter to== eight"],
+          ["7:50", "seven fifty", "ten ==to== eight"]
+        ]
+      },
+      "examples": [
+        { "en": "==What time is it?== — It's ==ten thirty==.", "es": "¿Qué hora es? Son las diez y media." },
+        { "en": "The class is ==at 7:00 PM==.", "es": "La clase es a las 7 de la noche." }
+      ],
+      "tip": "**o'clock** solo se usa con horas exactas: *three o'clock*, nunca *three fifteen o'clock*."
+    },
+    {
+      "type": "grammar",
+      "title": "Expresiones de tiempo: in, at, AM, PM",
+      "explain": "**AM** = de medianoche a mediodía. **PM** = de mediodía a medianoche. Con la hora exacta va **at**; con partes del día va **in the**… excepto *at night*.",
+      "table": {
+        "columns": ["Con at", "Con in the"],
+        "rows": [
+          ["==at== 6:30", "==in the== morning"],
+          ["==at== noon (mediodía)", "==in the== afternoon"],
+          ["==at== midnight (medianoche)", "==in the== evening"],
+          ["==at== night", ""]
+        ]
+      },
+      "examples": [
+        { "en": "I get up ==at 6 AM==, ==in the morning==.", "es": "Me levanto a las 6 de la mañana." },
+        { "en": "We have dinner ==at night==.", "es": "Cenamos en la noche." }
+      ],
+      "common_error": { "wrong": "~~in the night~~", "right": "==at night==" }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Acciones de ahora mismo",
+      "dictionary": false,
+      "words": [
+        { "en": "eating", "es": "comiendo", "img": "🍽️" },
+        { "en": "sleeping", "es": "durmiendo", "img": "😴" },
+        { "en": "working", "es": "trabajando", "img": "💼" },
+        { "en": "studying", "es": "estudiando", "img": "📚" },
+        { "en": "cooking", "es": "cocinando", "img": "🍳" },
+        { "en": "watching TV", "es": "viendo la tele", "img": "📺" },
+        { "en": "reading", "es": "leyendo", "img": "📖" },
+        { "en": "driving", "es": "manejando", "img": "🚗" },
+        { "en": "talking on the phone", "es": "hablando por teléfono", "img": "📞" },
+        { "en": "running", "es": "corriendo", "img": "🏃" }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas Wh- con presente continuo",
+      "explain": "Para preguntar qué está pasando: **Wh- + am/is/are + sujeto + verbo-ing**.",
+      "formula": ["What + are you + doing? → ==What are you doing?==", "Where + is she + going? → ==Where is she going?==", "Who + is he + talking to? → ==Who is he talking to?=="],
+      "examples": [
+        { "en": "==What are you doing?== — I'm ==cooking== dinner.", "es": "¿Qué estás haciendo? Estoy cocinando la cena." },
+        { "en": "==Where are== the kids ==going==? — To the park.", "es": "¿A dónde van los niños? Al parque." },
+        { "en": "==Why is== he ==laughing==? — Because the movie is funny.", "es": "¿Por qué se ríe? Porque la película es chistosa." }
+      ],
+      "common_error": { "wrong": "What ~~you are doing~~?", "right": "What ==are you doing==?" }
+    },
+    {
+      "type": "videos",
+      "items": [
+        { "youtube": "uQ6E_Gu_IgU", "title": "How to tell and ask for the time in English", "channel": "Francisco Ochoa Inglés Fácil", "duration": "14:46" },
+        { "youtube": "Bcz-le6qEWk", "title": "El presente continuo en inglés: explicación sencilla", "channel": "Mr. Rivera", "duration": "17:40" }
+      ]
+    },
+    { "type": "quiz", "quiz": "1-4b" },
+    {
+      "type": "speaking",
+      "title": "¿Qué hora es? ¿Qué estás haciendo?",
+      "dialog": [
+        { "who": "A", "en": "Hi! ==What time is it== there?", "es": "¡Hola! ¿Qué hora es allá?" },
+        { "who": "B", "en": "It's ==a quarter past nine== ==at night==.", "es": "Son las nueve y cuarto de la noche." },
+        { "who": "A", "en": "==What are you doing?==", "es": "¿Qué estás haciendo?" },
+        { "who": "B", "en": "I'm ==watching a movie==. My brother ==is sleeping==.", "es": "Estoy viendo una película. Mi hermano está dormido." }
+      ],
+      "items": ["Right now it's ==…==. I'm ==…==.", "My mom / friend is probably ==…ing== right now."]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "Time: cómo decir la hora", "url": "https://www.englisch-hilfen.de/en/words/uhr.htm" },
+        { "title": "Prepositions with expressions of time", "url": "https://www.englisch-hilfen.de/en/grammar/preposition_time.htm" },
+        { "title": "Questions in the present progressive", "url": "https://www.englisch-hilfen.de/en/grammar/questions_present_progressive.htm" },
+        { "title": "Present continuous (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous" }
+      ]
+    }
+  ]
+}

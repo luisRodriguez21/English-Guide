@@ -1,0 +1,15 @@
+{
+  "id": "1-7a",
+  "title": "Deportes y can",
+  "book": 1,
+  "section": "7A",
+  "questions": [
+    { "type": "choice", "prompt": "I ___ tennis every Saturday.", "options": ["play", "go", "do"], "answer": 0, "why": "Deporte con pelota: **play** tennis." },
+    { "type": "choice", "prompt": "We ___ swimming in the summer.", "options": ["play", "go", "do"], "answer": 1, "why": "Actividad con -ing: **go** swimming." },
+    { "type": "choice", "prompt": "She ___ yoga in the morning.", "options": ["plays", "goes", "does"], "answer": 2, "why": "Yoga, karate, ejercicio: **do**." },
+    { "type": "choice", "prompt": "My son ___ ride a bike.", "options": ["can", "cans", "can to"], "answer": 0, "why": "*can* no lleva -s ni *to*: **can ride**." },
+    { "type": "choice", "prompt": "Can you cook? — No, ___.", "options": ["I don't", "I can't", "I'm not"], "answer": 1, "why": "Respuesta corta con *can*: **No, I can't.**" },
+    { "type": "choice", "prompt": "___ do you go running? — Every morning.", "options": ["How often", "What time", "Who"], "answer": 0, "why": "La respuesta es frecuencia: **How often**." },
+    { "type": "order", "prompt": "Ordena la pregunta.", "words": ["What", "languages", "can", "you", "speak"], "answer": "What languages can you speak", "why": "Wh- + **can** + sujeto + verbo." }
+  ]
+}

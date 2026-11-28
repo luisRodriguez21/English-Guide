@@ -156,6 +156,7 @@ Alpine.data('quiz', (quiz) => ({
     answered: false,
     ok: false,
     pick: null,
+    typed: '',
     picked: [],
     bank: [],
     misses: [],
@@ -174,16 +175,18 @@ Alpine.data('quiz', (quiz) => ({
         return ((this.i + (this.answered ? 1 : 0)) / this.total) * 100;
     },
     get promptHtml() {
-        const blank = `<span class="blank">${this.answered && this.q.options ? esc(this.q.options[this.q.answer]) : '&nbsp;'}</span>`;
+        const filled = this.q.type === 'input' ? this.q.answer : this.q.options?.[this.q.answer];
+        const blank = `<span class="blank">${this.answered && filled != null ? esc(filled) : '&nbsp;'}</span>`;
         return this.q.prompt.replace('___', blank);
     },
     get correctText() {
-        return this.q.type === 'order' ? this.q.answer : this.q.options[this.q.answer];
+        return this.q.type === 'order' || this.q.type === 'input' ? this.q.answer : this.q.options[this.q.answer];
     },
     prepare() {
         this.answered = false;
         this.pick = null;
         this.picked = [];
+        this.typed = '';
         this.bank = this.q.type === 'order' ? shuffle(this.q.words.map((w, i) => ({ w, i }))) : [];
     },
     optClass(idx) {
@@ -201,6 +204,12 @@ Alpine.data('quiz', (quiz) => ({
     },
     untake(j) {
         if (!this.answered) this.picked.splice(j, 1);
+    },
+    checkTyped() {
+        if (this.answered || !this.typed.trim()) return;
+        const clean = (t) => norm(t).replace(/[’']/g, "'").replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim();
+        const ok = [this.q.answer, ...(this.q.accept || [])].some((a) => clean(a) === clean(this.typed));
+        this.finish(ok);
     },
     check() {
         this.finish(this.picked.map((p) => this.bank[p].w).join(' ') === this.q.answer);
