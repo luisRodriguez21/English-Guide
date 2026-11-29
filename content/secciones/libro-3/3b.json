@@ -1,0 +1,288 @@
+{
+  "book": 3,
+  "section": "3B",
+  "title": "Opiniones y temas polémicos",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Idioms de la lección 3",
+      "items": [
+        {
+          "verb": "bail out",
+          "es": "rescatar (con dinero) / sacar de apuros",
+          "meaning": "help someone out of a difficult situation, often with money",
+          "example": "The government ==bailed out== the banks.",
+          "forms": {
+            "base": "bail out",
+            "third": "bails out",
+            "past": "bailed out",
+            "participle": "bailed out",
+            "ing": "bailing out"
+          }
+        },
+        {
+          "verb": "be caught red-handed",
+          "es": "ser atrapado con las manos en la masa",
+          "meaning": "be caught while doing something wrong",
+          "example": "The thief ==was caught red-handed==.",
+          "forms": {
+            "base": "be caught red-handed",
+            "third": "is caught red-handed",
+            "past": "was/were caught red-handed",
+            "participle": "been caught red-handed",
+            "ing": "being caught red-handed"
+          }
+        },
+        {
+          "verb": "keep your nose clean",
+          "es": "portarse bien, no meterse en problemas",
+          "meaning": "stay out of trouble",
+          "example": "After the warning, he ==kept his nose clean==.",
+          "forms": {
+            "base": "keep your nose clean",
+            "third": "keeps your nose clean",
+            "past": "kept your nose clean",
+            "participle": "kept your nose clean",
+            "ing": "keeping your nose clean"
+          }
+        },
+        {
+          "verb": "be hanging by a thread",
+          "es": "pender de un hilo",
+          "meaning": "be in a very dangerous or uncertain situation",
+          "example": "Their marriage ==is hanging by a thread==.",
+          "forms": {
+            "base": "be hanging by a thread",
+            "third": "is hanging by a thread",
+            "past": "was/were hanging by a thread",
+            "participle": "been hanging by a thread",
+            "ing": "being hanging by a thread"
+          }
+        },
+        {
+          "verb": "be off the hook",
+          "es": "librarse (de una responsabilidad o castigo)",
+          "meaning": "be free from a problem or punishment",
+          "example": "The meeting was canceled, so I'm ==off the hook==.",
+          "forms": {
+            "base": "be off the hook",
+            "third": "is off the hook",
+            "past": "was/were off the hook",
+            "participle": "been off the hook",
+            "ing": "being off the hook"
+          }
+        },
+        {
+          "verb": "pin someone down",
+          "es": "hacer que alguien se comprometa",
+          "meaning": "make someone give a clear answer or decision",
+          "example": "It's hard to ==pin him down== on a date.",
+          "forms": {
+            "base": "pin someone down",
+            "third": "pins someone down",
+            "past": "pinned someone down",
+            "participle": "pinned someone down",
+            "ing": "pinning someone down"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Temas de la comunidad",
+      "words": [
+        {
+          "en": "pollution",
+          "es": "contaminación",
+          "img": "🏭"
+        },
+        {
+          "en": "traffic",
+          "es": "tráfico",
+          "img": "🚗"
+        },
+        {
+          "en": "crime",
+          "es": "delincuencia",
+          "img": "🚨"
+        },
+        {
+          "en": "homelessness",
+          "es": "personas sin hogar",
+          "img": "🏚️"
+        },
+        {
+          "en": "recycling",
+          "es": "reciclaje",
+          "img": "♻️"
+        },
+        {
+          "en": "public transportation",
+          "es": "transporte público",
+          "img": "🚌",
+          "dict": "public-transport"
+        },
+        {
+          "en": "graffiti",
+          "es": "grafiti",
+          "img": "🎨"
+        },
+        {
+          "en": "noise",
+          "es": "ruido",
+          "img": "🔊"
+        },
+        {
+          "en": "ban",
+          "es": "prohibir",
+          "img": "🚫"
+        },
+        {
+          "en": "fine",
+          "es": "multa / multar",
+          "img": "💸"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Recomendar con pasiva + modal",
+      "explain": "Para opinar sobre lo que **se debería hacer** sin decir quién: **modal + be + participio**. Del más suave al más fuerte:",
+      "table": {
+        "columns": [
+          "Modal",
+          "Fuerza",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==should be / ought to be==",
+            "recomendación",
+            "Plastic bags ==should be banned==."
+          ],
+          [
+            "==must be / has to be==",
+            "obligación",
+            "Drivers who text ==must be fined==."
+          ],
+          [
+            "==has got to be==",
+            "muy fuerte, informal",
+            "Something ==has got to be done== about the traffic!"
+          ],
+          [
+            "==shouldn't be==",
+            "lo contrario",
+            "Graffiti ==shouldn't be allowed== on old buildings."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Smoking ~~should ban~~ in parks.",
+        "right": "Smoking ==should be banned== in parks."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Tag questions para opinar y pedir acuerdo",
+      "explain": "Al final de una frase agregas una mini pregunta para que la otra persona esté de acuerdo. **Afirmativo → tag negativo**; **negativo → tag afirmativo**. Se usa el mismo auxiliar.",
+      "table": {
+        "columns": [
+          "Frase",
+          "Tag"
+        ],
+        "rows": [
+          [
+            "The traffic is terrible,",
+            "==isn't it?=="
+          ],
+          [
+            "People should recycle more,",
+            "==shouldn't they?=="
+          ],
+          [
+            "You don't like the new law,",
+            "==do you?=="
+          ],
+          [
+            "They banned plastic straws,",
+            "==didn't they?=="
+          ],
+          [
+            "I'm right,",
+            "==aren't I?== (excepción)"
+          ]
+        ]
+      },
+      "tip": "Si bajas el tono al final, solo pides acuerdo. Si lo subes, es una pregunta real."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "PPP9coUiyog",
+          "title": "Passive with modals: explicación en español",
+          "channel": "English in a post-it",
+          "duration": "3:02"
+        },
+        {
+          "youtube": "v4nkhlyX01A",
+          "title": "How to use tag questions in English correctly",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "12:59"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-3b"
+    },
+    {
+      "type": "speaking",
+      "title": "Debate un tema de tu ciudad",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "The traffic in this city is awful, ==isn't it==?",
+          "es": "El tráfico en esta ciudad es horrible, ¿verdad?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. More bike lanes ==should be built==.",
+          "es": "Sí. Se deberían construir más ciclovías."
+        },
+        {
+          "who": "A",
+          "en": "I disagree. Public transportation ==has to be improved== first.",
+          "es": "No estoy de acuerdo. Primero hay que mejorar el transporte público."
+        },
+        {
+          "who": "B",
+          "en": "That's a good point. But bikes are cheaper, ==aren't they==?",
+          "es": "Buen punto. Pero las bicis son más baratas, ¿no?"
+        }
+      ],
+      "items": [
+        "In my opinion, ==…== should be ==…==.",
+        "==…== has got to be done about ==…==, doesn't it?"
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Question tags",
+          "url": "https://www.englisch-hilfen.de/en/grammar/qu_tags.htm"
+        },
+        {
+          "title": "Passive voice",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passive.htm"
+        },
+        {
+          "title": "Phrases for discussions",
+          "url": "https://www.englisch-hilfen.de/en/words/discussions.htm"
+        }
+      ]
+    }
+  ]
+}

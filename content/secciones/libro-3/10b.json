@@ -1,0 +1,228 @@
+{
+  "book": 3,
+  "section": "10B",
+  "title": "La amistad: phrasal verbs y verb patterns",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Amistad",
+      "words": [
+        {
+          "en": "trustworthy",
+          "es": "digno/a de confianza",
+          "img": "🤝"
+        },
+        {
+          "en": "supportive",
+          "es": "que te apoya",
+          "img": "🫂"
+        },
+        {
+          "en": "loyal",
+          "es": "leal",
+          "img": "🐕"
+        },
+        {
+          "en": "get along (with)",
+          "es": "llevarse bien (con)",
+          "img": "😊",
+          "dict": "get-along"
+        },
+        {
+          "en": "fall out (with)",
+          "es": "pelearse (con)",
+          "img": "💢",
+          "dict": "fall-out"
+        },
+        {
+          "en": "make up",
+          "es": "reconciliarse",
+          "img": "🤗",
+          "dict": "make-up"
+        },
+        {
+          "en": "drift apart",
+          "es": "distanciarse",
+          "img": "🛶",
+          "dict": "drift-apart"
+        },
+        {
+          "en": "count on",
+          "es": "contar con",
+          "img": "🙌",
+          "dict": "count-on"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Verbos con re- (otra vez)",
+      "words": [
+        {
+          "en": "reconnect",
+          "es": "reconectar",
+          "img": "🔌"
+        },
+        {
+          "en": "rebuild",
+          "es": "reconstruir",
+          "img": "🏗️"
+        },
+        {
+          "en": "reappear",
+          "es": "reaparecer",
+          "img": "👀"
+        },
+        {
+          "en": "reconsider",
+          "es": "reconsiderar",
+          "img": "🤔"
+        },
+        {
+          "en": "rewrite",
+          "es": "reescribir",
+          "img": "✍️"
+        },
+        {
+          "en": "reunite",
+          "es": "reunir(se) de nuevo",
+          "img": "🫶"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Phrasal verbs separables e inseparables",
+      "explain": "**Separables**: el objeto puede ir en medio o al final; **si es pronombre, va en medio** obligatoriamente. **Inseparables**: el objeto siempre va después.",
+      "table": {
+        "columns": [
+          "Tipo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "separable",
+            "I picked ==up my friend== / I picked ==my friend up== / I picked ==her up=="
+          ],
+          [
+            "separable con pronombre",
+            "Call ==him back==. (no *call back him*)"
+          ],
+          [
+            "inseparable",
+            "I ==ran into== Ana. / I ==ran into== her."
+          ],
+          [
+            "inseparable",
+            "Can I ==count on== you?"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Turn ~~off it~~.",
+        "right": "Turn ==it off==."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Gerundio o infinitivo",
+      "examples": [
+        {
+          "en": "Remember ==to call== Ana on her birthday.",
+          "es": "Acuérdate de llamar (en el futuro)."
+        },
+        {
+          "en": "I remember ==meeting== her at school.",
+          "es": "Recuerdo haberla conocido (en el pasado)."
+        }
+      ],
+      "table": {
+        "columns": [
+          "+ -ing",
+          "+ to + verbo",
+          "Cambia el significado"
+        ],
+        "rows": [
+          [
+            "enjoy, avoid, miss, keep, admit, suggest",
+            "want, decide, hope, plan, promise, agree",
+            "remember / forget / stop / try"
+          ],
+          [
+            "I miss ==hanging out== with you.",
+            "We decided ==to meet== more often.",
+            "I ==stopped talking== to him. (dejé de) / I ==stopped to talk== to him. (me detuve para)"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "wH9HrDOPT9U",
+          "title": "Separable and inseparable phrasal verbs in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:48"
+        },
+        {
+          "youtube": "l0sK51yvaGM",
+          "title": "Gerundio vs infinitivo en inglés",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "19:19"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-10b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Cómo mantienes tus amistades?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Have you ever ==fallen out== with a good friend?",
+          "es": "¿Te has peleado con un buen amigo?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, but we ==made up== a week later. I hate ==arguing==.",
+          "es": "Sí, pero nos reconciliamos una semana después. Odio discutir."
+        },
+        {
+          "who": "A",
+          "en": "What's the best way to meet people?",
+          "es": "¿Cuál es la mejor forma de conocer gente?"
+        },
+        {
+          "who": "B",
+          "en": "I'd suggest ==joining== a club. And remember ==to call== your friends ==back==!",
+          "es": "Sugeriría unirte a un club. ¡Y acuérdate de regresarles la llamada a tus amigos!"
+        }
+      ],
+      "items": [
+        "A good friend is someone you can ==count on== when ==…==.",
+        "I enjoy ==…ing== with my friends, and I want ==to…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrasal verbs – prepositional verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/phrasal_prepositional_verbs.htm"
+        },
+        {
+          "title": "Infinitive or gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Infinitive without to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/infinitive_without_to.htm"
+        }
+      ]
+    }
+  ]
+}

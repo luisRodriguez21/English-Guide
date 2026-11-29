@@ -1,0 +1,240 @@
+{
+  "book": 3,
+  "section": "6B",
+  "title": "Conversaciones: lo que se dice y se reporta",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Describir comportamientos",
+      "words": [
+        {
+          "en": "chatty",
+          "es": "platicador/a",
+          "img": "💬"
+        },
+        {
+          "en": "nosy",
+          "es": "metiche",
+          "img": "👃"
+        },
+        {
+          "en": "tactful",
+          "es": "con tacto",
+          "img": "🤝"
+        },
+        {
+          "en": "blunt",
+          "es": "directo/a, sin filtro",
+          "img": "🔨"
+        },
+        {
+          "en": "reserved",
+          "es": "reservado/a",
+          "img": "🤐"
+        },
+        {
+          "en": "outgoing",
+          "es": "extrovertido/a",
+          "img": "🥳"
+        },
+        {
+          "en": "a good listener",
+          "es": "alguien que sabe escuchar",
+          "img": "👂",
+          "dict": "listener"
+        },
+        {
+          "en": "gossip",
+          "es": "chisme / chismear",
+          "img": "🗣️"
+        },
+        {
+          "en": "small talk",
+          "es": "plática ligera",
+          "img": "☕",
+          "dict": "small-talk"
+        },
+        {
+          "en": "awkward",
+          "es": "incómodo/a",
+          "img": "😬"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con gerundio e infinitivo",
+      "explain": "Un **gerundio** (-ing) puede ser el sujeto de la oración. Un **infinitivo** (to + verbo) se usa después de *it's + adjetivo*.",
+      "examples": [
+        {
+          "en": "==Talking== about politics at dinner is risky.",
+          "es": "Hablar de política en la cena es arriesgado."
+        },
+        {
+          "en": "==It's rude to interrupt== people.",
+          "es": "Es grosero interrumpir."
+        },
+        {
+          "en": "==It's important to listen== more than you speak."
+        },
+        {
+          "en": "==Asking== about salary ==is== awkward.",
+          "es": "Preguntar el sueldo es incómodo."
+        }
+      ],
+      "tip": "Las dos formas suelen significar lo mismo: *Gossiping is bad* = *It's bad to gossip*."
+    },
+    {
+      "type": "grammar",
+      "title": "Reported speech (estilo indirecto)",
+      "explain": "Para contar lo que alguien dijo. Con **said / told** en pasado, el tiempo verbal **retrocede un paso**. **told** necesita persona (*told me*); **said** no.",
+      "table": {
+        "columns": [
+          "Directo",
+          "Reportado"
+        ],
+        "rows": [
+          [
+            "\"I ==am== tired.\"",
+            "She said she ==was== tired."
+          ],
+          [
+            "\"I ==work== here.\"",
+            "He told me he ==worked== there."
+          ],
+          [
+            "\"I ==will== call you.\"",
+            "She said she ==would== call me."
+          ],
+          [
+            "\"I ==have== finished.\"",
+            "He said he ==had finished==."
+          ],
+          [
+            "\"Are you OK?\"",
+            "She ==asked if== I ==was== OK."
+          ],
+          [
+            "\"Where do you live?\"",
+            "He asked me ==where I lived==."
+          ]
+        ]
+      },
+      "tip": "En preguntas reportadas va **orden normal** (sujeto + verbo) y sin *do/does*: *asked where I lived*, no *where did I live*.",
+      "common_error": {
+        "wrong": "She ~~said me~~ that… / He asked where ~~did I live~~.",
+        "right": "She ==told me== that… / He asked where ==I lived==."
+      }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Verbos para reportar",
+      "words": [
+        {
+          "en": "admit",
+          "es": "admitir"
+        },
+        {
+          "en": "explain",
+          "es": "explicar"
+        },
+        {
+          "en": "complain",
+          "es": "quejarse"
+        },
+        {
+          "en": "mention",
+          "es": "mencionar"
+        },
+        {
+          "en": "promise",
+          "es": "prometer"
+        },
+        {
+          "en": "warn",
+          "es": "advertir"
+        },
+        {
+          "en": "whisper",
+          "es": "susurrar"
+        },
+        {
+          "en": "confess",
+          "es": "confesar"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "TvE9pbYRtl0",
+          "title": "Reported speech en inglés: explicación fácil",
+          "channel": "Inglés con el Güero",
+          "duration": "14:49"
+        },
+        {
+          "youtube": "L81qZzPMZYk",
+          "title": "Verbos en inglés: infinitivo vs. gerundio",
+          "channel": "Inglés con el Güero",
+          "duration": "15:12"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-6b"
+    },
+    {
+      "type": "speaking",
+      "title": "Cuenta una conversación interesante",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What did your boss ==say==?",
+          "es": "¿Qué dijo tu jefe?"
+        },
+        {
+          "who": "B",
+          "en": "He ==told me== that I ==was== doing a great job, and he ==said== he ==would== give me a raise!",
+          "es": "Me dijo que estaba haciendo un gran trabajo y que me daría un aumento."
+        },
+        {
+          "who": "A",
+          "en": "Really? Did he ==mention== when?",
+          "es": "¿En serio? ¿Mencionó cuándo?"
+        },
+        {
+          "who": "B",
+          "en": "He ==asked if== I ==could== wait until January.",
+          "es": "Me preguntó si podía esperar hasta enero."
+        }
+      ],
+      "items": [
+        "==(alguien)== told me that ==…==.",
+        "It's rude to ==…== in a conversation."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Reported speech: statements",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported.htm"
+        },
+        {
+          "title": "Reported speech: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm"
+        },
+        {
+          "title": "say or tell",
+          "url": "https://www.englisch-hilfen.de/en/words/say_tell.htm"
+        },
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        }
+      ]
+    }
+  ]
+}

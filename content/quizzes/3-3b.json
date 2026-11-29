@@ -1,0 +1,85 @@
+{
+  "id": "3-3b",
+  "title": "Pasiva con modales, tags e idioms",
+  "book": 3,
+  "section": "3B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Fireworks ___ in the city center.",
+      "options": [
+        "should ban",
+        "should be banned",
+        "should banned"
+      ],
+      "answer": 1,
+      "why": "Pasiva con modal: **should be + V3**."
+    },
+    {
+      "type": "choice",
+      "prompt": "This problem ___ solved now!",
+      "options": [
+        "has got to be",
+        "has got",
+        "must"
+      ],
+      "answer": 0,
+      "why": "Obligación fuerte: **has got to be** solved."
+    },
+    {
+      "type": "choice",
+      "prompt": "The new park is beautiful, ___?",
+      "options": [
+        "is it",
+        "isn't it",
+        "doesn't it"
+      ],
+      "answer": 1,
+      "why": "Afirmativo con *is* → **isn't it?**"
+    },
+    {
+      "type": "choice",
+      "prompt": "You didn't vote, ___?",
+      "options": [
+        "did you",
+        "didn't you",
+        "do you"
+      ],
+      "answer": 0,
+      "why": "Negativo en pasado → **did you?**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm late, ___?",
+      "options": [
+        "amn't I",
+        "aren't I",
+        "isn't I"
+      ],
+      "answer": 1,
+      "why": "Excepción: **aren't I?**"
+    },
+    {
+      "type": "choice",
+      "prompt": "The police found him with the stolen phone. He was ___.",
+      "options": [
+        "off the hook",
+        "caught red-handed",
+        "bailed out"
+      ],
+      "answer": 1,
+      "why": "**caught red-handed** = con las manos en la masa."
+    },
+    {
+      "type": "choice",
+      "prompt": "The exam was canceled! We're ___.",
+      "options": [
+        "off the hook",
+        "hanging by a thread",
+        "pinned down"
+      ],
+      "answer": 0,
+      "why": "**off the hook** = librarse."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "book": 3,
+  "section": "14A",
+  "title": "Compras y marketing",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Expresiones de compras",
+      "words": [
+        {
+          "en": "be on sale",
+          "es": "estar en oferta",
+          "img": "🏷️",
+          "dict": "on-sale"
+        },
+        {
+          "en": "a bargain",
+          "es": "una ganga",
+          "img": "💰",
+          "dict": "bargain"
+        },
+        {
+          "en": "window-shopping",
+          "es": "ver aparadores",
+          "img": "🪟",
+          "dict": "window-shopping"
+        },
+        {
+          "en": "shop around",
+          "es": "comparar precios",
+          "img": "🔍",
+          "dict": "shop-around"
+        },
+        {
+          "en": "impulse buy",
+          "es": "compra impulsiva",
+          "img": "💳",
+          "dict": "impulse-buy"
+        },
+        {
+          "en": "rip-off",
+          "es": "estafa, demasiado caro",
+          "img": "🤑"
+        },
+        {
+          "en": "refund",
+          "es": "reembolso",
+          "img": "↩️"
+        },
+        {
+          "en": "shopaholic",
+          "es": "adicto/a a las compras",
+          "img": "🛍️"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Estrategias de marketing",
+      "words": [
+        {
+          "en": "word of mouth",
+          "es": "de boca en boca",
+          "img": "🗣️",
+          "dict": "word-of-mouth"
+        },
+        {
+          "en": "product placement",
+          "es": "publicidad dentro de películas",
+          "img": "🎬",
+          "dict": "product-placement"
+        },
+        {
+          "en": "free sample",
+          "es": "muestra gratis",
+          "img": "🧴",
+          "dict": "sample"
+        },
+        {
+          "en": "loyalty program",
+          "es": "programa de lealtad",
+          "img": "💳",
+          "dict": "loyalty"
+        },
+        {
+          "en": "undercover marketing",
+          "es": "marketing encubierto",
+          "img": "🕶️",
+          "dict": false
+        },
+        {
+          "en": "target audience",
+          "es": "público objetivo",
+          "img": "🎯",
+          "dict": "target-audience"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Objeto directo e indirecto: dónde van",
+      "explain": "Con verbos como *give, send, show, buy, offer* hay dos formas. Si el objeto directo es un **pronombre** (*it, them*), se usa la forma con **to / for**.",
+      "table": {
+        "columns": [
+          "Forma",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "verbo + persona + cosa",
+            "The store sent ==me a coupon==."
+          ],
+          [
+            "verbo + cosa + to/for + persona",
+            "The store sent ==a coupon to me==."
+          ],
+          [
+            "con pronombre",
+            "They sent ==it to me==. (no *sent me it*)"
+          ],
+          [
+            "for con buy, make, get, cook",
+            "I bought ==a gift for her== / I bought ==her a gift==."
+          ]
+        ]
+      },
+      "tip": "Verbos que **no** aceptan la primera forma: *explain, describe, suggest, say*: *Explain **it to me*** (no *explain me it*).",
+      "common_error": {
+        "wrong": "Can you explain ~~me~~ the offer?",
+        "right": "Can you explain the offer ==to me==?"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "El subjuntivo después de sugerencias y requisitos",
+      "explain": "Después de *suggest, recommend, insist, demand, it's important / essential that…* el verbo va en **forma base**, sin -s ni pasado, para todas las personas.",
+      "examples": [
+        {
+          "en": "I suggest that she ==compare== prices first.",
+          "es": "Sugiero que compare precios. (no *compares*)"
+        },
+        {
+          "en": "It's essential that every customer ==be== treated well."
+        },
+        {
+          "en": "The manager insisted that he ==not use== his phone."
+        }
+      ],
+      "tip": "Se usa en inglés formal. En lo informal se dice *I suggest she **should** compare…*"
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "b7Hgc3I2Ebw",
+          "title": "Direct and indirect objects in English",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "14:37"
+        },
+        {
+          "youtube": "sGOQUk0xxyc",
+          "title": "El modo subjuntivo en inglés: cómo utilizarlo",
+          "channel": "Inglés con el Güero",
+          "duration": "13:40"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-14a"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Es ético el marketing encubierto?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Have you ever made an ==impulse buy==?",
+          "es": "¿Has hecho una compra impulsiva?"
+        },
+        {
+          "who": "B",
+          "en": "Yes! An influencer showed ==us a gadget== and I bought it. It was a ==rip-off==.",
+          "es": "¡Sí! Un influencer nos enseñó un gadget y lo compré. Fue una estafa."
+        },
+        {
+          "who": "A",
+          "en": "I think it's important that influencers ==say== when they're paid.",
+          "es": "Creo que es importante que los influencers digan cuando les pagan."
+        },
+        {
+          "who": "B",
+          "en": "Agreed. I'd suggest that people ==shop around== before buying.",
+          "es": "De acuerdo. Sugeriría que la gente compare precios antes de comprar."
+        }
+      ],
+      "items": [
+        "The best way to shop for ==…== is to ==…==.",
+        "I suggest that everyone ==(verbo base)== ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Verbs with two objects",
+          "url": "https://www.englisch-hilfen.de/en/grammar/verb_2_objekt.htm"
+        },
+        {
+          "title": "Sentences – At a supermarket",
+          "url": "https://www.englisch-hilfen.de/en/words/supermarkt.htm"
+        },
+        {
+          "title": "Commercial English",
+          "url": "https://www.englisch-hilfen.de/en/words/commercial_words1.htm"
+        }
+      ]
+    }
+  ]
+}

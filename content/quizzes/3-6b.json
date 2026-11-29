@@ -1,0 +1,85 @@
+{
+  "id": "3-6b",
+  "title": "Reported speech y gerundios",
+  "book": 3,
+  "section": "6B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "\"I'm hungry.\" → She said she ___ hungry.",
+      "options": [
+        "is",
+        "was",
+        "were"
+      ],
+      "answer": 1,
+      "why": "*am / is* → **was**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"I will help you.\" → He said he ___ help me.",
+      "options": [
+        "will",
+        "would",
+        "can"
+      ],
+      "answer": 1,
+      "why": "*will* → **would**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She ___ me that she was moving.",
+      "options": [
+        "said",
+        "told",
+        "asked"
+      ],
+      "answer": 1,
+      "why": "Con persona después: **told me**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"Where do you work?\" → He asked me where ___.",
+      "options": [
+        "did I work",
+        "I worked",
+        "do I work"
+      ],
+      "answer": 1,
+      "why": "Pregunta reportada en orden normal: **I worked**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"Are you married?\" → She asked ___ I was married.",
+      "options": [
+        "that",
+        "if",
+        "what"
+      ],
+      "answer": 1,
+      "why": "Pregunta de sí/no: **if** (o whether)."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ about other people is not nice.",
+      "options": [
+        "Gossip",
+        "Gossiping",
+        "To gossiping"
+      ],
+      "answer": 1,
+      "why": "Gerundio como sujeto: **Gossiping**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Alguien que se mete en todo es…",
+      "options": [
+        "nosy",
+        "tactful",
+        "reserved"
+      ],
+      "answer": 0,
+      "why": "Metiche = **nosy**."
+    }
+  ]
+}

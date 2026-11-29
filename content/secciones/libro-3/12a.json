@@ -1,0 +1,219 @@
+{
+  "book": 3,
+  "section": "12A",
+  "title": "Suerte, supersticiones y engaños",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Expresiones con luck",
+      "words": [
+        {
+          "en": "Good luck!",
+          "es": "¡Suerte!",
+          "img": "🍀",
+          "dict": false
+        },
+        {
+          "en": "Bad luck!",
+          "es": "¡Qué mala suerte!",
+          "img": "🐈‍⬛",
+          "dict": false
+        },
+        {
+          "en": "be in luck",
+          "es": "estar de suerte",
+          "img": "🎰",
+          "dict": "in-luck"
+        },
+        {
+          "en": "be out of luck",
+          "es": "no tener suerte",
+          "img": "🙁",
+          "dict": "out-of-luck"
+        },
+        {
+          "en": "beginner's luck",
+          "es": "suerte de principiante",
+          "img": "🎯",
+          "dict": "beginner-s-luck"
+        },
+        {
+          "en": "push your luck",
+          "es": "tentar a la suerte",
+          "img": "🎲",
+          "dict": "push-your-luck"
+        },
+        {
+          "en": "Better luck next time!",
+          "es": "¡Mejor suerte la próxima!",
+          "img": "🔁",
+          "dict": false
+        },
+        {
+          "en": "lucky charm",
+          "es": "amuleto de la suerte",
+          "img": "🧿",
+          "dict": "lucky-charm"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Verdad y mentira",
+      "words": [
+        {
+          "en": "genuine",
+          "es": "auténtico/a",
+          "img": "✅"
+        },
+        {
+          "en": "fake",
+          "es": "falso/a",
+          "img": "🎭"
+        },
+        {
+          "en": "hoax",
+          "es": "engaño, bulo",
+          "img": "🛸"
+        },
+        {
+          "en": "rumor",
+          "es": "rumor",
+          "img": "🗣️"
+        },
+        {
+          "en": "accurate",
+          "es": "exacto/a",
+          "img": "🎯"
+        },
+        {
+          "en": "misleading",
+          "es": "engañoso/a",
+          "img": "🧭"
+        },
+        {
+          "en": "far-fetched",
+          "es": "rebuscado, difícil de creer",
+          "img": "🦄"
+        },
+        {
+          "en": "made-up",
+          "es": "inventado/a",
+          "img": "📝"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Reporting clauses",
+      "explain": "Para contar lo que la gente **dice, cree o afirma** sin citarlo exacto: **verbo de reporte + that + oración**.",
+      "formula": [
+        "People say / believe / claim / think + that + oración",
+        "Some people ==believe that== black cats bring bad luck."
+      ],
+      "examples": [
+        {
+          "en": "My grandma ==says that== you shouldn't open an umbrella indoors."
+        },
+        {
+          "en": "The article ==claims that== aliens built the pyramids.",
+          "es": "El artículo afirma que…"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Reporting clauses en pasiva",
+      "explain": "Para sonar más formal o cuando no importa quién lo dice. Dos formas:",
+      "table": {
+        "columns": [
+          "Forma",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==It is said / believed that== + oración",
+            "==It is believed that== the house is haunted."
+          ],
+          [
+            "sujeto + ==is said / believed to== + verbo",
+            "The house ==is believed to be== haunted."
+          ],
+          [
+            "para el pasado: ==to have== + V3",
+            "The photo ==is said to have been== faked."
+          ]
+        ]
+      },
+      "tip": "Verbos comunes: *say, believe, think, know, report, claim, expect, consider*."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "MpsrdpUKOTA",
+          "title": "Passive reporting verbs: it is said that…",
+          "channel": "Oxford English Now",
+          "duration": "7:37"
+        },
+        {
+          "youtube": "dbpAP2Eeqs0",
+          "title": "Passive reporting structures",
+          "channel": "BBC Learning English",
+          "duration": "2:07"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-12a"
+    },
+    {
+      "type": "speaking",
+      "title": "Supersticiones de México",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Are there any superstitions in Mexico?",
+          "es": "¿Hay supersticiones en México?"
+        },
+        {
+          "who": "B",
+          "en": "Lots! ==It is believed that== Tuesday the 13th is unlucky, not Friday.",
+          "es": "¡Muchas! Se cree que el martes 13 es de mala suerte, no el viernes."
+        },
+        {
+          "who": "A",
+          "en": "Do you believe it?",
+          "es": "¿Tú lo crees?"
+        },
+        {
+          "who": "B",
+          "en": "No, I think it's ==far-fetched==. But my mom ==says that== I should carry a ==lucky charm==.",
+          "es": "No, me parece difícil de creer. Pero mi mamá dice que debería traer un amuleto."
+        }
+      ],
+      "items": [
+        "In my country, it is believed that ==…==.",
+        "==…== is said to be ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Personal passive – impersonal passive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/personal_passive.htm"
+        },
+        {
+          "title": "Reported speech",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported.htm"
+        },
+        {
+          "title": "Passive voice",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passive.htm"
+        }
+      ]
+    }
+  ]
+}

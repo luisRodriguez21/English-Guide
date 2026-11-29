@@ -1,0 +1,201 @@
+{
+  "book": 3,
+  "section": "3A",
+  "title": "Cómo se hace: la pasiva y las relative clauses",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Carreras en cine, TV, videojuegos y música",
+      "words": [
+        {
+          "en": "director",
+          "es": "director/a",
+          "img": "🎬"
+        },
+        {
+          "en": "screenwriter",
+          "es": "guionista",
+          "img": "✍️"
+        },
+        {
+          "en": "editor",
+          "es": "editor/a",
+          "img": "✂️"
+        },
+        {
+          "en": "sound engineer",
+          "es": "ingeniero/a de sonido",
+          "img": "🎚️",
+          "dict": "sound-engineer"
+        },
+        {
+          "en": "animator",
+          "es": "animador/a",
+          "img": "🖌️"
+        },
+        {
+          "en": "game designer",
+          "es": "diseñador/a de videojuegos",
+          "img": "🎮",
+          "dict": "designer"
+        },
+        {
+          "en": "producer",
+          "es": "productor/a",
+          "img": "🎞️"
+        },
+        {
+          "en": "publisher",
+          "es": "editorial",
+          "img": "📚"
+        },
+        {
+          "en": "stunt person",
+          "es": "doble de acción",
+          "img": "🤸",
+          "dict": "stunt"
+        },
+        {
+          "en": "makeup artist",
+          "es": "maquillista",
+          "img": "💄",
+          "dict": "make-up-artist"
+        }
+      ],
+      "intro": "El temario repite aquí el vocabulario de la 2B; por el speaking, el tema real son las carreras creativas y los procesos."
+    },
+    {
+      "type": "grammar",
+      "title": "La pasiva para describir un proceso",
+      "explain": "Cuando importa **qué se hace**, no **quién** lo hace, usamos pasiva: **is / are + participio**. Con modales: **modal + be + participio**.",
+      "formula": [
+        "is / are + V3 → The scenes ==are filmed== in Durango.",
+        "modal + be + V3 → The script ==must be approved== first. / It ==can be edited== later."
+      ],
+      "examples": [
+        {
+          "en": "First, the script ==is written==. Then the actors ==are chosen==.",
+          "es": "Primero se escribe el guion. Luego se elige a los actores."
+        },
+        {
+          "en": "Most video games ==are developed== by big teams.",
+          "es": "La mayoría de los videojuegos los desarrollan equipos grandes."
+        },
+        {
+          "en": "The songs ==can be recorded== at home now.",
+          "es": "Ahora las canciones se pueden grabar en casa."
+        }
+      ],
+      "tip": "Palabras para ordenar un proceso: *First, … Then, … After that, … Finally, …*",
+      "common_error": {
+        "wrong": "The movie ~~is film~~ in Mexico.",
+        "right": "The movie ==is filmed== in Mexico."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Defining y non-defining relative clauses",
+      "explain": "**Defining**: información **necesaria** para saber de quién/qué hablas (sin comas; puede usar *that*). **Non-defining**: información **extra** entre comas (nunca *that*).",
+      "examples": [
+        {
+          "en": "A stunt person is someone ==who== does dangerous scenes."
+        },
+        {
+          "en": "*Minecraft*==, which== was created in Sweden==,== is the best-selling game ever."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Tipo",
+          "Ejemplo",
+          "¿Se puede quitar?"
+        ],
+        "rows": [
+          [
+            "defining",
+            "The director ==who made *Roma*== is Alfonso Cuarón.",
+            "No: no sabríamos cuál director"
+          ],
+          [
+            "non-defining",
+            "Alfonso Cuarón==, who is from Mexico,== won an Oscar.",
+            "Sí: es información extra"
+          ]
+        ]
+      },
+      "tip": "who → personas · which → cosas · that → personas o cosas (solo defining) · where → lugares · whose → posesión.",
+      "common_error": {
+        "wrong": "Shakira~~, that~~ is Colombian, …",
+        "right": "Shakira==, who== is Colombian, …"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "lqcckrGGUm8",
+          "title": "Voz pasiva en inglés: aprende a usarla correctamente",
+          "channel": "Inglés con el Güero",
+          "duration": "15:47"
+        },
+        {
+          "youtube": "cpLnfqOas8Y",
+          "title": "Cómo usar las defining and non-defining clauses en inglés",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:03"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-3a"
+    },
+    {
+      "type": "speaking",
+      "title": "Explica cómo se hace algo",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How ==is== a video game ==made==?",
+          "es": "¿Cómo se hace un videojuego?"
+        },
+        {
+          "who": "B",
+          "en": "First, the story ==is written==. Then the characters ==are designed== by animators ==who== work with the game designer.",
+          "es": "Primero se escribe la historia. Luego los animadores diseñan los personajes junto con el diseñador."
+        },
+        {
+          "who": "A",
+          "en": "Is it expensive?",
+          "es": "¿Es caro?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. Big games ==can be developed== for five years or more.",
+          "es": "Sí. Los juegos grandes pueden tardar cinco años o más."
+        }
+      ],
+      "items": [
+        "==(algo que conoces)== is made like this: first, ==…== is ==…==.",
+        "A person who ==…== is called a ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Passive voice: uso y ejemplos",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passive.htm"
+        },
+        {
+          "title": "Relative clauses: defining and non-defining",
+          "url": "https://www.englisch-hilfen.de/en/grammar/relative_clauses.htm"
+        },
+        {
+          "title": "Relative pronouns who, which, that, whose",
+          "url": "https://www.englisch-hilfen.de/en/grammar/who_which.htm"
+        }
+      ]
+    }
+  ]
+}

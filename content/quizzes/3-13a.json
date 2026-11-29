@@ -1,0 +1,80 @@
+{
+  "id": "3-13a",
+  "title": "Comparativos dobles y would / will",
+  "book": 3,
+  "section": "13A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The more you sleep, the ___ you feel.",
+      "options": [
+        "good",
+        "better",
+        "best"
+      ],
+      "answer": 1,
+      "why": "Comparativo: **better**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ I practice, the better I get.",
+      "options": [
+        "More",
+        "The more",
+        "Most"
+      ],
+      "answer": 1,
+      "why": "**The more…, the…**"
+    },
+    {
+      "type": "choice",
+      "prompt": "When I was a kid, I ___ sing in the shower every day.",
+      "options": [
+        "will",
+        "would",
+        "am"
+      ],
+      "answer": 1,
+      "why": "Hábito del pasado: **would**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Her name ___. Is she an actress?",
+      "options": [
+        "rings a bell",
+        "breaks a leg",
+        "steals the show"
+      ],
+      "answer": 0,
+      "why": "**ring a bell** = sonar familiar."
+    },
+    {
+      "type": "choice",
+      "prompt": "A song you can't stop singing is…",
+      "options": [
+        "catchy",
+        "live",
+        "a cover"
+      ],
+      "answer": 0,
+      "why": "**catchy** = pegajosa."
+    },
+    {
+      "type": "choice",
+      "prompt": "We don't have a plan. Let's ___.",
+      "options": [
+        "face the music",
+        "play it by ear",
+        "break a leg"
+      ],
+      "answer": 1,
+      "why": "**play it by ear** = improvisar."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The sooner, the ___.",
+      "answer": "better",
+      "why": "Expresión fija: **The sooner, the better.**"
+    }
+  ]
+}

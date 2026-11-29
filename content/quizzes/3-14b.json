@@ -1,0 +1,80 @@
+{
+  "id": "3-14b",
+  "title": "Whenever, whoever, whatever y animales",
+  "book": 3,
+  "section": "14B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "You can sit ___ you like.",
+      "options": [
+        "where",
+        "wherever",
+        "whatever"
+      ],
+      "answer": 1,
+      "why": "Cualquier lugar: **wherever**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'll text you ___ I get home. (un momento concreto)",
+      "options": [
+        "when",
+        "whenever",
+        "wherever"
+      ],
+      "answer": 0,
+      "why": "Un momento concreto: **when**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ broke the window must pay for it.",
+      "options": [
+        "Whatever",
+        "Whoever",
+        "Wherever"
+      ],
+      "answer": 1,
+      "why": "Persona: **Whoever**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Order ___ you want. I'm paying.",
+      "options": [
+        "whoever",
+        "whatever",
+        "whenever"
+      ],
+      "answer": 1,
+      "why": "Cosa: **whatever**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Birds have ___ and fish have ___.",
+      "options": [
+        "fur / scales",
+        "feathers / scales",
+        "claws / fins"
+      ],
+      "answer": 1,
+      "why": "Aves: **feathers**; peces: **scales**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I feel ___ today. I think I have a cold.",
+      "options": [
+        "under the weather",
+        "down to earth",
+        "a breath of fresh air"
+      ],
+      "answer": 0,
+      "why": "**under the weather** = un poco enfermo."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: ___ I see a dog, I want to pet it. (cada vez que)",
+      "answer": "Whenever",
+      "why": "Cada vez que = **Whenever**."
+    }
+  ]
+}

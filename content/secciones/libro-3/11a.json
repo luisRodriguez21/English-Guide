@@ -1,0 +1,215 @@
+{
+  "book": 3,
+  "section": "11A",
+  "title": "Moda e impresiones: cleft sentences",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Estilo",
+      "words": [
+        {
+          "en": "trendy",
+          "es": "a la moda",
+          "img": "🕶️"
+        },
+        {
+          "en": "old-fashioned",
+          "es": "pasado de moda",
+          "img": "👴"
+        },
+        {
+          "en": "casual",
+          "es": "informal",
+          "img": "👕"
+        },
+        {
+          "en": "elegant",
+          "es": "elegante",
+          "img": "👗"
+        },
+        {
+          "en": "flashy",
+          "es": "llamativo",
+          "img": "💎"
+        },
+        {
+          "en": "sloppy",
+          "es": "descuidado",
+          "img": "🧦"
+        },
+        {
+          "en": "stylish",
+          "es": "con estilo",
+          "img": "🧥"
+        },
+        {
+          "en": "vintage",
+          "es": "vintage",
+          "img": "📻"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Apariencia",
+      "words": [
+        {
+          "en": "well-dressed",
+          "es": "bien vestido",
+          "img": "🤵"
+        },
+        {
+          "en": "neat",
+          "es": "arreglado, pulcro",
+          "img": "✨"
+        },
+        {
+          "en": "scruffy",
+          "es": "desaliñado",
+          "img": "🥴"
+        },
+        {
+          "en": "good-looking",
+          "es": "guapo/a",
+          "img": "😎"
+        },
+        {
+          "en": "confident",
+          "es": "seguro/a de sí",
+          "img": "💪"
+        },
+        {
+          "en": "approachable",
+          "es": "accesible, fácil de abordar",
+          "img": "🙂"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso de verb patterns",
+      "table": {
+        "columns": [
+          "Patrón",
+          "Verbos",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "verbo + -ing",
+            "enjoy, avoid, mind, consider",
+            "I avoid ==wearing== bright colors."
+          ],
+          [
+            "verbo + to",
+            "want, need, decide, seem",
+            "She seems ==to be== confident."
+          ],
+          [
+            "verbo + objeto + to",
+            "want, ask, tell, expect, allow",
+            "My boss wants ==me to dress== formally."
+          ],
+          [
+            "verbo + objeto + verbo base",
+            "make, let, help",
+            "This jacket makes ==me look== older."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "My mom makes me ~~to wear~~ a suit.",
+        "right": "My mom makes me ==wear== a suit."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Cleft sentences con what",
+      "explain": "Para **enfatizar** una parte: empiezas con **What…** y luego **is / was** + lo importante.",
+      "examples": [
+        {
+          "from": "I notice people's shoes first.",
+          "en": "==What I notice first is== people's shoes.",
+          "es": "Lo primero que noto son los zapatos de la gente."
+        },
+        {
+          "en": "==What matters is== how you feel.",
+          "es": "Lo que importa es cómo te sientes."
+        },
+        {
+          "en": "==What I don't like is== flashy jewelry.",
+          "es": "Lo que no me gusta son las joyas llamativas."
+        }
+      ],
+      "tip": "Si lo importante es una acción, usa **do**: *What I **do** is **wear** comfortable clothes.*"
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "g2muaWd1Fa4",
+          "title": "Qué son las cleft sentences en inglés",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:29"
+        },
+        {
+          "youtube": "1VaoDZpzWTw",
+          "title": "Gerund or infinitive: when & how to use them",
+          "channel": "English with Lucy",
+          "duration": "14:07"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-11a"
+    },
+    {
+      "type": "speaking",
+      "title": "Primeras impresiones",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==What do you notice first== when you meet someone?",
+          "es": "¿Qué notas primero al conocer a alguien?"
+        },
+        {
+          "who": "B",
+          "en": "==What I notice first is== their smile. It makes ==them look== approachable.",
+          "es": "Lo primero que noto es la sonrisa. Los hace ver accesibles."
+        },
+        {
+          "who": "A",
+          "en": "Do you care about fashion?",
+          "es": "¿Te importa la moda?"
+        },
+        {
+          "who": "B",
+          "en": "Not really. ==What I do is== wear what's comfortable. I avoid ==looking== flashy.",
+          "es": "No mucho. Lo que hago es usar lo que es cómodo. Evito verme llamativo."
+        }
+      ],
+      "items": [
+        "What I like about my style is ==…==.",
+        "What makes a good first impression is ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Infinitive or gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Infinitive without to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/infinitive_without_to.htm"
+        },
+        {
+          "title": "Describing a picture",
+          "url": "https://www.englisch-hilfen.de/en/words/describing_pictures.htm"
+        }
+      ]
+    }
+  ]
+}

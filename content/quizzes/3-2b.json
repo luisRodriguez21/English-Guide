@@ -1,0 +1,80 @@
+{
+  "id": "3-2b",
+  "title": "Modales en pasado",
+  "book": 3,
+  "section": "2B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "She isn't answering. She ___ asleep.",
+      "options": [
+        "must have fallen",
+        "must fall",
+        "should have fallen"
+      ],
+      "answer": 0,
+      "why": "Deducción casi segura del pasado: **must have fallen**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He ___ the money. He was in another city!",
+      "options": [
+        "can't have taken",
+        "must have taken",
+        "should have taken"
+      ],
+      "answer": 0,
+      "why": "Imposible: **can't have** + V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm not sure where she is. She ___ to the gym.",
+      "options": [
+        "might have gone",
+        "must go",
+        "can't have gone"
+      ],
+      "answer": 0,
+      "why": "Posibilidad (50 %): **might have gone**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You were rude. You ___ apologized.",
+      "options": [
+        "should have",
+        "would",
+        "must have"
+      ],
+      "answer": 0,
+      "why": "Crítica de lo que debió hacer: **should have**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If I were you, I ___ the manager. (en el pasado)",
+      "options": [
+        "would call",
+        "would have called",
+        "must have called"
+      ],
+      "answer": 1,
+      "why": "Lo que tú habrías hecho: **would have called**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Pet peeve =",
+      "options": [
+        "mascota favorita",
+        "algo que te molesta mucho",
+        "un hobby"
+      ],
+      "answer": 1,
+      "why": "**pet peeve** = algo pequeño que te irrita mucho."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The door is open. Someone must have ___ (leave) it open.",
+      "answer": "left",
+      "why": "must have + participio: leave → **left**."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "3-5a",
+  "title": "Obligación en pasado y modales",
+  "book": 3,
+  "section": "5A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The meeting was canceled, so I ___ go to the office.",
+      "options": [
+        "didn't have to",
+        "mustn't",
+        "needn't have"
+      ],
+      "answer": 0,
+      "why": "No era necesario y no fui: **didn't have to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ meet Ana at 5, but I forgot.",
+      "options": [
+        "had to",
+        "was supposed to",
+        "must"
+      ],
+      "answer": 1,
+      "why": "Era el plan y no se hizo: **was supposed to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ bought a gift. That was very kind, but not necessary.",
+      "options": [
+        "needn't have",
+        "didn't have to",
+        "mustn't"
+      ],
+      "answer": 0,
+      "why": "No era necesario pero lo hiciste: **needn't have** + V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "That ___ be Juan. He's in Spain right now.",
+      "options": [
+        "can't",
+        "mustn't",
+        "might"
+      ],
+      "answer": 0,
+      "why": "Imposible: **can't**."
+    },
+    {
+      "type": "choice",
+      "prompt": "When I was five, I ___ read.",
+      "options": [
+        "can",
+        "could",
+        "might"
+      ],
+      "answer": 1,
+      "why": "Habilidad en el pasado: **could**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Don't ___! You're almost there.",
+      "options": [
+        "give up",
+        "fall apart",
+        "walk the talk"
+      ],
+      "answer": 0,
+      "why": "**give up** = rendirse."
+    },
+    {
+      "type": "choice",
+      "prompt": "I memorized the poem. I know it ___.",
+      "options": [
+        "by heart",
+        "off my chest",
+        "by mind"
+      ],
+      "answer": 0,
+      "why": "**know by heart** = de memoria."
+    }
+  ]
+}

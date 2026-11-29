@@ -1,0 +1,409 @@
+{
+  "book": 3,
+  "section": "1A",
+  "title": "Historia, biografías y el futuro",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Idioms de la lección 1",
+      "items": [
+        {
+          "verb": "nail it",
+          "es": "hacerlo perfecto",
+          "meaning": "do something extremely well",
+          "example": "Beyoncé ==nailed it== at the Super Bowl.",
+          "forms": {
+            "base": "nail it",
+            "third": "nails it",
+            "past": "nailed it",
+            "participle": "nailed it",
+            "ing": "nailing it"
+          }
+        },
+        {
+          "verb": "get one's feet wet",
+          "es": "dar los primeros pasos",
+          "meaning": "start something new for the first time",
+          "example": "I'm ==getting my feet wet== in programming.",
+          "forms": {
+            "base": "get one's feet wet",
+            "third": "gets one's feet wet",
+            "past": "got one's feet wet",
+            "participle": "gotten one's feet wet",
+            "ing": "getting one's feet wet"
+          }
+        },
+        {
+          "verb": "call the shots",
+          "es": "ser quien manda",
+          "meaning": "be the person who makes decisions",
+          "example": "At home, my mom ==calls the shots==.",
+          "forms": {
+            "base": "call the shots",
+            "third": "calls the shots",
+            "past": "called the shots",
+            "participle": "called the shots",
+            "ing": "calling the shots"
+          }
+        },
+        {
+          "verb": "pull strings",
+          "es": "mover influencias",
+          "meaning": "use your contacts to get an advantage",
+          "example": "He got the job because his uncle ==pulled some strings==.",
+          "forms": {
+            "base": "pull strings",
+            "third": "pulls strings",
+            "past": "pulled strings",
+            "participle": "pulled strings",
+            "ing": "pulling strings"
+          }
+        },
+        {
+          "verb": "face the music",
+          "es": "afrontar las consecuencias",
+          "meaning": "accept the bad results of your actions",
+          "example": "He lied to his boss and now he has to ==face the music==.",
+          "forms": {
+            "base": "face the music",
+            "third": "faces the music",
+            "past": "faced the music",
+            "participle": "faced the music",
+            "ing": "facing the music"
+          }
+        },
+        {
+          "verb": "know the drill",
+          "es": "saber cómo funciona",
+          "meaning": "know what to do because you did it before",
+          "example": "You ==know the drill==: phones off during the exam.",
+          "forms": {
+            "base": "know the drill",
+            "third": "knows the drill",
+            "past": "knew the drill",
+            "participle": "known the drill",
+            "ing": "knowing the drill"
+          }
+        },
+        {
+          "verb": "hit a homerun",
+          "es": "tener un gran éxito",
+          "meaning": "do something very successfully",
+          "example": "Pixar ==hit a homerun== with *Coco*.",
+          "forms": {
+            "base": "hit a homerun",
+            "third": "hits a homerun",
+            "past": "hit a homerun",
+            "participle": "hit a homerun",
+            "ing": "hitting a homerun"
+          }
+        },
+        {
+          "verb": "be on the winning team",
+          "es": "estar del lado ganador",
+          "meaning": "be part of a successful group",
+          "example": "Join us! You'll ==be on the winning team==.",
+          "forms": {
+            "base": "be on the winning team",
+            "third": "is on the winning team",
+            "past": "was/were on the winning team",
+            "participle": "been on the winning team",
+            "ing": "being on the winning team"
+          }
+        },
+        {
+          "verb": "make a killing",
+          "es": "ganar muchísimo dinero",
+          "meaning": "earn a lot of money quickly",
+          "example": "Taylor Swift ==made a killing== with her tour.",
+          "forms": {
+            "base": "make a killing",
+            "third": "makes a killing",
+            "past": "made a killing",
+            "participle": "made a killing",
+            "ing": "making a killing"
+          }
+        },
+        {
+          "verb": "be alive and kicking",
+          "es": "estar vivito y coleando",
+          "meaning": "still be active and healthy",
+          "example": "My grandpa is 90 and still ==alive and kicking==.",
+          "forms": {
+            "base": "be alive and kicking",
+            "third": "is alive and kicking",
+            "past": "was/were alive and kicking",
+            "participle": "been alive and kicking",
+            "ing": "being alive and kicking"
+          }
+        },
+        {
+          "verb": "be under the knife",
+          "es": "estar en el quirófano",
+          "meaning": "have surgery",
+          "example": "She ==was under the knife== for three hours.",
+          "forms": {
+            "base": "be under the knife",
+            "third": "is under the knife",
+            "past": "was/were under the knife",
+            "participle": "been under the knife",
+            "ing": "being under the knife"
+          }
+        },
+        {
+          "verb": "be as pale as a ghost",
+          "es": "estar pálido como un fantasma",
+          "meaning": "have a very white face (scared or sick)",
+          "example": "When he saw the bill, he ==was as pale as a ghost==.",
+          "forms": {
+            "base": "be as pale as a ghost",
+            "third": "is as pale as a ghost",
+            "past": "was/were as pale as a ghost",
+            "participle": "been as pale as a ghost",
+            "ing": "being as pale as a ghost"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Eventos históricos y biografía",
+      "words": [
+        {
+          "en": "invention",
+          "es": "invento",
+          "img": "💡"
+        },
+        {
+          "en": "discovery",
+          "es": "descubrimiento",
+          "img": "🔭"
+        },
+        {
+          "en": "revolution",
+          "es": "revolución",
+          "img": "✊"
+        },
+        {
+          "en": "independence",
+          "es": "independencia",
+          "img": "🗽"
+        },
+        {
+          "en": "election",
+          "es": "elección",
+          "img": "🗳️"
+        },
+        {
+          "en": "war",
+          "es": "guerra",
+          "img": "⚔️"
+        },
+        {
+          "en": "peace treaty",
+          "es": "tratado de paz",
+          "img": "🕊️"
+        },
+        {
+          "en": "achievement",
+          "es": "logro",
+          "img": "🏅"
+        },
+        {
+          "en": "the moon landing",
+          "es": "la llegada a la Luna",
+          "img": "🌕",
+          "dict": "moon"
+        },
+        {
+          "en": "earthquake",
+          "es": "terremoto",
+          "img": "🌋"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Referirse al pasado: during, in, ago, from… to, for, since",
+      "explain": "Cada palabra pide un tipo de dato distinto. Fíjate en **qué va después**.",
+      "examples": [
+        {
+          "en": "The Mexican Revolution lasted ==from== 1910 ==to== 1920.",
+          "es": "La Revolución Mexicana duró de 1910 a 1920."
+        },
+        {
+          "en": "Neil Armstrong walked on the Moon ==in== 1969, more than 50 years ==ago==.",
+          "es": "Armstrong caminó en la Luna en 1969, hace más de 50 años."
+        },
+        {
+          "en": "Many people moved to the cities ==during== the 1950s.",
+          "es": "Mucha gente se mudó a las ciudades durante los años 50."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Palabra",
+          "Va con",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==during==",
+            "un periodo o evento",
+            "==during== World War II"
+          ],
+          [
+            "==in==",
+            "año, mes, siglo",
+            "==in== 1969, ==in== the 19th century"
+          ],
+          [
+            "==ago==",
+            "cantidad de tiempo + ago (al final)",
+            "fifty years ==ago=="
+          ],
+          [
+            "==from… to==",
+            "inicio y fin",
+            "==from== 1910 ==to== 1920"
+          ],
+          [
+            "==for==",
+            "duración",
+            "==for== ten years"
+          ],
+          [
+            "==since==",
+            "punto de inicio (con present perfect)",
+            "==since== 2010"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~Since~~ ten years / ~~ago~~ 1990",
+        "right": "==For== ten years / ==in== 1990 (*ago* va después de una cantidad: *ten years ago*)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Predecir el futuro: will, future continuous y future perfect",
+      "explain": "**will** = predicción general. **will be + -ing** (future continuous) = algo que estará **en progreso** en un momento del futuro. **will have + participio** (future perfect) = algo que ya estará **terminado** antes de un momento del futuro.",
+      "examples": [
+        {
+          "en": "In ten years, we ==will be working== from home most days.",
+          "es": "En diez años estaremos trabajando desde casa la mayoría de los días."
+        },
+        {
+          "en": "==By the time== you arrive, I ==will have finished== the report.",
+          "es": "Para cuando llegues, ya habré terminado el reporte."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Forma",
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "will",
+            "will + verbo",
+            "Robots ==will drive== taxis."
+          ],
+          [
+            "future continuous",
+            "will be + -ing",
+            "This time next year I ==will be living== in Canada."
+          ],
+          [
+            "future perfect",
+            "will have + V3",
+            "By 2040, scientists ==will have found== a cure."
+          ]
+        ]
+      },
+      "tip": "Las palabras **by** (para), **by the time** (para cuando) y **by 2030** son la pista del future perfect.",
+      "common_error": {
+        "wrong": "By 2030 I ~~will finish~~ my degree.",
+        "right": "By 2030 I ==will have finished== my degree."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "DZcPu5Y1TB8",
+          "title": "Diferencia entre futuro continuo y futuro perfecto",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "4:00"
+        },
+        {
+          "youtube": "xZ0cdZG1PfI",
+          "title": "For, ago & since (grammar check)",
+          "channel": "mmmEnglish",
+          "duration": "10:01"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-1a"
+    },
+    {
+      "type": "speaking",
+      "title": "Habla de la historia y del futuro",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What happened ==in== 1810 in Mexico?",
+          "es": "¿Qué pasó en 1810 en México?"
+        },
+        {
+          "who": "B",
+          "en": "The War of Independence started. It lasted ==from== 1810 ==to== 1821.",
+          "es": "Empezó la Guerra de Independencia. Duró de 1810 a 1821."
+        },
+        {
+          "who": "A",
+          "en": "And what do you think ==will happen== in the next 20 years?",
+          "es": "¿Y qué crees que pasará en los próximos 20 años?"
+        },
+        {
+          "who": "B",
+          "en": "I think people ==will be traveling== to Mars, and we ==will have stopped== using gas cars.",
+          "es": "Creo que la gente estará viajando a Marte y habremos dejado de usar coches de gasolina."
+        }
+      ],
+      "items": [
+        "An important event in my country happened ==in / during== ==…==.",
+        "By the year ==…==, I will have ==…==.",
+        "This time next year, I will be ==…ing==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Future perfect: explicación",
+          "url": "https://www.englisch-hilfen.de/en/grammar/future_perfect.htm"
+        },
+        {
+          "title": "Future progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/future_pro.htm"
+        },
+        {
+          "title": "Prepositions with expressions of time",
+          "url": "https://www.englisch-hilfen.de/en/grammar/preposition_time.htm"
+        },
+        {
+          "title": "For (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/for"
+        },
+        {
+          "title": "Since (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/since"
+        }
+      ]
+    }
+  ]
+}

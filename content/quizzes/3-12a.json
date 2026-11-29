@@ -1,0 +1,80 @@
+{
+  "id": "3-12a",
+  "title": "Reporting clauses y suerte",
+  "book": 3,
+  "section": "12A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ that breaking a mirror brings bad luck.",
+      "options": [
+        "It is said",
+        "It says",
+        "They are said"
+      ],
+      "answer": 0,
+      "why": "Pasiva impersonal: **It is said that**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The castle is believed ___ haunted.",
+      "options": [
+        "that is",
+        "to be",
+        "being"
+      ],
+      "answer": 1,
+      "why": "Sujeto + is believed **to be**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He is thought ___ the money last year.",
+      "options": [
+        "to steal",
+        "to have stolen",
+        "stealing"
+      ],
+      "answer": 1,
+      "why": "Algo pasado: **to have** + V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "The news turned out to be a ___. None of it was true.",
+      "options": [
+        "hoax",
+        "charm",
+        "luck"
+      ],
+      "answer": 0,
+      "why": "**hoax** = engaño."
+    },
+    {
+      "type": "choice",
+      "prompt": "I won my first game! — That's ___!",
+      "options": [
+        "beginner's luck",
+        "bad luck",
+        "out of luck"
+      ],
+      "answer": 0,
+      "why": "**beginner's luck**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You already won twice. Don't ___.",
+      "options": [
+        "be in luck",
+        "push your luck",
+        "wish luck"
+      ],
+      "answer": 1,
+      "why": "**push your luck** = tentar a la suerte."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: It is ___ (know) that cats sleep a lot.",
+      "answer": "known",
+      "why": "Pasiva: It is **known** that…"
+    }
+  ]
+}

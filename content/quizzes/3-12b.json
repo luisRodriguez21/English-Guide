@@ -1,0 +1,80 @@
+{
+  "id": "3-12b",
+  "title": "So / such y sentence adverbs",
+  "book": 3,
+  "section": "12B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "It was ___ boring movie that I fell asleep.",
+      "options": [
+        "so",
+        "such a",
+        "so a"
+      ],
+      "answer": 1,
+      "why": "*such a* + adjetivo + sustantivo."
+    },
+    {
+      "type": "choice",
+      "prompt": "The ending was ___ sad that I cried.",
+      "options": [
+        "so",
+        "such",
+        "such a"
+      ],
+      "answer": 0,
+      "why": "*so* + adjetivo."
+    },
+    {
+      "type": "choice",
+      "prompt": "There were ___ people that we couldn't get in.",
+      "options": [
+        "so much",
+        "so many",
+        "such"
+      ],
+      "answer": 1,
+      "why": "Contable plural: **so many**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___, the actor died before the movie came out. 😢",
+      "options": [
+        "Unfortunately",
+        "Obviously",
+        "Basically"
+      ],
+      "answer": 0,
+      "why": "Desafortunadamente = **Unfortunately**."
+    },
+    {
+      "type": "choice",
+      "prompt": "A show where people talk about their lives on a couch is a…",
+      "options": [
+        "sitcom",
+        "talk show",
+        "documentary"
+      ],
+      "answer": 1,
+      "why": "**talk show**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You can guess the ending in five minutes. It's ___.",
+      "options": [
+        "gripping",
+        "predictable",
+        "moving"
+      ],
+      "answer": 1,
+      "why": "**predictable**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: ___ (al parecer), they are filming a sequel.",
+      "answer": "Apparently",
+      "why": "**Apparently** = al parecer."
+    }
+  ]
+}

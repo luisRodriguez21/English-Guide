@@ -1,0 +1,104 @@
+{
+  "id": "3-1b",
+  "title": "Time clauses, should have y tercer condicional",
+  "book": 3,
+  "section": "1B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I'll text you as soon as I ___ home.",
+      "options": [
+        "will get",
+        "get",
+        "got"
+      ],
+      "answer": 1,
+      "why": "Después de *as soon as* va presente: **get**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We'll wait ___ the rain stops.",
+      "options": [
+        "until",
+        "by the time",
+        "once that"
+      ],
+      "answer": 0,
+      "why": "Hasta que = **until**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I failed the test. I ___ more.",
+      "options": [
+        "should study",
+        "should have studied",
+        "should studied"
+      ],
+      "answer": 1,
+      "why": "Arrepentimiento del pasado: **should have + V3**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ eaten so much cake. Now you feel sick.",
+      "options": [
+        "shouldn't have",
+        "shouldn't",
+        "wouldn't have"
+      ],
+      "answer": 0,
+      "why": "Crítica de algo pasado: **shouldn't have** eaten."
+    },
+    {
+      "type": "choice",
+      "prompt": "If I ___ the alarm, I would have woken up on time.",
+      "options": [
+        "heard",
+        "had heard",
+        "would hear"
+      ],
+      "answer": 1,
+      "why": "Tercer condicional: **If + had + V3**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If she had asked me, I ___ her.",
+      "options": [
+        "would help",
+        "would have helped",
+        "had helped"
+      ],
+      "answer": 1,
+      "why": "Resultado imaginado en el pasado: **would have helped**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Sensible =",
+      "options": [
+        "sensible (sentimental)",
+        "sensato",
+        "sensitive"
+      ],
+      "answer": 1,
+      "why": "False friend: **sensible** = sensato."
+    },
+    {
+      "type": "order",
+      "prompt": "Ordena la oración.",
+      "words": [
+        "If",
+        "we",
+        "had",
+        "left",
+        "earlier",
+        "we",
+        "would",
+        "have",
+        "caught",
+        "the",
+        "train"
+      ],
+      "answer": "If we had left earlier we would have caught the train",
+      "why": "**If + had + V3, would have + V3**."
+    }
+  ]
+}

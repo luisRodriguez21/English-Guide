@@ -1,0 +1,80 @@
+{
+  "id": "3-10a",
+  "title": "Future perfect continuous y condicionales mixtos",
+  "book": 3,
+  "section": "10A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "By 2030, I ___ here for ten years.",
+      "options": [
+        "will work",
+        "will have been working",
+        "have worked"
+      ],
+      "answer": 1,
+      "why": "Duración hasta un momento futuro: **will have been working**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If I had saved money, I ___ rich now.",
+      "options": [
+        "would have been",
+        "would be",
+        "will be"
+      ],
+      "answer": 1,
+      "why": "Pasado → resultado presente: **would be**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If she were more organized, she ___ the flight.",
+      "options": [
+        "wouldn't have missed",
+        "wouldn't miss",
+        "didn't miss"
+      ],
+      "answer": 0,
+      "why": "Presente → resultado pasado: **wouldn't have missed**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm looking forward to ___ you.",
+      "options": [
+        "see",
+        "seeing",
+        "saw"
+      ],
+      "answer": 1,
+      "why": "Después de *to* (preposición): **seeing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "It was a ___ flight.",
+      "options": [
+        "twelve-hours",
+        "twelve-hour",
+        "twelve hour's"
+      ],
+      "answer": 1,
+      "why": "Adjetivo compuesto con número: **twelve-hour**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I can't get used ___ the cold weather.",
+      "options": [
+        "to",
+        "with",
+        "for"
+      ],
+      "answer": 0,
+      "why": "**get used to**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: She is very ___-minded. She accepts different ideas.",
+      "answer": "open",
+      "why": "**open-minded** = de mente abierta."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "book": 3,
+  "section": "8B",
+  "title": "Lo típico y lo único: contraste y hábitos del pasado",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "keep y stay",
+      "words": [
+        {
+          "en": "keep your distance",
+          "es": "mantener tu distancia",
+          "img": "↔️",
+          "dict": "keep-your-distance"
+        },
+        {
+          "en": "keep going",
+          "es": "seguir adelante",
+          "img": "➡️",
+          "dict": "keep-going"
+        },
+        {
+          "en": "keep calm",
+          "es": "mantener la calma",
+          "img": "😌",
+          "dict": "calm"
+        },
+        {
+          "en": "keep in touch",
+          "es": "mantenerse en contacto",
+          "img": "📲",
+          "dict": "keep-in-touch"
+        },
+        {
+          "en": "stay away",
+          "es": "mantenerse alejado",
+          "img": "🚫",
+          "dict": "stay-away"
+        },
+        {
+          "en": "stay awake",
+          "es": "mantenerse despierto",
+          "img": "👀",
+          "dict": "awake"
+        },
+        {
+          "en": "stay focused",
+          "es": "mantenerse concentrado",
+          "img": "🎯",
+          "dict": "focused"
+        },
+        {
+          "en": "stay positive",
+          "es": "mantenerse positivo",
+          "img": "🌞",
+          "dict": "positive"
+        },
+        {
+          "en": "stay home",
+          "es": "quedarse en casa",
+          "img": "🏠",
+          "dict": "stay"
+        }
+      ],
+      "intro": "Después de *stay* va adjetivo: **stay focused** (con -ed), no *stay focus*."
+    },
+    {
+      "type": "grammar",
+      "title": "Contraste y excepción",
+      "explain": "Depende de lo que sigue: **una oración** (sujeto + verbo) o **un sustantivo**.",
+      "examples": [
+        {
+          "en": "Most of my friends are married, ==while== I'm single.",
+          "es": "La mayoría de mis amigos están casados, mientras que yo estoy soltero."
+        },
+        {
+          "en": "==Unlike== my brother, I love math.",
+          "es": "A diferencia de mi hermano, amo las matemáticas."
+        },
+        {
+          "en": "I'm a typical student, ==except that== I work at night.",
+          "es": "Soy un estudiante típico, salvo que trabajo de noche."
+        },
+        {
+          "en": "Everyone came ==except for== Pedro.",
+          "es": "Vinieron todos excepto Pedro."
+        }
+      ],
+      "table": {
+        "columns": [
+          "+ oración",
+          "+ sustantivo"
+        ],
+        "rows": [
+          [
+            "==while / whereas== (mientras que)",
+            "==unlike== (a diferencia de)"
+          ],
+          [
+            "==except that / except for the fact that== (salvo que)",
+            "==in contrast to== (en contraste con)"
+          ],
+          [
+            "",
+            "==except for== (excepto)"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~Unlike~~ my sister is tall, I'm short.",
+        "right": "==Unlike== my sister, I'm short. / ==While== my sister is tall, I'm short."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Hábitos del pasado: used to y would",
+      "explain": "**used to** + verbo = hábitos **y estados** del pasado que ya no son así. **would** + verbo = solo **acciones repetidas** (no estados).",
+      "table": {
+        "columns": [
+          "",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "afirmativo",
+            "I ==used to== live in Toluca."
+          ],
+          [
+            "negativo",
+            "I ==didn't use to== like coffee. (sin -d)"
+          ],
+          [
+            "pregunta",
+            "==Did you use to== play soccer? (sin -d)"
+          ],
+          [
+            "would (acciones)",
+            "Every summer we ==would== go to the beach."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I ~~would live~~ in Toluca. / Did you ~~used to~~…?",
+        "right": "I ==used to live== in Toluca. (estado → *used to*) / Did you ==use to==…?"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "uBj-efFVkgI",
+          "title": "Used to vs would",
+          "channel": "Clases de inglés en español",
+          "duration": "5:00"
+        },
+        {
+          "youtube": "PmQa_k5BUH4",
+          "title": "Contrasts: while, whereas, unlike, in contrast",
+          "channel": "Arash English Academy",
+          "duration": "14:04"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-8b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Eres típico o único?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What did you ==use to== do as a kid?",
+          "es": "¿Qué hacías de niño?"
+        },
+        {
+          "who": "B",
+          "en": "I ==used to== be very shy. On Sundays, my family ==would== go to my grandma's house.",
+          "es": "Era muy tímido. Los domingos íbamos a casa de mi abuela."
+        },
+        {
+          "who": "A",
+          "en": "Are you a typical adult now?",
+          "es": "¿Eres un adulto típico ahora?"
+        },
+        {
+          "who": "B",
+          "en": "I think so, ==except that== I don't drink coffee. ==Unlike== most people, I ==stay awake== without it!",
+          "es": "Creo que sí, salvo que no tomo café. ¡A diferencia de la mayoría, me mantengo despierto sin él!"
+        }
+      ],
+      "items": [
+        "When I was a child, I used to ==…==.",
+        "Unlike most people, I ==…==.",
+        "I'm typical, except that ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Conjunctions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/conjunctions.htm"
+        },
+        {
+          "title": "Used to (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to"
+        },
+        {
+          "title": "Simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/sim_past.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "book": 3,
+  "section": "2A",
+  "title": "El éxito, los negocios y la publicidad",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Phrasal verbs e idioms de la lección 2",
+      "items": [
+        {
+          "verb": "break down",
+          "es": "descomponerse / derrumbarse (emocionalmente)",
+          "meaning": "stop working; lose control of your emotions",
+          "example": "My car ==broke down== on the highway.",
+          "forms": {
+            "base": "break down",
+            "third": "breaks down",
+            "past": "broke down",
+            "participle": "broken down",
+            "ing": "breaking down"
+          }
+        },
+        {
+          "verb": "cut out",
+          "es": "dejar de hacer/comer algo",
+          "meaning": "stop doing or eating something",
+          "example": "I ==cut out== sugar for a month.",
+          "forms": {
+            "base": "cut out",
+            "third": "cuts out",
+            "past": "cut out",
+            "participle": "cut out",
+            "ing": "cutting out"
+          }
+        },
+        {
+          "verb": "be mind-blown",
+          "es": "quedar impactado",
+          "meaning": "be extremely surprised or impressed",
+          "example": "I ==was mind-blown== by the ending of the movie.",
+          "forms": {
+            "base": "be mind-blown",
+            "third": "is mind-blown",
+            "past": "was/were mind-blown",
+            "participle": "been mind-blown",
+            "ing": "being mind-blown"
+          }
+        },
+        {
+          "verb": "run into",
+          "es": "encontrarse por casualidad",
+          "meaning": "meet someone by chance",
+          "example": "I ==ran into== my old teacher at the mall.",
+          "forms": {
+            "base": "run into",
+            "third": "runs into",
+            "past": "ran into",
+            "participle": "run into",
+            "ing": "running into"
+          }
+        },
+        {
+          "verb": "be done with",
+          "es": "haber terminado con algo/alguien",
+          "meaning": "have finished; not want more of something",
+          "example": "I'm ==done with== this job. I quit!",
+          "forms": {
+            "base": "be done with",
+            "third": "is done with",
+            "past": "was/were done with",
+            "participle": "been done with",
+            "ing": "being done with"
+          }
+        },
+        {
+          "verb": "do over",
+          "es": "volver a hacer",
+          "meaning": "do something again",
+          "example": "The teacher made us ==do== the project ==over==.",
+          "forms": {
+            "base": "do over",
+            "third": "does over",
+            "past": "did over",
+            "participle": "done over",
+            "ing": "doing over"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Cualidades para el éxito y publicidad",
+      "words": [
+        {
+          "en": "determined",
+          "es": "decidido/a",
+          "img": "💪"
+        },
+        {
+          "en": "creative",
+          "es": "creativo/a",
+          "img": "🎨"
+        },
+        {
+          "en": "reliable",
+          "es": "confiable",
+          "img": "🤝"
+        },
+        {
+          "en": "hardworking",
+          "es": "trabajador/a",
+          "img": "🛠️"
+        },
+        {
+          "en": "persuasive",
+          "es": "persuasivo/a",
+          "img": "🗣️"
+        },
+        {
+          "en": "brand",
+          "es": "marca",
+          "img": "🏷️"
+        },
+        {
+          "en": "slogan",
+          "es": "eslogan",
+          "img": "📣"
+        },
+        {
+          "en": "logo",
+          "es": "logotipo",
+          "img": "🔶"
+        },
+        {
+          "en": "commercial",
+          "es": "anuncio de TV",
+          "img": "📺"
+        },
+        {
+          "en": "customer",
+          "es": "cliente",
+          "img": "🧑‍💼"
+        },
+        {
+          "en": "product launch",
+          "es": "lanzamiento",
+          "img": "🚀",
+          "dict": "launch"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Hablar del propósito: to, in order to, for",
+      "explain": "Para decir **para qué** se hace algo. Con un **verbo**: *to* o *in order to*. Con un **sustantivo**: *for*. Si cambias de sujeto: **for + persona + to**.",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==to== + verbo",
+            "Companies use social media ==to sell== more."
+          ],
+          [
+            "==in order to== + verbo (más formal)",
+            "They lowered prices ==in order to attract== customers."
+          ],
+          [
+            "==for== + sustantivo",
+            "This app is ==for== small businesses."
+          ],
+          [
+            "==for== + persona + ==to== + verbo",
+            "The ad made it easy ==for people to remember== the brand."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I study English ~~for get~~ a better job.",
+        "right": "I study English ==to get== a better job."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Dar razones: because, since, because of, for, due to, the reason",
+      "explain": "La diferencia está en lo que va después: **una oración** (sujeto + verbo) o **un sustantivo**.",
+      "examples": [
+        {
+          "en": "Apple is successful ==because of== its design.",
+          "es": "Apple tiene éxito por su diseño."
+        },
+        {
+          "en": "==Since== the product was cheap, it sold out quickly.",
+          "es": "Como el producto era barato, se agotó rápido."
+        },
+        {
+          "en": "Oxxo is famous ==for== being everywhere.",
+          "es": "Oxxo es famoso por estar en todos lados."
+        }
+      ],
+      "table": {
+        "columns": [
+          "+ oración (sujeto + verbo)",
+          "+ sustantivo"
+        ],
+        "rows": [
+          [
+            "==because== the ad was funny",
+            "==because of== the funny ad"
+          ],
+          [
+            "==since== everyone liked it (formal)",
+            "==due to== its low price"
+          ],
+          [
+            "==The reason (why)== they won ==is that== they listened to customers.",
+            "famous ==for== its slogan"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "The store closed ~~because~~ the pandemic.",
+        "right": "The store closed ==because of / due to== the pandemic."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Fdr7QP49TKc",
+          "title": "Because vs because of in English",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "13:54"
+        },
+        {
+          "youtube": "DPmjYD6Qi5I",
+          "title": "Infinitives of purpose",
+          "channel": "English with Alex · engVid",
+          "duration": "7:51"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-2a"
+    },
+    {
+      "type": "speaking",
+      "title": "Analiza un negocio exitoso",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Why is your favorite brand so successful?",
+          "es": "¿Por qué tu marca favorita tiene tanto éxito?"
+        },
+        {
+          "who": "B",
+          "en": "==Because of== its ads. They use famous people ==to make== the products look cool.",
+          "es": "Por sus anuncios. Usan famosos para que los productos se vean padres."
+        },
+        {
+          "who": "A",
+          "en": "What qualities do you need ==to be== successful?",
+          "es": "¿Qué cualidades necesitas para tener éxito?"
+        },
+        {
+          "who": "B",
+          "en": "You need to be ==determined== and ==reliable==. ==The reason== many people fail ==is that== they give up.",
+          "es": "Necesitas ser decidido y confiable. La razón por la que muchos fallan es que se rinden."
+        }
+      ],
+      "items": [
+        "==(marca)== is successful because ==…==.",
+        "I'm learning English to ==…== and in order to ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "because, as, since, for",
+          "url": "https://www.englisch-hilfen.de/en/words/because_as_since_for.htm"
+        },
+        {
+          "title": "Infinitive with to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/infinitiv_to.htm"
+        },
+        {
+          "title": "Phrasal verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/phrasal_verbs.htm"
+        }
+      ]
+    }
+  ]
+}

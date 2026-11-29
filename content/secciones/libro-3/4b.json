@@ -1,0 +1,225 @@
+{
+  "book": 3,
+  "section": "4B",
+  "title": "Personalidad, familia y noun clauses",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Collocations de personalidad",
+      "words": [
+        {
+          "en": "have a good sense of humor",
+          "es": "tener buen sentido del humor",
+          "img": "😄",
+          "dict": "sense-of-humour"
+        },
+        {
+          "en": "be a people person",
+          "es": "ser muy sociable",
+          "img": "🤗",
+          "dict": "people-person"
+        },
+        {
+          "en": "have a short temper",
+          "es": "tener mecha corta",
+          "img": "🧨",
+          "dict": "short-tempered"
+        },
+        {
+          "en": "be easygoing",
+          "es": "ser relajado/a",
+          "img": "😌",
+          "dict": "easygoing"
+        },
+        {
+          "en": "be a good listener",
+          "es": "saber escuchar",
+          "img": "👂",
+          "dict": "listener"
+        },
+        {
+          "en": "take things seriously",
+          "es": "tomarse las cosas en serio",
+          "img": "🧐",
+          "dict": "seriously"
+        },
+        {
+          "en": "be set in your ways",
+          "es": "ser de costumbres fijas",
+          "img": "🪨",
+          "dict": "set-in-your-ways"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Familia compuesta",
+      "words": [
+        {
+          "en": "stepmother / stepfather",
+          "es": "madrastra / padrastro",
+          "img": "👪",
+          "dict": "stepmother"
+        },
+        {
+          "en": "stepbrother / stepsister",
+          "es": "hermanastro/a",
+          "img": "👫",
+          "dict": "stepbrother"
+        },
+        {
+          "en": "half brother / half sister",
+          "es": "medio hermano/a",
+          "img": "🧒",
+          "dict": "half-brother"
+        },
+        {
+          "en": "mother-in-law",
+          "es": "suegra",
+          "img": "👵"
+        },
+        {
+          "en": "brother-in-law",
+          "es": "cuñado",
+          "img": "🧔"
+        },
+        {
+          "en": "great-grandmother",
+          "es": "bisabuela",
+          "img": "👵",
+          "dict": "great-grandmother"
+        },
+        {
+          "en": "godfather / godmother",
+          "es": "padrino / madrina",
+          "img": "⛪",
+          "dict": "godfather"
+        },
+        {
+          "en": "only child",
+          "es": "hijo/a único/a",
+          "img": "🧍",
+          "dict": "only-child"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Verbos seguidos de gerundio (-ing)",
+      "explain": "Algunos verbos siempre van seguidos de **verbo-ing**, nunca de *to*. Apréndelos como grupo.",
+      "formula": [
+        "enjoy · avoid · mind · keep · finish · practice · suggest · consider · can't stand · don't mind + **-ing**"
+      ],
+      "examples": [
+        {
+          "en": "My dad ==enjoys telling== jokes.",
+          "es": "A mi papá le encanta contar chistes."
+        },
+        {
+          "en": "I ==can't stand waiting== in line.",
+          "es": "No soporto hacer fila."
+        },
+        {
+          "en": "She ==avoids arguing== with her mother-in-law.",
+          "es": "Evita discutir con su suegra."
+        },
+        {
+          "en": "Do you ==mind helping== me?",
+          "es": "¿Te molestaría ayudarme?"
+        }
+      ],
+      "common_error": {
+        "wrong": "I enjoy ~~to cook~~.",
+        "right": "I enjoy ==cooking==."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Noun clauses después de be",
+      "explain": "Después de **is / was** puede ir una oración completa que explica al sujeto (la función **PN**). Empieza con **that, what, how, why…** y lleva **sujeto + verbo**.",
+      "examples": [
+        {
+          "en": "The best thing about my brother ==is that he always listens==.",
+          "es": "Lo mejor de mi hermano es que siempre escucha."
+        },
+        {
+          "en": "The problem ==is that we never agree==.",
+          "es": "El problema es que nunca estamos de acuerdo."
+        },
+        {
+          "en": "What I like about her ==is how calm she is==.",
+          "es": "Lo que me gusta de ella es lo tranquila que es."
+        }
+      ],
+      "tip": "Truco: **is = “=”**. Lo que va antes y lo que va después son la misma cosa."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "uKIT-E6ZFKo",
+          "title": "Verbs followed by gerund (-ing) in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "9:05"
+        },
+        {
+          "youtube": "y6xLyVGO4VI",
+          "title": "Noun clauses",
+          "channel": "Antonio's Grammar Class ESL",
+          "duration": "2:34"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-4b"
+    },
+    {
+      "type": "speaking",
+      "title": "Compara tu personalidad y tu familia",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Who are you most similar to in your family?",
+          "es": "¿A quién te pareces más en tu familia?"
+        },
+        {
+          "who": "B",
+          "en": "My stepfather. We both ==have a good sense of humor==. ==The funny thing is that== we aren't related!",
+          "es": "A mi padrastro. Los dos tenemos buen sentido del humor. ¡Lo chistoso es que no somos parientes!"
+        },
+        {
+          "who": "A",
+          "en": "What do you have in common?",
+          "es": "¿Qué tienen en común?"
+        },
+        {
+          "who": "B",
+          "en": "We both ==enjoy cooking== and we ==can't stand being== late.",
+          "es": "Nos encanta cocinar y no soportamos llegar tarde."
+        }
+      ],
+      "items": [
+        "I really enjoy ==…ing==, but I can't stand ==…ing==.",
+        "The best thing about my ==…== is that ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Family, relatives",
+          "url": "https://www.englisch-hilfen.de/en/words/family1.htm"
+        },
+        {
+          "title": "Feelings",
+          "url": "https://www.englisch-hilfen.de/en/words/gefuehle.htm"
+        }
+      ]
+    }
+  ]
+}

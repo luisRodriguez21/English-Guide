@@ -1,0 +1,218 @@
+{
+  "book": 3,
+  "section": "11B",
+  "title": "Tecnología y ciencia: artículos y -ing clauses",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Problemas de la tecnología",
+      "words": [
+        {
+          "en": "addictive",
+          "es": "adictivo/a",
+          "img": "📱"
+        },
+        {
+          "en": "cutting-edge",
+          "es": "de vanguardia",
+          "img": "🔬"
+        },
+        {
+          "en": "obsolete",
+          "es": "obsoleto/a",
+          "img": "📼"
+        },
+        {
+          "en": "user-friendly",
+          "es": "fácil de usar",
+          "img": "👍"
+        },
+        {
+          "en": "time-saving",
+          "es": "que ahorra tiempo",
+          "img": "⏱️"
+        },
+        {
+          "en": "invasive",
+          "es": "invasivo/a",
+          "img": "👁️"
+        },
+        {
+          "en": "reliable",
+          "es": "confiable",
+          "img": "✅"
+        },
+        {
+          "en": "harmful",
+          "es": "dañino/a",
+          "img": "☣️"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Collocations de actitud",
+      "words": [
+        {
+          "en": "be skeptical about",
+          "es": "ser escéptico sobre",
+          "img": "🤨",
+          "dict": "skeptical"
+        },
+        {
+          "en": "be enthusiastic about",
+          "es": "estar entusiasmado con",
+          "img": "🤩",
+          "dict": "enthusiastic"
+        },
+        {
+          "en": "be wary of",
+          "es": "desconfiar de",
+          "img": "⚠️",
+          "dict": "wary"
+        },
+        {
+          "en": "be hooked on",
+          "es": "estar enganchado a",
+          "img": "🎣",
+          "dict": "hooked"
+        },
+        {
+          "en": "be open to",
+          "es": "estar abierto a",
+          "img": "🚪",
+          "dict": "open"
+        },
+        {
+          "en": "take for granted",
+          "es": "dar por sentado",
+          "img": "🙃",
+          "dict": "take-sth-for-granted"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Artículos: a / an, the o nada",
+      "table": {
+        "columns": [
+          "Uso",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==a / an==: uno cualquiera o la primera vez",
+            "I bought ==a== smartwatch."
+          ],
+          [
+            "==the==: ya sabemos cuál, o es único",
+            "==The== smartwatch I bought is great. ==The== internet, ==the== sun"
+          ],
+          [
+            "==nada==: plurales o incontables en general",
+            "==Robots== will change ==medicine==. (no *the robots*)"
+          ],
+          [
+            "==the== + inventos y especies en general",
+            "==The== smartphone changed our lives."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~The~~ technology is changing ~~the~~ education.",
+        "right": "==Technology== is changing ==education==. (en general, sin *the*)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "-ing clauses",
+      "explain": "Una cláusula con **-ing** puede acortar una relative clause activa o explicar algo que pasa al mismo tiempo.",
+      "examples": [
+        {
+          "from": "People who use phones while driving…",
+          "en": "People ==using== phones while driving should be fined."
+        },
+        {
+          "en": "==Looking== at my screen all day, I get headaches.",
+          "es": "Al ver la pantalla todo el día me duele la cabeza."
+        },
+        {
+          "en": "==Not knowing== the password, I couldn't log in.",
+          "es": "Como no sabía la contraseña, no pude entrar."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "W_PSWOiXXuA",
+          "title": "Cuándo usar y cuándo no usar a, an, the, zero article",
+          "channel": "Ingles con Victoria",
+          "duration": "11:42"
+        },
+        {
+          "youtube": "RuTSOQ9kIdY",
+          "title": "Participle clauses",
+          "channel": "BBC Learning English",
+          "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-11b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿La tecnología nos ayuda o nos daña?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Are you ==hooked on== your phone?",
+          "es": "¿Estás enganchado a tu celular?"
+        },
+        {
+          "who": "B",
+          "en": "A little. ==Using== it before bed, I can't sleep.",
+          "es": "Un poco. Si lo uso antes de dormir, no puedo dormir."
+        },
+        {
+          "who": "A",
+          "en": "I'm ==skeptical about== AI. ==Technology== changes too fast.",
+          "es": "Soy escéptico con la IA. La tecnología cambia demasiado rápido."
+        },
+        {
+          "who": "B",
+          "en": "I'm ==enthusiastic about== it. ==Medicine== has improved a lot thanks to ==the== computer.",
+          "es": "Yo estoy entusiasmado. La medicina ha mejorado mucho gracias a la computadora."
+        }
+      ],
+      "items": [
+        "I'm skeptical about ==…== because ==…==.",
+        "Using ==…== every day, I ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Definite article the",
+          "url": "https://www.englisch-hilfen.de/en/grammar/artikel.htm"
+        },
+        {
+          "title": "Indefinite article a/an",
+          "url": "https://www.englisch-hilfen.de/en/grammar/artikel2.htm"
+        },
+        {
+          "title": "Participles",
+          "url": "https://www.englisch-hilfen.de/en/grammar/partizipien.htm"
+        },
+        {
+          "title": "a, an and the (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
+        }
+      ]
+    }
+  ]
+}

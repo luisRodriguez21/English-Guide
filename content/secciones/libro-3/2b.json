@@ -1,0 +1,219 @@
+{
+  "book": 3,
+  "section": "2B",
+  "title": "Misterios y quejas: modales en pasado",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Pet peeves y reacciones",
+      "words": [
+        {
+          "en": "pet peeve",
+          "es": "algo que te saca de quicio",
+          "img": "😤",
+          "dict": "pet-peeve"
+        },
+        {
+          "en": "annoying",
+          "es": "molesto, irritante",
+          "img": "😒"
+        },
+        {
+          "en": "rude",
+          "es": "grosero/a",
+          "img": "🙄"
+        },
+        {
+          "en": "loud chewing",
+          "es": "masticar ruidoso",
+          "img": "🍿",
+          "dict": "chew"
+        },
+        {
+          "en": "cutting in line",
+          "es": "meterse en la fila",
+          "img": "🚶",
+          "dict": "cut-in"
+        },
+        {
+          "en": "mysterious",
+          "es": "misterioso/a",
+          "img": "🕵️"
+        },
+        {
+          "en": "strange noise",
+          "es": "ruido extraño",
+          "img": "🔊",
+          "dict": "noise"
+        },
+        {
+          "en": "coincidence",
+          "es": "coincidencia",
+          "img": "🎲"
+        },
+        {
+          "en": "furious",
+          "es": "furioso/a",
+          "img": "😡"
+        },
+        {
+          "en": "relieved",
+          "es": "aliviado/a",
+          "img": "😮‍💨"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Modales en pasado para suponer (qué tan seguro estás)",
+      "explain": "Para adivinar qué **pasó**: modal + **have** + participio. Elige el modal según tu grado de certeza.",
+      "examples": [
+        {
+          "en": "The window is broken. Someone ==must have thrown== a ball.",
+          "es": "Alguien debe haber aventado una pelota."
+        },
+        {
+          "en": "Where are my keys? I ==could have left== them in the car.",
+          "es": "Pude haberlas dejado en el coche."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Modal",
+          "Certeza",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==must have== + V3",
+            "casi seguro que sí (90 %)",
+            "The lights are off. They ==must have gone== out."
+          ],
+          [
+            "==may / might / could have== + V3",
+            "posible (50 %)",
+            "She ==might have forgotten== the meeting."
+          ],
+          [
+            "==can't / couldn't have== + V3",
+            "casi seguro que no",
+            "He ==can't have stolen== it. He was with me."
+          ],
+          [
+            "==may not / might not have==",
+            "posiblemente no",
+            "They ==may not have received== the email."
+          ]
+        ]
+      },
+      "tip": "No confundas **can't have** (imposible que haya pasado) con **mustn't have** (casi no se usa para deducir).",
+      "common_error": {
+        "wrong": "He ~~must went~~ home.",
+        "right": "He ==must have gone== home."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Modales en pasado para juzgar y aconsejar",
+      "explain": "Para opinar sobre algo que **ya pasó** y no se puede cambiar.",
+      "examples": [
+        {
+          "en": "A waiter was rude to you? I ==would have left== without paying the tip.",
+          "es": "¿Un mesero fue grosero contigo? Yo me habría ido sin dejar propina."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Modal",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==should have== + V3",
+            "debió (crítica o consejo tarde)",
+            "You ==should have called== the police."
+          ],
+          [
+            "==could have== + V3",
+            "pudo (otra opción posible)",
+            "You ==could have asked== for help."
+          ],
+          [
+            "==would have== + V3",
+            "yo habría… (lo que tú harías)",
+            "I ==would have complained== to the manager."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "hBogiz8JWWo",
+          "title": "An introduction to past modals: must have, should have, would have",
+          "channel": "Learn English with Bob the Canadian",
+          "duration": "5:27"
+        },
+        {
+          "youtube": "WQpM0NVM0CM",
+          "title": "Past modals: could have, may have, might have, must have",
+          "channel": "Arnel's Everyday English",
+          "duration": "14:18"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-2b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Qué pudo haber pasado?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "My neighbor's car disappeared last night!",
+          "es": "¡El coche de mi vecino desapareció anoche!"
+        },
+        {
+          "who": "B",
+          "en": "Someone ==must have stolen== it. Or his son ==might have taken== it.",
+          "es": "Alguien debe haberlo robado. O su hijo pudo habérselo llevado."
+        },
+        {
+          "who": "A",
+          "en": "He left it unlocked.",
+          "es": "Lo dejó sin seguro."
+        },
+        {
+          "who": "B",
+          "en": "Wow. He ==should have locked== it. I ==would have parked== it in the garage.",
+          "es": "Debió cerrarlo. Yo lo habría metido en la cochera."
+        }
+      ],
+      "items": [
+        "My biggest pet peeve is when people ==…==.",
+        "Last week someone ==…==. I would have ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Modals: what are modals?",
+          "url": "https://www.englisch-hilfen.de/en/grammar/hilfsverben1.htm"
+        },
+        {
+          "title": "Modals (2)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/hilfsverben2.htm"
+        },
+        {
+          "title": "Should (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+        }
+      ]
+    }
+  ]
+}

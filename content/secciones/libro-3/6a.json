@@ -1,0 +1,308 @@
+{
+  "book": 3,
+  "section": "6A",
+  "title": "Energía, estrés y sueño",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Phrasal verbs de energía (lección 6)",
+      "items": [
+        {
+          "verb": "pull through",
+          "es": "salir adelante, recuperarse",
+          "meaning": "recover from a serious illness or difficulty",
+          "example": "The doctors say she will ==pull through==.",
+          "forms": {
+            "base": "pull through",
+            "third": "pulls through",
+            "past": "pulled through",
+            "participle": "pulled through",
+            "ing": "pulling through"
+          }
+        },
+        {
+          "verb": "fight off",
+          "es": "combatir (una enfermedad)",
+          "meaning": "resist an illness or an attack",
+          "example": "Vitamin C helps you ==fight off== a cold.",
+          "forms": {
+            "base": "fight off",
+            "third": "fights off",
+            "past": "fought off",
+            "participle": "fought off",
+            "ing": "fighting off"
+          }
+        },
+        {
+          "verb": "tend to",
+          "es": "tender a, soler",
+          "meaning": "usually do or happen",
+          "example": "I ==tend to== feel tired after lunch.",
+          "forms": {
+            "base": "tend to",
+            "third": "tends to",
+            "past": "tended to",
+            "participle": "tended to",
+            "ing": "tending to"
+          }
+        },
+        {
+          "verb": "hold out",
+          "es": "aguantar, resistir",
+          "meaning": "continue without giving up",
+          "example": "I can't ==hold out== much longer without coffee.",
+          "forms": {
+            "base": "hold out",
+            "third": "holds out",
+            "past": "held out",
+            "participle": "held out",
+            "ing": "holding out"
+          }
+        },
+        {
+          "verb": "break down",
+          "es": "dejar de funcionar",
+          "meaning": "stop working (a machine)",
+          "example": "The elevator ==broke down== again.",
+          "forms": {
+            "base": "break down",
+            "third": "breaks down",
+            "past": "broke down",
+            "participle": "broken down",
+            "ing": "breaking down"
+          }
+        },
+        {
+          "verb": "prop up",
+          "es": "sostener, apuntalar",
+          "meaning": "support something so it doesn't fall",
+          "example": "She ==propped up== her head with a pillow.",
+          "forms": {
+            "base": "prop up",
+            "third": "props up",
+            "past": "propped up",
+            "participle": "propped up",
+            "ing": "propping up"
+          }
+        },
+        {
+          "verb": "wear out",
+          "es": "agotar(se)",
+          "meaning": "make very tired",
+          "example": "The trip ==wore me out==.",
+          "forms": {
+            "base": "wear out",
+            "third": "wears out",
+            "past": "wore out",
+            "participle": "worn out",
+            "ing": "wearing out"
+          }
+        },
+        {
+          "verb": "run out of",
+          "es": "quedarse sin",
+          "meaning": "use all of something",
+          "example": "I ==ran out of== energy by 4 p.m.",
+          "forms": {
+            "base": "run out of",
+            "third": "runs out of",
+            "past": "ran out of",
+            "participle": "run out of",
+            "ing": "running out of"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Expresiones del sueño",
+      "words": [
+        {
+          "en": "fall asleep",
+          "es": "quedarse dormido",
+          "img": "😴",
+          "dict": "fall-asleep"
+        },
+        {
+          "en": "oversleep",
+          "es": "quedarse dormido (de más)",
+          "img": "⏰"
+        },
+        {
+          "en": "take a nap",
+          "es": "tomar una siesta",
+          "img": "🛌",
+          "dict": "nap"
+        },
+        {
+          "en": "be a light / heavy sleeper",
+          "es": "tener el sueño ligero / pesado",
+          "img": "🪶",
+          "dict": "light-sleeper"
+        },
+        {
+          "en": "toss and turn",
+          "es": "dar vueltas en la cama",
+          "img": "🔄",
+          "dict": "toss-and-turn"
+        },
+        {
+          "en": "insomnia",
+          "es": "insomnio",
+          "img": "🌙"
+        },
+        {
+          "en": "get a good night's sleep",
+          "es": "dormir bien",
+          "img": "✨",
+          "dict": "sleep"
+        },
+        {
+          "en": "nightmare",
+          "es": "pesadilla",
+          "img": "👹"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Reduced time clauses",
+      "explain": "Si las dos partes de la oración tienen **el mismo sujeto**, puedes acortar la cláusula de tiempo: quitas el sujeto y el verbo *be* (o pones el verbo en **-ing**).",
+      "examples": [
+        {
+          "from": "Before I go to bed",
+          "en": "==Before going== to bed, I turn off my phone.",
+          "es": "Antes de dormir apago el celular."
+        },
+        {
+          "from": "After I eat a big lunch",
+          "en": "==After eating== a big lunch, I feel sleepy.",
+          "es": "Después de comer mucho me da sueño."
+        },
+        {
+          "from": "While I am working",
+          "en": "==While working==, I drink a lot of coffee.",
+          "es": "Mientras trabajo tomo mucho café."
+        },
+        {
+          "from": "Since I started yoga",
+          "en": "==Since starting== yoga, I sleep better."
+        }
+      ],
+      "common_error": {
+        "wrong": "After ~~eat~~ dinner, I take a walk.",
+        "right": "After ==eating== dinner, I take a walk."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Cláusulas de razón y condición",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==because / since / as==",
+            "porque, como",
+            "==Since== I didn't sleep, I'm exhausted."
+          ],
+          [
+            "==unless==",
+            "a menos que (= if not)",
+            "You won't sleep well ==unless== you turn off the TV."
+          ],
+          [
+            "==as long as / provided that==",
+            "siempre y cuando",
+            "Naps are good ==as long as== they're short."
+          ],
+          [
+            "==in case==",
+            "por si",
+            "Take some water ==in case== you get thirsty."
+          ],
+          [
+            "==even if==",
+            "aunque (incluso si)",
+            "==Even if== I sleep 9 hours, I'm tired."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Unless you ~~don't~~ rest, you'll get sick.",
+        "right": "==Unless== you ==rest==, you'll get sick. (*unless* ya es negativo)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "8nC27LPY_Lg",
+          "title": "Participle clauses: todo lo que necesitas saber",
+          "channel": "SMASH English",
+          "duration": "9:45"
+        },
+        {
+          "youtube": "RJk8-MtRjEI",
+          "title": "Use these instead of if: unless, as long as, provided",
+          "channel": "Word by Word English",
+          "duration": "1:44"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-6a"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Cómo duermes?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Are you a light sleeper?",
+          "es": "¿Tienes el sueño ligero?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. I ==tend to== wake up at 3 a.m. and ==toss and turn== for hours.",
+          "es": "Sí. Suelo despertarme a las 3 y dar vueltas por horas."
+        },
+        {
+          "who": "A",
+          "en": "==Before going== to bed, try reading instead of using your phone.",
+          "es": "Antes de dormir, intenta leer en vez de usar el celular."
+        },
+        {
+          "who": "B",
+          "en": "Good idea. Naps help too, ==as long as== they're short.",
+          "es": "Buena idea. Las siestas también ayudan, siempre que sean cortas."
+        }
+      ],
+      "items": [
+        "Before going to bed, I usually ==…==.",
+        "I feel full of energy as long as ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Participles",
+          "url": "https://www.englisch-hilfen.de/en/grammar/partizipien.htm"
+        },
+        {
+          "title": "Conditional sentences",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if.htm"
+        },
+        {
+          "title": "Phrasal verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/phrasal_verbs.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "3-4b",
+  "title": "Gerundios, noun clauses y personalidad",
+  "book": 3,
+  "section": "4B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I don't mind ___ late.",
+      "options": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "answer": 2,
+      "why": "*mind* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He keeps ___ the same mistake.",
+      "options": [
+        "make",
+        "making",
+        "to make"
+      ],
+      "answer": 1,
+      "why": "*keep* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The problem is ___ we don't have time.",
+      "options": [
+        "what",
+        "that",
+        "because"
+      ],
+      "answer": 1,
+      "why": "Noun clause después de *is*: **that** + sujeto + verbo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi cuñado =",
+      "options": [
+        "my step-brother",
+        "my brother-in-law",
+        "my half brother"
+      ],
+      "answer": 1,
+      "why": "Cuñado = **brother-in-law**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The son of my father and his new wife is my ___.",
+      "options": [
+        "half brother",
+        "stepbrother",
+        "brother-in-law"
+      ],
+      "answer": 0,
+      "why": "Comparten un papá: **half brother**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She gets angry very easily. She ___.",
+      "options": [
+        "is easygoing",
+        "has a short temper",
+        "is a good listener"
+      ],
+      "answer": 1,
+      "why": "Mecha corta = **has a short temper**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I can't stand ___ (wait) in traffic.",
+      "answer": "waiting",
+      "why": "*can't stand* + **-ing**."
+    }
+  ]
+}

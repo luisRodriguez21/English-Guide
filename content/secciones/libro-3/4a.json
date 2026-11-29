@@ -1,0 +1,294 @@
+{
+  "book": 3,
+  "section": "4A",
+  "title": "Logros y metas",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Phrasal verbs de la lección 4",
+      "items": [
+        {
+          "verb": "come across",
+          "es": "encontrarse con algo por casualidad",
+          "meaning": "find or meet by chance",
+          "example": "I ==came across== an old photo of my parents.",
+          "forms": {
+            "base": "come across",
+            "third": "comes across",
+            "past": "came across",
+            "participle": "come across",
+            "ing": "coming across"
+          }
+        },
+        {
+          "verb": "get back from",
+          "es": "regresar de",
+          "meaning": "return from a place",
+          "example": "She just ==got back from== Japan.",
+          "forms": {
+            "base": "get back from",
+            "third": "gets back from",
+            "past": "got back from",
+            "participle": "gotten back from",
+            "ing": "getting back from"
+          }
+        },
+        {
+          "verb": "point out",
+          "es": "señalar, hacer notar",
+          "meaning": "show or mention something important",
+          "example": "My boss ==pointed out== a mistake in my report.",
+          "forms": {
+            "base": "point out",
+            "third": "points out",
+            "past": "pointed out",
+            "participle": "pointed out",
+            "ing": "pointing out"
+          }
+        },
+        {
+          "verb": "look into",
+          "es": "investigar, revisar",
+          "meaning": "investigate or examine",
+          "example": "The bank is ==looking into== the problem.",
+          "forms": {
+            "base": "look into",
+            "third": "looks into",
+            "past": "looked into",
+            "participle": "looked into",
+            "ing": "looking into"
+          }
+        },
+        {
+          "verb": "turn up",
+          "es": "aparecer, llegar (a veces sin avisar)",
+          "meaning": "arrive or appear, often unexpectedly",
+          "example": "Only five people ==turned up== to the meeting.",
+          "forms": {
+            "base": "turn up",
+            "third": "turns up",
+            "past": "turned up",
+            "participle": "turned up",
+            "ing": "turning up"
+          }
+        },
+        {
+          "verb": "get through",
+          "es": "superar / pasar por algo difícil",
+          "meaning": "manage to survive a difficult situation",
+          "example": "We'll ==get through== this together.",
+          "forms": {
+            "base": "get through",
+            "third": "gets through",
+            "past": "got through",
+            "participle": "gotten through",
+            "ing": "getting through"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Retos, logros y metas",
+      "words": [
+        {
+          "en": "challenge",
+          "es": "reto",
+          "img": "🧗"
+        },
+        {
+          "en": "achieve",
+          "es": "lograr",
+          "img": "🏆"
+        },
+        {
+          "en": "accomplishment",
+          "es": "logro",
+          "img": "✅"
+        },
+        {
+          "en": "goal",
+          "es": "meta",
+          "img": "🎯"
+        },
+        {
+          "en": "overcome",
+          "es": "superar",
+          "img": "💪"
+        },
+        {
+          "en": "give up",
+          "es": "rendirse",
+          "img": "🏳️",
+          "dict": "give-up"
+        },
+        {
+          "en": "dream big",
+          "es": "soñar en grande",
+          "img": "🌠",
+          "dict": "dream"
+        },
+        {
+          "en": "effort",
+          "es": "esfuerzo",
+          "img": "🏋️"
+        },
+        {
+          "en": "failure",
+          "es": "fracaso",
+          "img": "📉"
+        },
+        {
+          "en": "success",
+          "es": "éxito",
+          "img": "🌟"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Logros: pasado simple o present perfect",
+      "explain": "**Present perfect** para logros de tu vida **sin decir cuándo** (o que siguen contando hoy). **Pasado simple** cuando dices **cuándo** pasó.",
+      "table": {
+        "columns": [
+          "Present perfect",
+          "Pasado simple"
+        ],
+        "rows": [
+          [
+            "I ==have run== two marathons.",
+            "I ==ran== my first marathon ==in 2023==."
+          ],
+          [
+            "She ==has visited== 20 countries.",
+            "She ==visited== Peru ==last year==."
+          ],
+          [
+            "They ==have just opened== a new store.",
+            "They ==opened== it ==two weeks ago==."
+          ]
+        ]
+      },
+      "tip": "Palabras de present perfect: *ever, never, already, yet, just, so far*. Palabras de pasado: *yesterday, last…, …ago, in 2020, when…*",
+      "common_error": {
+        "wrong": "I ~~have finished~~ college in 2019.",
+        "right": "I ==finished== college in 2019."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Metas: future perfect y would like to have + participio",
+      "explain": "**will have + V3** = lo que ya habrás logrado **para** cierta fecha. **would like to have + V3** = lo que te gustaría haber logrado.",
+      "examples": [
+        {
+          "en": "==By== the time I'm 40, I ==will have bought== a house.",
+          "es": "Para cuando tenga 40, habré comprado una casa."
+        },
+        {
+          "en": "==By== next December, I ==won't have finished== my thesis.",
+          "es": "Para diciembre no habré terminado mi tesis."
+        },
+        {
+          "en": "==I'd like to have learned== to play the guitar by now.",
+          "es": "Me gustaría ya haber aprendido a tocar la guitarra."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Frases inspiradoras (inspirational sayings)",
+      "explain": "Útiles para el speaking: di la frase y explica qué significa para ti.",
+      "examples": [
+        {
+          "en": "Practice makes perfect.",
+          "es": "La práctica hace al maestro."
+        },
+        {
+          "en": "Where there's a will, there's a way.",
+          "es": "Querer es poder."
+        },
+        {
+          "en": "Every cloud has a silver lining.",
+          "es": "No hay mal que por bien no venga."
+        },
+        {
+          "en": "Don't put off until tomorrow what you can do today.",
+          "es": "No dejes para mañana lo que puedes hacer hoy."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "UQ3LRGRXH6A",
+          "title": "Difference between simple past vs. present perfect",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:56"
+        },
+        {
+          "youtube": "Td6LOQQk33M",
+          "title": "Future perfect in English: will have",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "12:14"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-4a"
+    },
+    {
+      "type": "speaking",
+      "title": "Habla de tus logros y metas",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What's your biggest ==accomplishment== so far?",
+          "es": "¿Cuál es tu mayor logro hasta ahora?"
+        },
+        {
+          "who": "B",
+          "en": "==I've started== my own business. I ==opened== it in 2022.",
+          "es": "Empecé mi propio negocio. Lo abrí en 2022."
+        },
+        {
+          "who": "A",
+          "en": "And what are your goals?",
+          "es": "¿Y tus metas?"
+        },
+        {
+          "who": "B",
+          "en": "By 2030, I ==will have opened== a second store. I ==would like to have learned== English sooner, though.",
+          "es": "Para 2030 habré abierto una segunda tienda. Aunque me gustaría haber aprendido inglés antes."
+        }
+      ],
+      "items": [
+        "I've ==…==, but I've never ==…==.",
+        "By the time I'm ==…==, I will have ==…==.",
+        "My favorite saying is “==…==” because ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Present perfect vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm"
+        },
+        {
+          "title": "Future perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/future_perfect.htm"
+        },
+        {
+          "title": "Proverbs",
+          "url": "https://www.englisch-hilfen.de/en/words/proverbs.htm"
+        },
+        {
+          "title": "Present perfect simple (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple"
+        }
+      ]
+    }
+  ]
+}

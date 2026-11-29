@@ -1,0 +1,250 @@
+{
+  "book": 3,
+  "section": "12B",
+  "title": "Cine y televisión",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Adjetivos para películas",
+      "words": [
+        {
+          "en": "gripping",
+          "es": "atrapante",
+          "img": "🍿"
+        },
+        {
+          "en": "hilarious",
+          "es": "divertidísimo",
+          "img": "🤣"
+        },
+        {
+          "en": "predictable",
+          "es": "predecible",
+          "img": "🥱"
+        },
+        {
+          "en": "moving",
+          "es": "conmovedor",
+          "img": "😢"
+        },
+        {
+          "en": "terrifying",
+          "es": "aterrador",
+          "img": "😱"
+        },
+        {
+          "en": "overrated",
+          "es": "sobrevalorado",
+          "img": "👎"
+        },
+        {
+          "en": "thought-provoking",
+          "es": "que hace pensar",
+          "img": "🤔"
+        },
+        {
+          "en": "fast-paced",
+          "es": "de ritmo rápido",
+          "img": "⚡"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Tipos de programas",
+      "words": [
+        {
+          "en": "sitcom",
+          "es": "comedia de situación",
+          "img": "😄"
+        },
+        {
+          "en": "documentary",
+          "es": "documental",
+          "img": "🌍"
+        },
+        {
+          "en": "talk show",
+          "es": "programa de entrevistas",
+          "img": "🎙️",
+          "dict": "talk-show"
+        },
+        {
+          "en": "soap opera",
+          "es": "telenovela",
+          "img": "💔",
+          "dict": "soap-opera"
+        },
+        {
+          "en": "reality show",
+          "es": "reality show",
+          "img": "🏝️",
+          "dict": "reality-show"
+        },
+        {
+          "en": "cooking show",
+          "es": "programa de cocina",
+          "img": "👨‍🍳",
+          "dict": false
+        },
+        {
+          "en": "true crime series",
+          "es": "serie de crímenes reales",
+          "img": "🔎",
+          "dict": false
+        },
+        {
+          "en": "miniseries",
+          "es": "miniserie",
+          "img": "📺"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Sentence adverbs",
+      "explain": "Van al inicio y muestran **tu opinión** sobre toda la oración.",
+      "table": {
+        "columns": [
+          "Adverbio",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==Apparently,==",
+            "al parecer",
+            "==Apparently,== there will be a second season."
+          ],
+          [
+            "==Obviously,==",
+            "obviamente",
+            "==Obviously,== the book is better."
+          ],
+          [
+            "==Surprisingly,==",
+            "sorprendentemente",
+            "==Surprisingly,== the ending was happy."
+          ],
+          [
+            "==Unfortunately,==",
+            "desafortunadamente",
+            "==Unfortunately,== they canceled the show."
+          ],
+          [
+            "==Personally,==",
+            "en lo personal",
+            "==Personally,== I prefer documentaries."
+          ],
+          [
+            "==Basically,==",
+            "básicamente",
+            "==Basically,== it's a love story."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "so… that y such… that",
+      "explain": "Para decir que algo es **tan…** que tiene una consecuencia.",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==so== + adjetivo / adverbio + that",
+            "The movie was ==so== scary ==that== I couldn't sleep."
+          ],
+          [
+            "==such== (a/an) + adjetivo + sustantivo + that",
+            "It was ==such a== scary movie ==that== I couldn't sleep."
+          ],
+          [
+            "==so many / so much== + sustantivo + that",
+            "There were ==so many== ads ==that== I stopped watching."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "It was ~~so a~~ good show…",
+        "right": "It was ==such a== good show… / The show was ==so== good…"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "wdQj5y-0NGo",
+          "title": "So and such in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "3:37"
+        },
+        {
+          "youtube": "efv5T2qMbM0",
+          "title": "So… that & such a… that en inglés",
+          "channel": "Teacher Bryan",
+          "duration": "6:18"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-12b"
+    },
+    {
+      "type": "speaking",
+      "title": "Propón un programa de TV",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What's your favorite series?",
+          "es": "¿Cuál es tu serie favorita?"
+        },
+        {
+          "who": "B",
+          "en": "*Narcos*. It's ==so gripping that== I watched it in a week.",
+          "es": "*Narcos*. Es tan atrapante que la vi en una semana."
+        },
+        {
+          "who": "A",
+          "en": "==Personally==, I find those shows ==predictable==.",
+          "es": "En lo personal, esas series me parecen predecibles."
+        },
+        {
+          "who": "B",
+          "en": "If you made a TV show, what would it be?",
+          "es": "Si hicieras un programa de TV, ¿cuál sería?"
+        },
+        {
+          "who": "A",
+          "en": "A cooking show in Oaxaca. ==Obviously==, with a lot of mole!",
+          "es": "Un programa de cocina en Oaxaca. ¡Obviamente con mucho mole!"
+        }
+      ],
+      "items": [
+        "==(película)== was so ==…== that ==…==.",
+        "Personally, I think ==…== is overrated."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Adverbs: form and position",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adverbien.htm"
+        },
+        {
+          "title": "Sentences – At the cinema",
+          "url": "https://www.englisch-hilfen.de/en/words/kino.htm"
+        },
+        {
+          "title": "as… as… phrases",
+          "url": "https://www.englisch-hilfen.de/en/words/phrases_as_as.htm"
+        }
+      ]
+    }
+  ]
+}

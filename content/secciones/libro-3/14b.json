@@ -1,0 +1,217 @@
+{
+  "book": 3,
+  "section": "14B",
+  "title": "Animales y naturaleza: whenever, whoever, whatever",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Partes de los animales",
+      "words": [
+        {
+          "en": "fur",
+          "es": "pelaje",
+          "img": "🦊"
+        },
+        {
+          "en": "feathers",
+          "es": "plumas",
+          "img": "🪶",
+          "dict": "feather"
+        },
+        {
+          "en": "scales",
+          "es": "escamas",
+          "img": "🐟",
+          "dict": "scale"
+        },
+        {
+          "en": "paws",
+          "es": "patas (con almohadillas)",
+          "img": "🐾",
+          "dict": "paw"
+        },
+        {
+          "en": "claws",
+          "es": "garras",
+          "img": "🦅",
+          "dict": "claw"
+        },
+        {
+          "en": "wings",
+          "es": "alas",
+          "img": "🦋",
+          "dict": "wing"
+        },
+        {
+          "en": "tail",
+          "es": "cola",
+          "img": "🐒"
+        },
+        {
+          "en": "beak",
+          "es": "pico",
+          "img": "🐦"
+        },
+        {
+          "en": "horns",
+          "es": "cuernos",
+          "img": "🦌",
+          "dict": "horn"
+        },
+        {
+          "en": "fins",
+          "es": "aletas",
+          "img": "🐬",
+          "dict": "fin"
+        }
+      ]
+    },
+    {
+      "type": "phrasal_verbs",
+      "title": "Idioms de naturaleza (comunes, pueden no ser las del libro)",
+      "items": [
+        {
+          "verb": "a breath of fresh air",
+          "es": "un respiro, algo refrescante",
+          "meaning": "something new and pleasant",
+          "example": "The new teacher is ==a breath of fresh air==."
+        },
+        {
+          "verb": "under the weather",
+          "es": "un poco enfermo",
+          "meaning": "slightly sick",
+          "example": "I'm feeling ==under the weather== today."
+        },
+        {
+          "verb": "get wind of",
+          "es": "enterarse de (un secreto)",
+          "meaning": "hear about something secret",
+          "example": "My mom ==got wind of== the party."
+        },
+        {
+          "verb": "a drop in the ocean",
+          "es": "una gota en el mar",
+          "meaning": "a very small amount compared to what is needed",
+          "example": "$10 is ==a drop in the ocean==."
+        },
+        {
+          "verb": "beat around the bush",
+          "es": "andarse por las ramas",
+          "meaning": "avoid saying something directly",
+          "example": "Stop ==beating around the bush==!"
+        },
+        {
+          "verb": "down to earth",
+          "es": "con los pies en la tierra",
+          "meaning": "practical and humble",
+          "example": "Despite being famous, she's very ==down to earth==."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "whenever, wherever vs. when, where",
+      "explain": "**when / where** = un momento o lugar concreto. **whenever / wherever** = **cualquier** momento o lugar, o **cada vez** que.",
+      "examples": [
+        {
+          "en": "Call me ==when== you arrive.",
+          "es": "Llámame cuando llegues (un momento)."
+        },
+        {
+          "en": "Call me ==whenever== you want.",
+          "es": "Llámame cuando quieras (cualquier momento)."
+        },
+        {
+          "en": "My dog follows me ==wherever== I go.",
+          "es": "Mi perro me sigue a donde sea que vaya."
+        },
+        {
+          "en": "==Whenever== I go to the beach, I see dolphins.",
+          "es": "Cada vez que voy a la playa veo delfines."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Noun clauses con whoever y whatever",
+      "explain": "**whoever** = quien sea que / cualquiera que. **whatever** = lo que sea que / cualquier cosa que. Funcionan como sujeto u objeto.",
+      "examples": [
+        {
+          "en": "==Whoever== finds my cat will get a reward.",
+          "es": "Quien encuentre a mi gato recibirá una recompensa. (S)"
+        },
+        {
+          "en": "You can eat ==whatever== you want.",
+          "es": "Puedes comer lo que quieras. (DO)"
+        },
+        {
+          "en": "Give the tickets to ==whoever== arrives first.",
+          "es": "Dale los boletos a quien llegue primero. (OP)"
+        }
+      ],
+      "tip": "Truco de la 9A: si puedes cambiar la cláusula por *It*, es sujeto: *Whoever finds my cat* → *It* will get a reward."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "ZduI73JHdnI",
+          "title": "How to use whatever, whenever, whichever, wherever, whoever",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:59"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-14b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Está bien usar animales en películas?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Should animals be used in movies?",
+          "es": "¿Se deberían usar animales en películas?"
+        },
+        {
+          "who": "B",
+          "en": "Only if they're treated well. ==Whoever== works with them needs a license.",
+          "es": "Solo si los tratan bien. Quien trabaje con ellos necesita licencia."
+        },
+        {
+          "who": "A",
+          "en": "I think they should use CGI ==whenever== possible.",
+          "es": "Creo que deberían usar efectos digitales siempre que se pueda."
+        },
+        {
+          "who": "B",
+          "en": "True. Going to the countryside is ==a breath of fresh air== for me, not a movie set!",
+          "es": "Cierto. ¡Ir al campo es un respiro para mí, no un set de filmación!"
+        }
+      ],
+      "items": [
+        "Whenever I ==…==, I feel ==…==.",
+        "Whoever ==…== should ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Animals: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/animals.htm"
+        },
+        {
+          "title": "when or if",
+          "url": "https://www.englisch-hilfen.de/en/words/when_if.htm"
+        },
+        {
+          "title": "Environment: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/environment.htm"
+        }
+      ]
+    }
+  ]
+}

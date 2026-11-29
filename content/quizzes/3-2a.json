@@ -1,0 +1,83 @@
+{
+  "id": "3-2a",
+  "title": "Propósito, razones y phrasal verbs",
+  "book": 3,
+  "section": "2A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I saved money ___ a new laptop.",
+      "options": [
+        "to buy",
+        "for buy",
+        "for buying to"
+      ],
+      "answer": 0,
+      "why": "Propósito con verbo: **to + verbo**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The flight was canceled ___ the storm.",
+      "options": [
+        "because",
+        "because of",
+        "since"
+      ],
+      "answer": 1,
+      "why": "Después va un sustantivo (*the storm*): **because of**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ it was late, we took a taxi.",
+      "options": [
+        "Since",
+        "Due to",
+        "Because of"
+      ],
+      "answer": 0,
+      "why": "Después va una oración: **since** (= because)."
+    },
+    {
+      "type": "choice",
+      "prompt": "They made the instructions simple ___ to understand.",
+      "options": [
+        "for customers",
+        "for customers easy",
+        "to customers"
+      ],
+      "answer": 0,
+      "why": "Cambio de sujeto: **for + persona + to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My car ___ on the way to work.",
+      "options": [
+        "broke down",
+        "ran into",
+        "cut out"
+      ],
+      "answer": 0,
+      "why": "**break down** = descomponerse."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ my ex at the supermarket. So awkward!",
+      "options": [
+        "did over",
+        "ran into",
+        "was done with"
+      ],
+      "answer": 1,
+      "why": "**run into** = encontrarse por casualidad."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The reason I quit ___ that the salary was low.",
+      "answer": "is",
+      "why": "La estructura es **The reason… is that…**.",
+      "accept": [
+        "was"
+      ]
+    }
+  ]
+}

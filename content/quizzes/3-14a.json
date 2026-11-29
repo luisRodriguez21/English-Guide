@@ -1,0 +1,80 @@
+{
+  "id": "3-14a",
+  "title": "Objetos y subjuntivo",
+  "book": 3,
+  "section": "14A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Can you send ___?",
+      "options": [
+        "me it",
+        "it to me",
+        "to me it"
+      ],
+      "answer": 1,
+      "why": "Pronombre como objeto directo: **it to me**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Could you explain ___?",
+      "options": [
+        "me the rules",
+        "the rules to me",
+        "to me the rules"
+      ],
+      "answer": 1,
+      "why": "*explain* + cosa + **to** + persona."
+    },
+    {
+      "type": "choice",
+      "prompt": "I suggest that he ___ for a discount.",
+      "options": [
+        "asks",
+        "ask",
+        "asked"
+      ],
+      "answer": 1,
+      "why": "Subjuntivo: forma base **ask**."
+    },
+    {
+      "type": "choice",
+      "prompt": "It's essential that you ___ on time.",
+      "options": [
+        "are",
+        "be",
+        "were"
+      ],
+      "answer": 1,
+      "why": "Subjuntivo de *be*: **be**."
+    },
+    {
+      "type": "choice",
+      "prompt": "$500 for a T-shirt? What a ___!",
+      "options": [
+        "bargain",
+        "rip-off",
+        "refund"
+      ],
+      "answer": 1,
+      "why": "Demasiado caro: **rip-off**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My friends recommended this café. It's famous by ___.",
+      "options": [
+        "word of mouth",
+        "free sample",
+        "window-shopping"
+      ],
+      "answer": 0,
+      "why": "**word of mouth** = de boca en boca."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I bought a present ___ my mom.",
+      "answer": "for",
+      "why": "*buy* + cosa + **for** + persona."
+    }
+  ]
+}

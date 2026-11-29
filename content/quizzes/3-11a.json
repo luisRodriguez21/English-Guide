@@ -1,0 +1,80 @@
+{
+  "id": "3-11a",
+  "title": "Verb patterns y cleft sentences",
+  "book": 3,
+  "section": "11A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "My parents wanted ___ a doctor.",
+      "options": [
+        "me be",
+        "me to be",
+        "that I be"
+      ],
+      "answer": 1,
+      "why": "*want* + objeto + **to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "This haircut makes you ___ younger.",
+      "options": [
+        "look",
+        "to look",
+        "looking"
+      ],
+      "answer": 0,
+      "why": "*make* + objeto + **verbo base**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ I need is a new pair of shoes.",
+      "options": [
+        "That",
+        "What",
+        "Which"
+      ],
+      "answer": 1,
+      "why": "Cleft sentence: **What** I need is…"
+    },
+    {
+      "type": "choice",
+      "prompt": "What I do ___ go for a walk every morning.",
+      "options": [
+        "is",
+        "does",
+        "it is"
+      ],
+      "answer": 0,
+      "why": "*What I do* **is** + verbo base."
+    },
+    {
+      "type": "choice",
+      "prompt": "Pasado de moda =",
+      "options": [
+        "trendy",
+        "old-fashioned",
+        "vintage"
+      ],
+      "answer": 1,
+      "why": "**old-fashioned**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He wears dirty, wrinkled clothes. He looks ___.",
+      "options": [
+        "neat",
+        "scruffy",
+        "stylish"
+      ],
+      "answer": 1,
+      "why": "**scruffy** = desaliñado."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: She seems ___ (be) very confident.",
+      "answer": "to be",
+      "why": "*seem* + **to** + verbo."
+    }
+  ]
+}

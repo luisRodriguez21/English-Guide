@@ -1,0 +1,220 @@
+{
+  "book": 3,
+  "section": "7A",
+  "title": "Noticias e historias",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Noticias",
+      "words": [
+        {
+          "en": "headline",
+          "es": "titular",
+          "img": "📰"
+        },
+        {
+          "en": "breaking news",
+          "es": "noticia de último momento",
+          "img": "🚨",
+          "dict": "breaking-news"
+        },
+        {
+          "en": "reporter",
+          "es": "reportero/a",
+          "img": "🎤"
+        },
+        {
+          "en": "flood",
+          "es": "inundación",
+          "img": "🌊"
+        },
+        {
+          "en": "wildfire",
+          "es": "incendio forestal",
+          "img": "🔥"
+        },
+        {
+          "en": "protest",
+          "es": "protesta",
+          "img": "✊"
+        },
+        {
+          "en": "rescue",
+          "es": "rescate",
+          "img": "🛟"
+        },
+        {
+          "en": "scandal",
+          "es": "escándalo",
+          "img": "😱"
+        },
+        {
+          "en": "fake news",
+          "es": "noticias falsas",
+          "img": "🤥",
+          "dict": "fake-news"
+        },
+        {
+          "en": "witness",
+          "es": "testigo",
+          "img": "👀"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Expresiones para contar historias",
+      "words": [
+        {
+          "en": "Believe it or not, …",
+          "es": "Aunque no lo creas, …",
+          "dict": false
+        },
+        {
+          "en": "To make a long story short, …",
+          "es": "En resumen, …",
+          "dict": false
+        },
+        {
+          "en": "All of a sudden, …",
+          "es": "De repente, …",
+          "dict": "all-of-a-sudden"
+        },
+        {
+          "en": "The funny thing is, …",
+          "es": "Lo chistoso es que…",
+          "dict": false
+        },
+        {
+          "en": "In the end, …",
+          "es": "Al final, …",
+          "dict": false
+        },
+        {
+          "en": "You won't believe what happened.",
+          "es": "No vas a creer lo que pasó.",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Present perfect vs. pasado simple",
+      "explain": "**Present perfect**: noticias recientes o resultados que importan **ahora**, sin decir cuándo. **Pasado simple**: cuando das los detalles de **cuándo / cómo** pasó.",
+      "examples": [
+        {
+          "en": "A strong earthquake ==has hit== Oaxaca. It ==happened== at 3 a.m.",
+          "es": "Un sismo fuerte golpeó Oaxaca. Ocurrió a las 3 a.m."
+        },
+        {
+          "en": "Scientists ==have discovered== a new planet. They ==found== it last week."
+        }
+      ],
+      "tip": "Las noticias suelen **empezar** en present perfect y **seguir** en pasado simple."
+    },
+    {
+      "type": "grammar",
+      "title": "Present perfect vs. present perfect continuous",
+      "explain": "**Present perfect** (have + V3) se enfoca en el **resultado** o en **cuántas veces**. **Continuous** (have been + -ing) se enfoca en la **duración** de una actividad que sigue o acaba de terminar.",
+      "table": {
+        "columns": [
+          "Present perfect",
+          "Present perfect continuous"
+        ],
+        "rows": [
+          [
+            "I ==have written== three emails.",
+            "I ==have been writing== emails all morning."
+          ],
+          [
+            "She ==has read== the news.",
+            "She ==has been reading== the news for an hour."
+          ],
+          [
+            "It ==has stopped== raining.",
+            "It ==has been raining== since Monday."
+          ]
+        ]
+      },
+      "tip": "Verbos de estado (*know, like, believe, own*) no van en continuo: *I've **known** him for years*.",
+      "common_error": {
+        "wrong": "I ~~have been knowing~~ her since 2010.",
+        "right": "I ==have known== her since 2010."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "vmj5AHRT410",
+          "title": "Presente perfecto vs pasado simple",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "18:19"
+        },
+        {
+          "youtube": "TcN7ynsdHyA",
+          "title": "Present perfect vs. present perfect continuous",
+          "channel": "Clases de inglés en español",
+          "duration": "7:52"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-7a"
+    },
+    {
+      "type": "speaking",
+      "title": "Presenta una noticia",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==Have you heard== the news?",
+          "es": "¿Ya oíste la noticia?"
+        },
+        {
+          "who": "B",
+          "en": "No, what ==has happened==?",
+          "es": "No, ¿qué pasó?"
+        },
+        {
+          "who": "A",
+          "en": "The river ==has flooded== part of the town. ==It's been raining== for three days.",
+          "es": "El río inundó parte del pueblo. Ha estado lloviendo tres días."
+        },
+        {
+          "who": "B",
+          "en": "That's terrible! ==Did== anyone ==get== hurt?",
+          "es": "¡Qué terrible! ¿Alguien salió herido?"
+        },
+        {
+          "who": "A",
+          "en": "No. ==Believe it or not==, everyone ==was rescued== in time.",
+          "es": "No. Aunque no lo creas, rescataron a todos a tiempo."
+        }
+      ],
+      "items": [
+        "Have you heard? ==…== has ==…==.",
+        "I've been ==…ing== a lot lately.",
+        "To make a long story short, ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Present perfect progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf_pro.htm"
+        },
+        {
+          "title": "Present perfect vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm"
+        },
+        {
+          "title": "State verbs, dynamic verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/state_dynamic_verbs.htm"
+        }
+      ]
+    }
+  ]
+}

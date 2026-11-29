@@ -1,0 +1,79 @@
+{
+  "id": "3-10b",
+  "title": "Amistad, phrasal verbs y verb patterns",
+  "book": 3,
+  "section": "10B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Your music is loud. Please turn ___.",
+      "options": [
+        "down it",
+        "it down",
+        "down"
+      ],
+      "answer": 1,
+      "why": "Separable con pronombre: **turn it down**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ran ___ yesterday at the bank.",
+      "options": [
+        "into him",
+        "him into",
+        "into"
+      ],
+      "answer": 0,
+      "why": "Inseparable: **ran into him**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We used to be close, but we ___.",
+      "options": [
+        "made up",
+        "drifted apart",
+        "counted on"
+      ],
+      "answer": 1,
+      "why": "**drift apart** = distanciarse."
+    },
+    {
+      "type": "choice",
+      "prompt": "I miss ___ with my old friends.",
+      "options": [
+        "to hang out",
+        "hanging out",
+        "hang out"
+      ],
+      "answer": 1,
+      "why": "*miss* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "They promised ___ in touch.",
+      "options": [
+        "keeping",
+        "to keep",
+        "keep"
+      ],
+      "answer": 1,
+      "why": "*promise* + **to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I stopped ___ coffee. Now I only drink tea.",
+      "options": [
+        "drinking",
+        "to drink"
+      ],
+      "answer": 0,
+      "why": "Dejar de hacer algo: **stop + -ing**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Don't forget ___ (lock) the door.",
+      "answer": "to lock",
+      "why": "*forget* + **to** para algo que hay que hacer."
+    }
+  ]
+}

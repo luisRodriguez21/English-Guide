@@ -1,0 +1,228 @@
+{
+  "book": 3,
+  "section": "10A",
+  "title": "Vivir y viajar fuera",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Expresiones que terminan en preposición",
+      "words": [
+        {
+          "en": "get used to",
+          "es": "acostumbrarse a",
+          "img": "🔁",
+          "dict": "get-used-to"
+        },
+        {
+          "en": "look forward to",
+          "es": "esperar con ganas",
+          "img": "🤩",
+          "dict": "look-forward-to"
+        },
+        {
+          "en": "be afraid of",
+          "es": "tener miedo de",
+          "img": "😨",
+          "dict": "afraid"
+        },
+        {
+          "en": "be interested in",
+          "es": "estar interesado en",
+          "img": "🧐",
+          "dict": "interested"
+        },
+        {
+          "en": "depend on",
+          "es": "depender de",
+          "img": "🔗",
+          "dict": "depend"
+        },
+        {
+          "en": "deal with",
+          "es": "lidiar con",
+          "img": "🛠️",
+          "dict": "deal-with"
+        },
+        {
+          "en": "complain about",
+          "es": "quejarse de",
+          "img": "🗯️",
+          "dict": "complain"
+        },
+        {
+          "en": "be homesick for",
+          "es": "extrañar (tu casa/país)",
+          "img": "🏠",
+          "dict": "homesick"
+        }
+      ],
+      "intro": "Después de la preposición, si va un verbo, va en **-ing**: *I'm looking forward to **seeing** you*."
+    },
+    {
+      "type": "vocabulary",
+      "title": "Adjetivos compuestos",
+      "words": [
+        {
+          "en": "well-known",
+          "es": "muy conocido",
+          "img": "🌟"
+        },
+        {
+          "en": "open-minded",
+          "es": "de mente abierta",
+          "img": "🧠"
+        },
+        {
+          "en": "long-distance",
+          "es": "a larga distancia",
+          "img": "📞"
+        },
+        {
+          "en": "last-minute",
+          "es": "de último momento",
+          "img": "⏱️"
+        },
+        {
+          "en": "time-consuming",
+          "es": "que quita mucho tiempo",
+          "img": "⌛"
+        },
+        {
+          "en": "jet-lagged",
+          "es": "con jet lag",
+          "img": "✈️",
+          "dict": "jet-lag"
+        },
+        {
+          "en": "English-speaking",
+          "es": "de habla inglesa",
+          "img": "🗣️",
+          "dict": false
+        },
+        {
+          "en": "ten-hour (flight)",
+          "es": "(vuelo) de diez horas",
+          "img": "🛫",
+          "dict": false
+        }
+      ],
+      "intro": "Con números van en **singular** y con guion: *a **ten-hour** flight* (no *ten-hours*)."
+    },
+    {
+      "type": "grammar",
+      "title": "Future perfect continuous",
+      "explain": "**will have been + -ing**: cuánto tiempo **llevarás** haciendo algo en un momento del futuro.",
+      "formula": [
+        "By + momento futuro, sujeto + will have been + -ing + for + tiempo"
+      ],
+      "examples": [
+        {
+          "en": "By June, I ==will have been living== in Canada ==for== two years.",
+          "es": "Para junio llevaré dos años viviendo en Canadá."
+        },
+        {
+          "en": "When we land, we ==will have been flying== for 12 hours.",
+          "es": "Cuando aterricemos llevaremos 12 horas volando."
+        }
+      ],
+      "tip": "Compara: *will have **lived*** (resultado) vs *will have **been living*** (duración)."
+    },
+    {
+      "type": "grammar",
+      "title": "Condicionales mixtos",
+      "explain": "Mezclan tiempos: una condición del **pasado** con un resultado en el **presente**, o al revés.",
+      "table": {
+        "columns": [
+          "Tipo",
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "pasado → presente",
+            "If + had + V3, would + verbo",
+            "==If== I ==had learned== English as a kid, I ==would be== fluent now."
+          ],
+          [
+            "presente → pasado",
+            "If + pasado, would have + V3",
+            "==If== I ==were== braver, I ==would have moved== abroad years ago."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "If I had taken that job, I ~~would have lived~~ in Spain now.",
+        "right": "If I had taken that job, I ==would live== in Spain now. (*now* = resultado presente)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Z4webnhbHfI",
+          "title": "What is the future perfect continuous in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "9:15"
+        },
+        {
+          "youtube": "4NRtHaUweno",
+          "title": "Mixed conditionals in English",
+          "channel": "Inglés Fácil con Monica Cely",
+          "duration": "9:26"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-10a"
+    },
+    {
+      "type": "speaking",
+      "title": "Viajes y vida en el extranjero",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What's the hardest thing about living abroad?",
+          "es": "¿Qué es lo más difícil de vivir fuera?"
+        },
+        {
+          "who": "B",
+          "en": "==Getting used to== the food! And I ==was homesick for== Mexico at first.",
+          "es": "¡Acostumbrarse a la comida! Y al principio extrañaba México."
+        },
+        {
+          "who": "A",
+          "en": "Any bad travel experiences?",
+          "es": "¿Alguna mala experiencia de viaje?"
+        },
+        {
+          "who": "B",
+          "en": "A ==ten-hour== delay. ==If== I ==had booked== a direct flight, I ==wouldn't be== so ==jet-lagged== now.",
+          "es": "Un retraso de diez horas. Si hubiera reservado un vuelo directo, no tendría tanto jet lag ahora."
+        }
+      ],
+      "items": [
+        "By ==…==, I will have been ==…ing== for ==…==.",
+        "If I had ==…==, I would ==…== now.",
+        "I'm looking forward to ==…ing==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Future perfect progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/future_perfect_progressive.htm"
+        },
+        {
+          "title": "Mixed conditionals",
+          "url": "https://www.englisch-hilfen.de/en/grammar/mixed_conditionals.htm"
+        },
+        {
+          "title": "look forward to",
+          "url": "https://www.englisch-hilfen.de/en/words/look_forward_to.htm"
+        }
+      ]
+    }
+  ]
+}

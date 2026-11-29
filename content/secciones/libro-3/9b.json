@@ -1,0 +1,276 @@
+{
+  "book": 3,
+  "section": "9B",
+  "title": "Valores, deseos y condicionales",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Antónimos con prefijos",
+      "words": [
+        {
+          "en": "dishonest",
+          "es": "deshonesto/a",
+          "img": "🤥"
+        },
+        {
+          "en": "disagree",
+          "es": "estar en desacuerdo",
+          "img": "🙅"
+        },
+        {
+          "en": "disobey",
+          "es": "desobedecer",
+          "img": "🚸"
+        },
+        {
+          "en": "impossible",
+          "es": "imposible",
+          "img": "🚫"
+        },
+        {
+          "en": "impatient",
+          "es": "impaciente",
+          "img": "⏳"
+        },
+        {
+          "en": "immortal",
+          "es": "inmortal",
+          "img": "♾️"
+        },
+        {
+          "en": "incomplete",
+          "es": "incompleto/a",
+          "img": "🧩"
+        },
+        {
+          "en": "inefficient",
+          "es": "ineficiente",
+          "img": "🐢"
+        },
+        {
+          "en": "unkind",
+          "es": "poco amable",
+          "img": "😠"
+        },
+        {
+          "en": "unbelievable",
+          "es": "increíble",
+          "img": "🤯"
+        },
+        {
+          "en": "unavailable",
+          "es": "no disponible",
+          "img": "📵"
+        },
+        {
+          "en": "misunderstand",
+          "es": "malentender",
+          "img": "❓"
+        },
+        {
+          "en": "misbehave",
+          "es": "portarse mal",
+          "img": "😈"
+        },
+        {
+          "en": "mislead",
+          "es": "engañar, confundir",
+          "img": "🧭"
+        }
+      ],
+      "intro": "**mis-** = mal; **dis-, in-, un-** = no. Antes de **p, m, b** se usa **im-**: *impossible, immortal*."
+    },
+    {
+      "type": "vocabulary",
+      "title": "Valores personales",
+      "words": [
+        {
+          "en": "honesty",
+          "es": "honestidad",
+          "img": "🤝"
+        },
+        {
+          "en": "loyalty",
+          "es": "lealtad",
+          "img": "🐕"
+        },
+        {
+          "en": "respect",
+          "es": "respeto",
+          "img": "🙇"
+        },
+        {
+          "en": "generosity",
+          "es": "generosidad",
+          "img": "🎁"
+        },
+        {
+          "en": "responsibility",
+          "es": "responsabilidad",
+          "img": "📋"
+        },
+        {
+          "en": "fairness",
+          "es": "justicia, equidad",
+          "img": "⚖️"
+        },
+        {
+          "en": "scruples",
+          "es": "escrúpulos",
+          "img": "🧭"
+        },
+        {
+          "en": "integrity",
+          "es": "integridad",
+          "img": "💎"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Condicional irreal con unless, only if, even if",
+      "explain": "El segundo condicional habla de algo **imaginario ahora**: **If + pasado, would + verbo** (con *were* para todos). Se puede cambiar *if* por otras palabras:",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==if==",
+            "si",
+            "==If== I found a wallet, I ==would return== it."
+          ],
+          [
+            "==unless==",
+            "a menos que (= if not)",
+            "I wouldn't lie ==unless== it ==was== to protect someone."
+          ],
+          [
+            "==only if==",
+            "solo si",
+            "I'd tell your secret ==only if== you ==were== in danger."
+          ],
+          [
+            "==even if==",
+            "aunque, incluso si",
+            "I wouldn't cheat ==even if== nobody ==saw== me."
+          ]
+        ]
+      },
+      "tip": "Después de *if / unless / even if* **nunca va would**. Se dice *If I **were** you*, también con *I* y *he*.",
+      "common_error": {
+        "wrong": "If I ~~would have~~ money, I would travel.",
+        "right": "If I ==had== money, I would travel."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Deseos y arrepentimientos: I wish",
+      "examples": [
+        {
+          "en": "If I had three wishes, I ==would== travel the world, buy a house and help my parents."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Estructura",
+          "Para",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "wish + ==pasado simple==",
+            "desear que el presente fuera distinto",
+            "I wish I ==had== more free time."
+          ],
+          [
+            "wish + ==could==",
+            "habilidad que quisieras tener",
+            "I wish I ==could== speak French."
+          ],
+          [
+            "wish + ==past perfect==",
+            "arrepentirte del pasado",
+            "I wish I ==hadn't said== that."
+          ],
+          [
+            "wish + ==would==",
+            "quejarte de lo que otro hace",
+            "I wish my neighbor ==would== turn down the music."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "U7X2sspQhhU",
+          "title": "I wish / if only: wishes and regrets",
+          "channel": "Inglés Para Perezosos",
+          "duration": "9:12"
+        },
+        {
+          "youtube": "T-4l1BdzeWs",
+          "title": "Diferencia entre if y unless en inglés",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "3:53"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-9b"
+    },
+    {
+      "type": "speaking",
+      "title": "Dilemas éticos y tres deseos",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What would you do ==if== you found $1,000 on the street?",
+          "es": "¿Qué harías si encontraras mil dólares en la calle?"
+        },
+        {
+          "who": "B",
+          "en": "I'd keep it ==only if== there was no way to find the owner.",
+          "es": "Me lo quedaría solo si no hubiera forma de encontrar al dueño."
+        },
+        {
+          "who": "A",
+          "en": "Would you lie to a friend?",
+          "es": "¿Le mentirías a un amigo?"
+        },
+        {
+          "who": "B",
+          "en": "No, ==not even if== the truth hurt. ==I wish== everyone ==were== that honest!",
+          "es": "No, ni aunque la verdad doliera. ¡Ojalá todos fueran así de honestos!"
+        }
+      ],
+      "items": [
+        "If I had three wishes, I would ==…==, ==…== and ==…==.",
+        "I wish I could ==…==.",
+        "I wouldn't ==…== even if ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Opposites with prefixes",
+          "url": "https://www.englisch-hilfen.de/en/words/opposites_adjectives.htm"
+        },
+        {
+          "title": "if clause II",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if_type2.htm"
+        },
+        {
+          "title": "if I were you or if I was you",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if_i_were_you.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "book": 3,
+  "section": "13B",
+  "title": "Cambios y tendencias: like, as if, the way",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Homófonos (suenan igual)",
+      "words": [
+        {
+          "en": "there / their / they're",
+          "es": "allí / su / ellos son",
+          "img": "🔊",
+          "dict": false
+        },
+        {
+          "en": "your / you're",
+          "es": "tu / tú eres",
+          "img": "🔊",
+          "dict": false
+        },
+        {
+          "en": "its / it's",
+          "es": "su (de cosa) / es",
+          "img": "🔊",
+          "dict": false
+        },
+        {
+          "en": "weather / whether",
+          "es": "clima / si",
+          "img": "🌦️",
+          "dict": false
+        },
+        {
+          "en": "right / write",
+          "es": "correcto / escribir",
+          "img": "✍️",
+          "dict": false
+        },
+        {
+          "en": "hear / here",
+          "es": "oír / aquí",
+          "img": "👂",
+          "dict": false
+        },
+        {
+          "en": "buy / by / bye",
+          "es": "comprar / por / adiós",
+          "img": "🛒",
+          "dict": false
+        },
+        {
+          "en": "wear / where",
+          "es": "usar (ropa) / dónde",
+          "img": "👕",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Tipos de cambio",
+      "words": [
+        {
+          "en": "increase",
+          "es": "aumentar",
+          "img": "📈"
+        },
+        {
+          "en": "decrease",
+          "es": "disminuir",
+          "img": "📉"
+        },
+        {
+          "en": "improve",
+          "es": "mejorar",
+          "img": "⬆️"
+        },
+        {
+          "en": "get worse",
+          "es": "empeorar",
+          "img": "⬇️",
+          "dict": "worse"
+        },
+        {
+          "en": "a trend",
+          "es": "una tendencia",
+          "img": "🔥",
+          "dict": "trend"
+        },
+        {
+          "en": "switch to",
+          "es": "cambiarse a",
+          "img": "🔀",
+          "dict": "switch"
+        },
+        {
+          "en": "give up",
+          "es": "dejar (un hábito)",
+          "img": "🚭",
+          "dict": "give-up"
+        },
+        {
+          "en": "take up",
+          "es": "empezar (un hobby)",
+          "img": "🧶",
+          "dict": "take-up"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pronombres relativos: cuándo se pueden quitar",
+      "explain": "En una **defining** clause puedes quitar *who / which / that* **si es el objeto** (después viene otro sujeto). Si es el **sujeto**, es obligatorio.",
+      "table": {
+        "columns": [
+          "Ejemplo",
+          "¿Se puede quitar?"
+        ],
+        "rows": [
+          [
+            "The app ==(that)== I use is free.",
+            "Sí: después viene *I* (otro sujeto)"
+          ],
+          [
+            "The app ==that== helps me sleep is free.",
+            "No: *that* es el sujeto de *helps*"
+          ],
+          [
+            "The person ==(who)== I called didn't answer.",
+            "Sí"
+          ],
+          [
+            "People ==who== exercise sleep better.",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "like, as, as if, as though, the way",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Uso",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==like== + sustantivo",
+            "parecido a",
+            "She sings ==like== an angel."
+          ],
+          [
+            "==as== + oración / rol",
+            "como (de la misma forma) / en el papel de",
+            "Do ==as== I say. · I work ==as== a nurse."
+          ],
+          [
+            "==as if / as though== + oración",
+            "como si",
+            "He talks ==as if== he knew everything."
+          ],
+          [
+            "==the way== + oración",
+            "la forma en que",
+            "I love ==the way== you laugh."
+          ]
+        ]
+      },
+      "tip": "En lo informal se oye *like* + oración (*It looks like it's going to rain*), pero en exámenes usa **as if / as though**."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "amrVQG5jLmQ",
+          "title": "Relative pronouns: when and why to omit them",
+          "channel": "EasyTeaching",
+          "duration": "7:13"
+        },
+        {
+          "youtube": "TItI5ucoZnA",
+          "title": "As if vs as though",
+          "channel": "BBC Learning English",
+          "duration": "1:00"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-13b"
+    },
+    {
+      "type": "speaking",
+      "title": "Habla de tendencias y cambios personales",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How have you changed in the last five years?",
+          "es": "¿Cómo has cambiado en los últimos cinco años?"
+        },
+        {
+          "who": "B",
+          "en": "I ==gave up== sugar and ==took up== running. I feel ==as if== I were 10 years younger!",
+          "es": "Dejé el azúcar y empecé a correr. ¡Me siento como si tuviera 10 años menos!"
+        },
+        {
+          "who": "A",
+          "en": "What's a trend you don't like?",
+          "es": "¿Qué tendencia no te gusta?"
+        },
+        {
+          "who": "B",
+          "en": "==The way== people film everything ==they do==. It's ==like== a reality show.",
+          "es": "La forma en que la gente graba todo lo que hace. Es como un reality show."
+        }
+      ],
+      "items": [
+        "I've ==given up / taken up== ==…==.",
+        "I love the way ==…==.",
+        "Sometimes I feel as if ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Contact clauses (sin pronombre relativo)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/contact_clause.htm"
+        },
+        {
+          "title": "there, their, they're",
+          "url": "https://www.englisch-hilfen.de/en/words/there.htm"
+        },
+        {
+          "title": "you're or your",
+          "url": "https://www.englisch-hilfen.de/en/words/you_are_your.htm"
+        },
+        {
+          "title": "it's or its",
+          "url": "https://www.englisch-hilfen.de/en/words/its.htm"
+        }
+      ]
+    }
+  ]
+}

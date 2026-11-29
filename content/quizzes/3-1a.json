@@ -1,0 +1,91 @@
+{
+  "id": "3-1a",
+  "title": "Tiempo pasado y futuro",
+  "book": 3,
+  "section": "1A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The Berlin Wall fell ___ 1989.",
+      "options": [
+        "on",
+        "in",
+        "during"
+      ],
+      "answer": 1,
+      "why": "Año: **in**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I moved here ten years ___.",
+      "options": [
+        "since",
+        "ago",
+        "for"
+      ],
+      "answer": 1,
+      "why": "Cantidad de tiempo + **ago**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She worked in Paris ___ 2015 ___ 2019.",
+      "options": [
+        "from / to",
+        "since / to",
+        "during / for"
+      ],
+      "answer": 0,
+      "why": "Inicio y fin: **from… to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "This time tomorrow, I ___ on the beach.",
+      "options": [
+        "will lie",
+        "will be lying",
+        "will have lain"
+      ],
+      "answer": 1,
+      "why": "En progreso en un momento futuro: **will be lying**."
+    },
+    {
+      "type": "choice",
+      "prompt": "By 2035, they ___ the new airport.",
+      "options": [
+        "will build",
+        "will be building",
+        "will have built"
+      ],
+      "answer": 2,
+      "why": "Terminado antes de 2035: **will have built**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He played terribly, but in the final he really ___.",
+      "options": [
+        "nailed it",
+        "faced the music",
+        "pulled strings"
+      ],
+      "answer": 0,
+      "why": "**nail it** = hacerlo perfecto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Who ___ in your house? — My dad decides everything.",
+      "options": [
+        "calls the shots",
+        "knows the drill",
+        "makes a killing"
+      ],
+      "answer": 0,
+      "why": "**call the shots** = ser quien toma las decisiones."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: By the time we arrive, the movie will have ___ (start).",
+      "answer": "started",
+      "why": "Future perfect: **will have + participio** → started."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "3-8b",
+  "title": "Contraste y used to / would",
+  "book": 3,
+  "section": "8B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ my parents, I'm very organized.",
+      "options": [
+        "While",
+        "Unlike",
+        "Except that"
+      ],
+      "answer": 1,
+      "why": "Va un sustantivo: **Unlike**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I like all vegetables ___ broccoli.",
+      "options": [
+        "except for",
+        "except that",
+        "while"
+      ],
+      "answer": 0,
+      "why": "Excepción + sustantivo: **except for**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She speaks four languages, ___ I only speak one.",
+      "options": [
+        "unlike",
+        "whereas",
+        "in contrast to"
+      ],
+      "answer": 1,
+      "why": "Va una oración: **whereas**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ have long hair when I was young.",
+      "options": [
+        "would",
+        "used to",
+        "use to"
+      ],
+      "answer": 1,
+      "why": "Es un estado (tener pelo largo): **used to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Did you ___ play video games?",
+      "options": [
+        "used to",
+        "use to",
+        "using to"
+      ],
+      "answer": 1,
+      "why": "En pregunta con *did*: **use to** (sin -d)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Stay ___ during the exam!",
+      "options": [
+        "focus",
+        "focused",
+        "focusing"
+      ],
+      "answer": 1,
+      "why": "*stay* + adjetivo: **focused**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Every Christmas, we ___ visit my grandparents. (acción repetida, 5 letras)",
+      "answer": "would",
+      "why": "Acción repetida del pasado: **would**.",
+      "accept": [
+        "used to"
+      ]
+    }
+  ]
+}

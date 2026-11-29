@@ -1,0 +1,229 @@
+{
+  "book": 3,
+  "section": "7B",
+  "title": "Tecnología y redes sociales",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Palabras de moda en tecnología",
+      "words": [
+        {
+          "en": "app",
+          "es": "aplicación",
+          "img": "📱"
+        },
+        {
+          "en": "AI (artificial intelligence)",
+          "es": "IA, inteligencia artificial",
+          "img": "🤖",
+          "dict": "artificial-intelligence"
+        },
+        {
+          "en": "streaming",
+          "es": "transmisión en línea",
+          "img": "📺"
+        },
+        {
+          "en": "influencer",
+          "es": "influencer",
+          "img": "🤳"
+        },
+        {
+          "en": "go viral",
+          "es": "hacerse viral",
+          "img": "📈",
+          "dict": "viral"
+        },
+        {
+          "en": "cloud",
+          "es": "la nube",
+          "img": "☁️"
+        },
+        {
+          "en": "upload / download",
+          "es": "subir / bajar",
+          "img": "⬆️",
+          "dict": "upload"
+        },
+        {
+          "en": "password",
+          "es": "contraseña",
+          "img": "🔑"
+        },
+        {
+          "en": "hacker",
+          "es": "hacker",
+          "img": "🧑‍💻"
+        },
+        {
+          "en": "privacy",
+          "es": "privacidad",
+          "img": "🔒"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Conectores formales",
+      "words": [
+        {
+          "en": "In addition, …",
+          "es": "Además, …",
+          "dict": false
+        },
+        {
+          "en": "Furthermore, …",
+          "es": "Asimismo, …",
+          "dict": "furthermore"
+        },
+        {
+          "en": "On the other hand, …",
+          "es": "Por otro lado, …",
+          "dict": "on-the-other-hand"
+        },
+        {
+          "en": "Nevertheless, …",
+          "es": "Sin embargo, …",
+          "dict": "nevertheless"
+        },
+        {
+          "en": "As a result, …",
+          "es": "Como resultado, …",
+          "dict": "as-a-result"
+        },
+        {
+          "en": "In conclusion, …",
+          "es": "En conclusión, …",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "La pasiva en otros tiempos",
+      "explain": "La pasiva siempre es **be + participio**; solo cambia el tiempo de *be*.",
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Pasiva",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "presente continuo",
+            "is / are ==being== + V3",
+            "A new app ==is being developed==."
+          ],
+          [
+            "present perfect",
+            "has / have ==been== + V3",
+            "Millions of videos ==have been uploaded== today."
+          ],
+          [
+            "futuro",
+            "will ==be== + V3",
+            "Cars ==will be driven== by AI."
+          ],
+          [
+            "pasado",
+            "was / were + V3",
+            "The phone ==was invented== in 1876."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "The data ~~is been~~ stolen.",
+        "right": "The data ==has been== stolen. / ==is being== stolen."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Negative questions y tag questions para opinar",
+      "explain": "Una **pregunta negativa** suena a que ya crees algo y quieres que el otro esté de acuerdo. Las **tags** hacen lo mismo al final.",
+      "examples": [
+        {
+          "en": "==Don't you think== people spend too much time online?",
+          "es": "¿No crees que la gente pasa mucho tiempo en línea?"
+        },
+        {
+          "en": "==Isn't it== amazing what AI can do?"
+        },
+        {
+          "en": "Social media is addictive, ==isn't it==?"
+        },
+        {
+          "en": "==Wouldn't it be== better to talk face to face?"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "SRcE7UPIDLo",
+          "title": "Active and passive voice in English",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "20:42"
+        },
+        {
+          "youtube": "EX3ao-dfUNA",
+          "title": "Negative questions in English",
+          "channel": "Simple English Videos",
+          "duration": "8:51"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-7b"
+    },
+    {
+      "type": "speaking",
+      "title": "Debate: ¿las redes son positivas o negativas?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==Don't you think== social media is bad for teenagers?",
+          "es": "¿No crees que las redes son malas para los adolescentes?"
+        },
+        {
+          "who": "B",
+          "en": "==On the other hand==, a lot of useful information ==is being shared== there.",
+          "es": "Por otro lado, ahí se comparte mucha información útil."
+        },
+        {
+          "who": "A",
+          "en": "True, ==but== a lot of fake news ==has been spread== too, ==hasn't it==?",
+          "es": "Cierto, pero también se han difundido muchas noticias falsas, ¿no?"
+        },
+        {
+          "who": "B",
+          "en": "==Nevertheless==, I think the benefits are bigger.",
+          "es": "Aun así, creo que los beneficios son mayores."
+        }
+      ],
+      "items": [
+        "Don't you think ==…==?",
+        "In the future, ==…== will be ==…== by AI.",
+        "On the other hand, ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Passive: tenses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passiv_saetze.htm"
+        },
+        {
+          "title": "Questions in passive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/questions_passive.htm"
+        },
+        {
+          "title": "The Internet: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/the_internet.htm"
+        }
+      ]
+    }
+  ]
+}

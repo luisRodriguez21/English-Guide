@@ -1,0 +1,80 @@
+{
+  "id": "3-3a",
+  "title": "Pasiva y relative clauses",
+  "book": 3,
+  "section": "3A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Tequila ___ from agave.",
+      "options": [
+        "makes",
+        "is made",
+        "is make"
+      ],
+      "answer": 1,
+      "why": "Proceso, no importa quién: **is made**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The tickets ___ online.",
+      "options": [
+        "can buy",
+        "can be bought",
+        "can bought"
+      ],
+      "answer": 1,
+      "why": "Pasiva con modal: **can be + V3**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Guillermo del Toro, ___ films are famous, is from Guadalajara.",
+      "options": [
+        "who",
+        "that",
+        "whose"
+      ],
+      "answer": 2,
+      "why": "Posesión (sus películas): **whose**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The app ___ I use to edit videos is free.",
+      "options": [
+        "that",
+        "who",
+        "where"
+      ],
+      "answer": 0,
+      "why": "Cosa, defining: **that / which**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la correcta:",
+      "options": [
+        "Canada, that is huge, has two languages.",
+        "Canada, which is huge, has two languages.",
+        "Canada which is huge has two languages."
+      ],
+      "answer": 1,
+      "why": "Non-defining: entre comas y con **which**, nunca *that*."
+    },
+    {
+      "type": "choice",
+      "prompt": "A person ___ edits movies is an editor.",
+      "options": [
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "why": "Persona: **who**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The songs are ___ (record) in a studio.",
+      "answer": "recorded",
+      "why": "Pasiva: are + **recorded**."
+    }
+  ]
+}

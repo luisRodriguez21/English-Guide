@@ -1,0 +1,80 @@
+{
+  "id": "3-13b",
+  "title": "Pronombres relativos y like / as if",
+  "book": 3,
+  "section": "13B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The movie ___ we saw last night was great.",
+      "options": [
+        "who",
+        "—",
+        "what"
+      ],
+      "answer": 1,
+      "why": "Es objeto (después viene *we*): se puede quitar."
+    },
+    {
+      "type": "choice",
+      "prompt": "The man ___ lives next door is a chef.",
+      "options": [
+        "—",
+        "who",
+        "which"
+      ],
+      "answer": 1,
+      "why": "Es sujeto de *lives*: **who** es obligatorio."
+    },
+    {
+      "type": "choice",
+      "prompt": "He acts ___ he were the boss.",
+      "options": [
+        "like",
+        "as if",
+        "the way"
+      ],
+      "answer": 1,
+      "why": "Como si: **as if**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She works ___ a teacher.",
+      "options": [
+        "like",
+        "as",
+        "as if"
+      ],
+      "answer": 1,
+      "why": "Rol / profesión: **as**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I love ___ you cook.",
+      "options": [
+        "like",
+        "the way",
+        "as if"
+      ],
+      "answer": 1,
+      "why": "La forma en que: **the way**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ going to rain. Bring an umbrella. (ellos están)",
+      "options": [
+        "Their",
+        "There",
+        "They're"
+      ],
+      "answer": 2,
+      "why": "Ellos están = **They're** (they are)."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Last year I took ___ yoga. (empecé)",
+      "answer": "up",
+      "why": "**take up** = empezar un hobby."
+    }
+  ]
+}

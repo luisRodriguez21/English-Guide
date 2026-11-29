@@ -1,0 +1,80 @@
+{
+  "id": "3-7a",
+  "title": "Tiempos perfectos y noticias",
+  "book": 3,
+  "section": "7A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Look! Someone ___ my car.",
+      "options": [
+        "scratched",
+        "has scratched",
+        "has been scratching"
+      ],
+      "answer": 1,
+      "why": "Resultado visible ahora: **has scratched**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The president ___ the city yesterday.",
+      "options": [
+        "has visited",
+        "visited",
+        "has been visiting"
+      ],
+      "answer": 1,
+      "why": "Dice cuándo (*yesterday*): **visited**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ for you for an hour! Where were you?",
+      "options": [
+        "have waited",
+        "have been waiting",
+        "waited"
+      ],
+      "answer": 1,
+      "why": "Duración de una actividad: **have been waiting**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She ___ three books this year.",
+      "options": [
+        "has written",
+        "has been writing",
+        "writes"
+      ],
+      "answer": 0,
+      "why": "Cantidad / resultado: **has written**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ him since college.",
+      "options": [
+        "have been knowing",
+        "have known",
+        "know"
+      ],
+      "answer": 1,
+      "why": "*know* es de estado: **have known**."
+    },
+    {
+      "type": "choice",
+      "prompt": "“De repente” =",
+      "options": [
+        "In the end",
+        "All of a sudden",
+        "Believe it or not"
+      ],
+      "answer": 1,
+      "why": "**All of a sudden**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: It has ___ (rain) all day.",
+      "answer": "been raining",
+      "why": "Duración: **has been raining**."
+    }
+  ]
+}

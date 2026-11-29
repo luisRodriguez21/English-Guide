@@ -1,0 +1,80 @@
+{
+  "id": "3-11b",
+  "title": "Artículos y -ing clauses",
+  "book": 3,
+  "section": "11B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ is bad for your eyes if you use it too much.",
+      "options": [
+        "The technology",
+        "Technology",
+        "A technology"
+      ],
+      "answer": 1,
+      "why": "En general: sin artículo."
+    },
+    {
+      "type": "choice",
+      "prompt": "I read ___ interesting article. ___ article was about robots.",
+      "options": [
+        "an / The",
+        "a / An",
+        "the / A"
+      ],
+      "answer": 0,
+      "why": "Primera vez **an**, después **The**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ telephone was invented in 1876.",
+      "options": [
+        "A",
+        "The",
+        "—"
+      ],
+      "answer": 1,
+      "why": "Invento en general: **the** telephone."
+    },
+    {
+      "type": "choice",
+      "prompt": "People ___ in big cities often feel stressed.",
+      "options": [
+        "live",
+        "living",
+        "lived"
+      ],
+      "answer": 1,
+      "why": "*who live* → **living**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the instructions, I fixed the printer.",
+      "options": [
+        "Following",
+        "Followed",
+        "To following"
+      ],
+      "answer": 0,
+      "why": "Al mismo tiempo / cómo: **Following**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Fácil de usar =",
+      "options": [
+        "time-saving",
+        "user-friendly",
+        "cutting-edge"
+      ],
+      "answer": 1,
+      "why": "**user-friendly**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Don't take your health for ___.",
+      "answer": "granted",
+      "why": "**take for granted** = dar por sentado."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "3-4a",
+  "title": "Logros, metas y phrasal verbs",
+  "book": 3,
+  "section": "4A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I ___ Machu Picchu twice.",
+      "options": [
+        "visited",
+        "have visited",
+        "will have visited"
+      ],
+      "answer": 1,
+      "why": "Experiencia sin decir cuándo: **have visited**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She ___ her degree in 2021.",
+      "options": [
+        "has finished",
+        "finished",
+        "have finished"
+      ],
+      "answer": 1,
+      "why": "Dice cuándo (in 2021): pasado simple **finished**."
+    },
+    {
+      "type": "choice",
+      "prompt": "By next year, I ___ 50 books.",
+      "options": [
+        "will read",
+        "will have read",
+        "have read"
+      ],
+      "answer": 1,
+      "why": "Antes de un momento futuro: **will have read**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'd like to ___ more when I was young.",
+      "options": [
+        "traveled",
+        "have traveled",
+        "had traveled"
+      ],
+      "answer": 1,
+      "why": "**would like to have + V3**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ an interesting article while I was reading the news.",
+      "options": [
+        "came across",
+        "pointed out",
+        "turned up"
+      ],
+      "answer": 0,
+      "why": "**come across** = encontrarse por casualidad."
+    },
+    {
+      "type": "choice",
+      "prompt": "The police are ___ the robbery.",
+      "options": [
+        "looking into",
+        "getting through",
+        "getting back from"
+      ],
+      "answer": 0,
+      "why": "**look into** = investigar."
+    },
+    {
+      "type": "choice",
+      "prompt": "“Where there's a will, there's a way” significa…",
+      "options": [
+        "querer es poder",
+        "más vale tarde que nunca",
+        "al mal tiempo buena cara"
+      ],
+      "answer": 0,
+      "why": "= **querer es poder**."
+    }
+  ]
+}

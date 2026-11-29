@@ -7,24 +7,111 @@
       "type": "phrasal_verbs",
       "title": "Phrasal verbs de la lección 9",
       "items": [
-        { "verb": "build up", "es": "acumular poco a poco", "meaning": "increase little by little", "forms": { "base": "build up", "third": "builds up", "past": "built up", "participle": "built up", "ing": "building up" }, "example": "Stress ==builds up== when you don't sleep." },
-        { "verb": "carry out", "es": "llevar a cabo", "meaning": "do or complete a task", "forms": { "base": "carry out", "third": "carries out", "past": "carried out", "participle": "carried out", "ing": "carrying out" }, "example": "The team ==carried out== the plan." },
-        { "verb": "fall down", "es": "caerse", "meaning": "drop to the ground", "forms": { "base": "fall down", "third": "falls down", "past": "fell down", "participle": "fallen down", "ing": "falling down" }, "example": "My phone ==fell down== the stairs." },
-        { "verb": "stress out", "es": "estresar(se)", "meaning": "make someone worried", "forms": { "base": "stress out", "third": "stresses out", "past": "stressed out", "participle": "stressed out", "ing": "stressing out" }, "example": "Exams ==stress== me ==out==." },
-        { "verb": "work out", "es": "hacer ejercicio / resolver", "meaning": "exercise / find a solution", "forms": { "base": "work out", "third": "works out", "past": "worked out", "participle": "worked out", "ing": "working out" }, "example": "I ==work out== three times a week." }
+        {
+          "verb": "build up",
+          "es": "acumular poco a poco",
+          "meaning": "increase little by little",
+          "forms": {
+            "base": "build up",
+            "third": "builds up",
+            "past": "built up",
+            "participle": "built up",
+            "ing": "building up"
+          },
+          "example": "Stress ==builds up== when you don't sleep."
+        },
+        {
+          "verb": "carry out",
+          "es": "llevar a cabo",
+          "meaning": "do or complete a task",
+          "forms": {
+            "base": "carry out",
+            "third": "carries out",
+            "past": "carried out",
+            "participle": "carried out",
+            "ing": "carrying out"
+          },
+          "example": "The team ==carried out== the plan."
+        },
+        {
+          "verb": "fall down",
+          "es": "caerse",
+          "meaning": "drop to the ground",
+          "forms": {
+            "base": "fall down",
+            "third": "falls down",
+            "past": "fell down",
+            "participle": "fallen down",
+            "ing": "falling down"
+          },
+          "example": "My phone ==fell down== the stairs."
+        },
+        {
+          "verb": "stress out",
+          "es": "estresar(se)",
+          "meaning": "make someone worried",
+          "forms": {
+            "base": "stress out",
+            "third": "stresses out",
+            "past": "stressed out",
+            "participle": "stressed out",
+            "ing": "stressing out"
+          },
+          "example": "Exams ==stress== me ==out==."
+        },
+        {
+          "verb": "work out",
+          "es": "hacer ejercicio / resolver",
+          "meaning": "exercise / find a solution",
+          "forms": {
+            "base": "work out",
+            "third": "works out",
+            "past": "worked out",
+            "participle": "worked out",
+            "ing": "working out"
+          },
+          "example": "I ==work out== three times a week."
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "Noun clauses",
       "explain": "Una noun clause es una oración completa (**sujeto + verbo**) que funciona como un sustantivo. Empieza con *that, what, who, where, when, why, how, if, whether, whoever, whatever*. La palabra depende del significado; **la función depende de la posición**.",
-      "formula": ["… + **wh- / that / if** + sujeto + verbo (orden normal, sin do/does)"],
+      "formula": [
+        "… + **wh- / that / if** + sujeto + verbo (orden normal, sin do/does)"
+      ],
       "functions": [
-        { "code": "S", "name": "Sujeto", "hint": "Va antes del verbo. Truco: cámbiala por *It*.", "example": "[[S:What he said]] was true." },
-        { "code": "DO", "name": "Objeto directo", "hint": "Responde *¿qué?* después de know, say, want…", "example": "I know [[DO:that he lied]]." },
-        { "code": "IO", "name": "Objeto indirecto", "hint": "¿A quién? Después viene la cosa.", "example": "Give [[IO:whoever wins]] a prize." },
-        { "code": "OP", "name": "Objeto de preposición", "hint": "Va después de about, with, to, on…", "example": "I'm worried about [[OP:what she said]]." },
-        { "code": "PN", "name": "Predicate nominative", "hint": "Después de is/was; explica al sujeto. Truco: is = \"=\".", "example": "The problem is [[PN:that we're late]]." }
+        {
+          "code": "S",
+          "name": "Sujeto",
+          "hint": "Va antes del verbo. Truco: cámbiala por *It*.",
+          "example": "[[S:What he said]] was true."
+        },
+        {
+          "code": "DO",
+          "name": "Objeto directo",
+          "hint": "Responde *¿qué?* después de know, say, want…",
+          "example": "I know [[DO:that he lied]]."
+        },
+        {
+          "code": "IO",
+          "name": "Objeto indirecto",
+          "hint": "¿A quién? Después viene la cosa.",
+          "example": "Give [[IO:whoever wins]] a prize."
+        },
+        {
+          "code": "OP",
+          "name": "Objeto de preposición",
+          "hint": "Va después de about, with, to, on…",
+          "example": "I'm worried about [[OP:what she said]]."
+        },
+        {
+          "code": "PN",
+          "name": "Predicate nominative",
+          "hint": "Después de is/was; explica al sujeto. Truco: is = \"=\".",
+          "example": "The problem is [[PN:that we're late]]."
+        }
       ],
       "tip": "Si la parte que encontraste no tiene sujeto + verbo, no es noun clause."
     },
@@ -32,27 +119,88 @@
       "type": "grammar",
       "title": "Indirect questions",
       "explain": "Para preguntar con más cortesía usamos *Can you tell me…? / Do you know…?* y después la pregunta en **orden normal**.",
-      "formula": ["Do you know / Can you tell me + **wh- o if** + sujeto + verbo?"],
-      "examples": [
-        { "from": "Where is the hospital?", "en": "Do you know where ==the hospital is==?", "es": "¿Sabes dónde está el hospital?" },
-        { "from": "What time does it open?", "en": "Can you tell me what time ==it opens==?", "es": "¿Me puede decir a qué hora abre?" },
-        { "from": "Is it free?", "en": "Do you know ==if it is== free?", "es": "¿Sabes si es gratis?" }
+      "formula": [
+        "Do you know / Can you tell me + **wh- o if** + sujeto + verbo?"
       ],
-      "common_error": { "wrong": "Do you know where ~~is the bathroom~~?", "right": "Do you know where ==the bathroom is==?" }
+      "examples": [
+        {
+          "from": "Where is the hospital?",
+          "en": "Do you know where ==the hospital is==?",
+          "es": "¿Sabes dónde está el hospital?"
+        },
+        {
+          "from": "What time does it open?",
+          "en": "Can you tell me what time ==it opens==?",
+          "es": "¿Me puede decir a qué hora abre?"
+        },
+        {
+          "from": "Is it free?",
+          "en": "Do you know ==if it is== free?",
+          "es": "¿Sabes si es gratis?"
+        }
+      ],
+      "common_error": {
+        "wrong": "Do you know where ~~is the bathroom~~?",
+        "right": "Do you know where ==the bathroom is==?"
+      }
     },
     {
       "type": "vocabulary",
       "title": "Palabras -ed para sentimientos",
       "words": [
-        { "en": "annoyed", "es": "molesto" },
-        { "en": "frustrated", "es": "frustrado" },
-        { "en": "confused", "es": "confundido" },
-        { "en": "disappointed", "es": "decepcionado" },
-        { "en": "embarrassed", "es": "avergonzado" },
-        { "en": "stressed", "es": "estresado" }
+        {
+          "en": "annoyed",
+          "es": "molesto",
+          "img": "😠"
+        },
+        {
+          "en": "frustrated",
+          "es": "frustrado",
+          "img": "😤"
+        },
+        {
+          "en": "confused",
+          "es": "confundido",
+          "img": "😕"
+        },
+        {
+          "en": "disappointed",
+          "es": "decepcionado",
+          "img": "😞"
+        },
+        {
+          "en": "embarrassed",
+          "es": "avergonzado",
+          "img": "😳"
+        },
+        {
+          "en": "stressed",
+          "es": "estresado",
+          "img": "😫"
+        }
       ]
     },
-    { "type": "quiz", "quiz": "3-9a" },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "8BAhc0UbJMw",
+          "title": "Direct & indirect questions explained in Spanish",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:45"
+        },
+        {
+          "youtube": "ZvvyKfxVZ3w",
+          "title": "Noun clauses in 3 simple steps",
+          "channel": "Arnel's Everyday English",
+          "duration": "18:51"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-9a"
+    },
     {
       "type": "speaking",
       "title": "Frases modelo para quejarte",
@@ -60,6 +208,23 @@
         "Excuse me, could you tell me ==why my order hasn't arrived==?",
         "I'm really ==annoyed== because ==…==.",
         "I'd like to know ==what you can do== about it."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Word order: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/frage.htm"
+        },
+        {
+          "title": "Reported speech: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm"
+        },
+        {
+          "title": "Feelings",
+          "url": "https://www.englisch-hilfen.de/en/words/gefuehle.htm"
+        }
       ]
     }
   ]

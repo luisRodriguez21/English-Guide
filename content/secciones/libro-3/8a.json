@@ -7,46 +7,241 @@
       "type": "phrasal_verbs",
       "title": "Phrasal verbs de la lección",
       "items": [
-        { "verb": "figure out", "es": "resolver / entender", "meaning": "find the answer", "forms": { "base": "figure out", "third": "figures out", "past": "figured out", "participle": "figured out", "ing": "figuring out" }, "example": "Bill Gates ==figured out== how to sell software to everyone." },
-        { "verb": "get by", "es": "arreglárselas", "meaning": "manage with what you have", "forms": { "base": "get by", "third": "gets by", "past": "got by", "participle": "gotten by", "ing": "getting by" }, "example": "I can ==get by== with 20 dollars this week." },
-        { "verb": "take in", "es": "asimilar información", "meaning": "understand information", "forms": { "base": "take in", "third": "takes in", "past": "took in", "participle": "taken in", "ing": "taking in" }, "example": "It was too much to ==take in== in one class." },
-        { "verb": "get over", "es": "superar", "meaning": "recover from something", "forms": { "base": "get over", "third": "gets over", "past": "got over", "participle": "gotten over", "ing": "getting over" }, "example": "She ==got over== the flu in three days." },
-        { "verb": "stick by", "es": "apoyar / ser leal", "meaning": "stay loyal to someone", "forms": { "base": "stick by", "third": "sticks by", "past": "stuck by", "participle": "stuck by", "ing": "sticking by" }, "example": "Real friends ==stick by== you." },
-        { "verb": "move on", "es": "seguir adelante", "meaning": "continue with your life", "forms": { "base": "move on", "third": "moves on", "past": "moved on", "participle": "moved on", "ing": "moving on" }, "example": "After the final, Messi ==moved on== and won the next one." }
+        {
+          "verb": "figure out",
+          "es": "resolver / entender",
+          "meaning": "find the answer",
+          "forms": {
+            "base": "figure out",
+            "third": "figures out",
+            "past": "figured out",
+            "participle": "figured out",
+            "ing": "figuring out"
+          },
+          "example": "Bill Gates ==figured out== how to sell software to everyone."
+        },
+        {
+          "verb": "get by",
+          "es": "arreglárselas",
+          "meaning": "manage with what you have",
+          "forms": {
+            "base": "get by",
+            "third": "gets by",
+            "past": "got by",
+            "participle": "gotten by",
+            "ing": "getting by"
+          },
+          "example": "I can ==get by== with 20 dollars this week."
+        },
+        {
+          "verb": "take in",
+          "es": "asimilar información",
+          "meaning": "understand information",
+          "forms": {
+            "base": "take in",
+            "third": "takes in",
+            "past": "took in",
+            "participle": "taken in",
+            "ing": "taking in"
+          },
+          "example": "It was too much to ==take in== in one class."
+        },
+        {
+          "verb": "get over",
+          "es": "superar",
+          "meaning": "recover from something",
+          "forms": {
+            "base": "get over",
+            "third": "gets over",
+            "past": "got over",
+            "participle": "gotten over",
+            "ing": "getting over"
+          },
+          "example": "She ==got over== the flu in three days."
+        },
+        {
+          "verb": "stick by",
+          "es": "apoyar / ser leal",
+          "meaning": "stay loyal to someone",
+          "forms": {
+            "base": "stick by",
+            "third": "sticks by",
+            "past": "stuck by",
+            "participle": "stuck by",
+            "ing": "sticking by"
+          },
+          "example": "Real friends ==stick by== you."
+        },
+        {
+          "verb": "move on",
+          "es": "seguir adelante",
+          "meaning": "continue with your life",
+          "forms": {
+            "base": "move on",
+            "third": "moves on",
+            "past": "moved on",
+            "participle": "moved on",
+            "ing": "moving on"
+          },
+          "example": "After the final, Messi ==moved on== and won the next one."
+        }
       ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Cualidades de la gente creativa",
+      "words": [
+        {
+          "en": "imaginative",
+          "es": "imaginativo/a",
+          "img": "🌈"
+        },
+        {
+          "en": "inventive",
+          "es": "ingenioso/a",
+          "img": "💡"
+        },
+        {
+          "en": "visionary",
+          "es": "visionario/a",
+          "img": "🔭"
+        },
+        {
+          "en": "passionate",
+          "es": "apasionado/a",
+          "img": "🔥"
+        },
+        {
+          "en": "adventurous",
+          "es": "aventurero/a",
+          "img": "🧭"
+        },
+        {
+          "en": "artistic",
+          "es": "artístico/a",
+          "img": "🎨"
+        },
+        {
+          "en": "expressive",
+          "es": "expresivo/a",
+          "img": "🎭"
+        },
+        {
+          "en": "idealistic",
+          "es": "idealista",
+          "img": "☁️"
+        },
+        {
+          "en": "sensitive",
+          "es": "sensible",
+          "img": "🌷"
+        },
+        {
+          "en": "brilliant",
+          "es": "brillante",
+          "img": "✨"
+        },
+        {
+          "en": "risky",
+          "es": "arriesgado/a",
+          "img": "🎲"
+        },
+        {
+          "en": "dreamy",
+          "es": "soñador/a",
+          "img": "💭"
+        }
+      ],
+      "intro": "En tus notas estos adjetivos aparecen en la lección 8; los ponemos aquí porque el tema es la creatividad."
     },
     {
       "type": "grammar",
       "title": "Reduced relative clauses",
       "explain": "Acortamos una relative clause quitando **who / which / that + be**. Antes de reducir, pregúntate: ¿la persona o cosa **hace** la acción, o **se la hacen**?",
-      "formula": ["hace la acción → **verbo + -ing**", "le hacen la acción → **participio (V3)**", "be + lugar → **solo el lugar**"],
+      "formula": [
+        "hace la acción → **verbo + -ing**",
+        "le hacen la acción → **participio (V3)**",
+        "be + lugar → **solo el lugar**"
+      ],
       "examples": [
-        { "from": "The man who is eating pizza", "en": "The man ==eating== pizza is my uncle.", "es": "El hombre que está comiendo pizza es mi tío." },
-        { "from": "A book which was written by García Márquez", "en": "A book ==written== by García Márquez is on my desk.", "es": "Un libro escrito por García Márquez está en mi escritorio." },
-        { "from": "The keys which are on the table", "en": "The keys ==on the table== are mine.", "es": "Las llaves que están en la mesa son mías." },
-        { "from": "Students who want extra practice", "en": "Students ==wanting== extra practice can stay after class.", "es": "Los alumnos que quieren práctica extra pueden quedarse." }
+        {
+          "from": "The man who is eating pizza",
+          "en": "The man ==eating== pizza is my uncle.",
+          "es": "El hombre que está comiendo pizza es mi tío."
+        },
+        {
+          "from": "A book which was written by García Márquez",
+          "en": "A book ==written== by García Márquez is on my desk.",
+          "es": "Un libro escrito por García Márquez está en mi escritorio."
+        },
+        {
+          "from": "The keys which are on the table",
+          "en": "The keys ==on the table== are mine.",
+          "es": "Las llaves que están en la mesa son mías."
+        },
+        {
+          "from": "Students who want extra practice",
+          "en": "Students ==wanting== extra practice can stay after class.",
+          "es": "Los alumnos que quieren práctica extra pueden quedarse."
+        }
       ],
       "table": {
-        "columns": ["Oración completa", "Reducida", "¿Por qué?"],
+        "columns": [
+          "Oración completa",
+          "Reducida",
+          "¿Por qué?"
+        ],
         "rows": [
-          ["who is eating", "==eating==", "él hace la acción"],
-          ["who eats", "==eating==", "él hace la acción"],
-          ["which was eaten", "==eaten==", "a la cosa se la hicieron"],
-          ["which is written", "==written==", "a la cosa se la hacen"],
-          ["which is on the table", "==on the table==", "be + lugar"]
+          [
+            "who is eating",
+            "==eating==",
+            "él hace la acción"
+          ],
+          [
+            "who eats",
+            "==eating==",
+            "él hace la acción"
+          ],
+          [
+            "which was eaten",
+            "==eaten==",
+            "a la cosa se la hicieron"
+          ],
+          [
+            "which is written",
+            "==written==",
+            "a la cosa se la hacen"
+          ],
+          [
+            "which is on the table",
+            "==on the table==",
+            "be + lugar"
+          ]
         ]
       },
       "tip": "El tiempo de *be* no importa: *is given* y *was given* se reducen igual, a **given**.",
-      "common_error": { "wrong": "The prize ~~giving~~ to the winner…", "right": "The prize ==given== to the winner… (al premio *lo dan*, no da)" }
+      "common_error": {
+        "wrong": "The prize ~~giving~~ to the winner…",
+        "right": "The prize ==given== to the winner… (al premio *lo dan*, no da)"
+      }
     },
     {
       "type": "grammar",
       "title": "Non-defining relative clauses como comentario",
       "explain": "Van entre comas y dan información extra. Con **which** pueden comentar **toda la oración** anterior. Nunca usan *that*.",
-      "formula": ["oración completa**, which** + comentario", "who → personas · which → cosas · where → lugares · whose → posesión"],
+      "formula": [
+        "oración completa**, which** + comentario",
+        "who → personas · which → cosas · where → lugares · whose → posesión"
+      ],
       "examples": [
-        { "en": "Messi scored three goals==, which== surprised nobody.", "es": "Messi metió tres goles, lo cual no sorprendió a nadie." },
-        { "en": "Frida Kahlo==, whose== paintings are famous==,== was born in Coyoacán.", "es": "Frida Kahlo, cuyas pinturas son famosas, nació en Coyoacán." }
+        {
+          "en": "Messi scored three goals==, which== surprised nobody.",
+          "es": "Messi metió tres goles, lo cual no sorprendió a nadie."
+        },
+        {
+          "en": "Frida Kahlo==, whose== paintings are famous==,== was born in Coyoacán.",
+          "es": "Frida Kahlo, cuyas pinturas son famosas, nació en Coyoacán."
+        }
       ],
       "tip": "Si puedes quitar la parte entre comas y la oración sigue teniendo sentido, es non-defining."
     },
@@ -54,17 +249,61 @@
       "type": "vocabulary",
       "title": "Collocations para resolver problemas",
       "words": [
-        { "en": "face the problem", "es": "enfrentar el problema" },
-        { "en": "rise above the problem", "es": "superar el problema" },
-        { "en": "give a chance", "es": "dar una oportunidad" },
-        { "en": "search for information", "es": "buscar información" },
-        { "en": "concentrate on", "es": "concentrarse en" },
-        { "en": "make up your mind", "es": "decidirte" },
-        { "en": "ask for help", "es": "pedir ayuda" },
-        { "en": "lead to something", "es": "llevar a algo" }
+        {
+          "en": "face the problem",
+          "es": "enfrentar el problema"
+        },
+        {
+          "en": "rise above the problem",
+          "es": "superar el problema"
+        },
+        {
+          "en": "give a chance",
+          "es": "dar una oportunidad"
+        },
+        {
+          "en": "search for information",
+          "es": "buscar información"
+        },
+        {
+          "en": "concentrate on",
+          "es": "concentrarse en"
+        },
+        {
+          "en": "make up your mind",
+          "es": "decidirte"
+        },
+        {
+          "en": "ask for help",
+          "es": "pedir ayuda"
+        },
+        {
+          "en": "lead to something",
+          "es": "llevar a algo"
+        }
       ]
     },
-    { "type": "quiz", "quiz": "3-8a" },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "6bpOVJZw-rc",
+          "title": "Reduced relative clauses",
+          "channel": "Antonio's Grammar Class ESL",
+          "duration": "8:41"
+        },
+        {
+          "youtube": "ezTizklj8Cg",
+          "title": "Relative clauses: defining and non-defining",
+          "channel": "Inglés Para Perezosos",
+          "duration": "9:18"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-8a"
+    },
     {
       "type": "speaking",
       "title": "Frases modelo para hablar",
@@ -72,6 +311,23 @@
         "A job that requires a lot of creativity is ==…==, because you have to ==…==.",
         "You could also use a ==shoe box== to ==…==.",
         "In my opinion, the invention with the greatest impact is ==…==, since ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Participles (reduced clauses)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/partizipien.htm"
+        },
+        {
+          "title": "Relative clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/relative_clauses.htm"
+        },
+        {
+          "title": "Contact clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/contact_clause.htm"
+        }
       ]
     }
   ]

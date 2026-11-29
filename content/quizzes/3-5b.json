@@ -1,0 +1,80 @@
+{
+  "id": "3-5b",
+  "title": "Orden de adjetivos y contraste",
+  "book": 3,
+  "section": "5B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Elige el orden correcto:",
+      "options": [
+        "an old beautiful church",
+        "a beautiful old church",
+        "a church beautiful old"
+      ],
+      "answer": 1,
+      "why": "Opinión antes que edad: **beautiful old**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige el orden correcto:",
+      "options": [
+        "a wooden small house",
+        "a small wooden house",
+        "a house small wooden"
+      ],
+      "answer": 1,
+      "why": "Tamaño antes que material: **small wooden**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the noise, I slept well.",
+      "options": [
+        "Although",
+        "Despite",
+        "However"
+      ],
+      "answer": 1,
+      "why": "Va un sustantivo (*the noise*): **Despite**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ it was expensive, we loved the hotel.",
+      "options": [
+        "Even though",
+        "In spite of",
+        "However"
+      ],
+      "answer": 0,
+      "why": "Va una oración: **Even though**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The city is beautiful. ___, it's dangerous at night.",
+      "options": [
+        "Although",
+        "However",
+        "Despite"
+      ],
+      "answer": 1,
+      "why": "Al inicio de otra oración, con coma: **However,**"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi ciudad natal =",
+      "options": [
+        "my small town",
+        "my hometown",
+        "my ghost town"
+      ],
+      "answer": 1,
+      "why": "Ciudad natal = **hometown**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: This is the restaurant ___ we had our first date.",
+      "answer": "where",
+      "why": "Lugar: **where**."
+    }
+  ]
+}

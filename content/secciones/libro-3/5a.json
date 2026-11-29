@@ -1,0 +1,294 @@
+{
+  "book": 3,
+  "section": "5A",
+  "title": "Errores del pasado y misterios",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Phrasal verbs e idioms de la lección 5",
+      "items": [
+        {
+          "verb": "fall apart",
+          "es": "desmoronarse",
+          "meaning": "break into pieces; stop working well",
+          "example": "After the divorce, he ==fell apart==.",
+          "forms": {
+            "base": "fall apart",
+            "third": "falls apart",
+            "past": "fell apart",
+            "participle": "fallen apart",
+            "ing": "falling apart"
+          }
+        },
+        {
+          "verb": "give up",
+          "es": "rendirse / dejar (un hábito)",
+          "meaning": "stop trying; stop a habit",
+          "example": "Never ==give up== on your dreams.",
+          "forms": {
+            "base": "give up",
+            "third": "gives up",
+            "past": "gave up",
+            "participle": "given up",
+            "ing": "giving up"
+          }
+        },
+        {
+          "verb": "hang in there",
+          "es": "aguantar, no rendirse",
+          "meaning": "stay strong in a difficult time",
+          "example": "==Hang in there==! The exam is almost over.",
+          "forms": {
+            "base": "hang in there",
+            "third": "hangs in there",
+            "past": "hung in there",
+            "participle": "hung in there",
+            "ing": "hanging in there"
+          }
+        },
+        {
+          "verb": "get something off your chest",
+          "es": "desahogarse",
+          "meaning": "tell someone about something that worries you",
+          "example": "I needed to ==get it off my chest==.",
+          "forms": {
+            "base": "get something off your chest",
+            "third": "gets something off your chest",
+            "past": "got something off your chest",
+            "participle": "gotten something off your chest",
+            "ing": "getting something off your chest"
+          }
+        },
+        {
+          "verb": "walk the talk",
+          "es": "predicar con el ejemplo",
+          "meaning": "do what you say you will do",
+          "example": "A good leader ==walks the talk==.",
+          "forms": {
+            "base": "walk the talk",
+            "third": "walks the talk",
+            "past": "walked the talk",
+            "participle": "walked the talk",
+            "ing": "walking the talk"
+          }
+        },
+        {
+          "verb": "know something by heart",
+          "es": "saberse algo de memoria",
+          "meaning": "have memorized something completely",
+          "example": "I ==know== all of Shakira's songs ==by heart==.",
+          "forms": {
+            "base": "know something by heart",
+            "third": "knows something by heart",
+            "past": "knew something by heart",
+            "participle": "known something by heart",
+            "ing": "knowing something by heart"
+          }
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Collocations con problem y verbos de creencia",
+      "words": [
+        {
+          "en": "solve a problem",
+          "es": "resolver un problema",
+          "img": "🧩",
+          "dict": "solve"
+        },
+        {
+          "en": "cause a problem",
+          "es": "causar un problema",
+          "img": "💥",
+          "dict": "cause"
+        },
+        {
+          "en": "face a problem",
+          "es": "enfrentar un problema",
+          "img": "🥊",
+          "dict": "face"
+        },
+        {
+          "en": "a minor / major problem",
+          "es": "un problema menor / grave",
+          "img": "⚠️",
+          "dict": "major"
+        },
+        {
+          "en": "suspect",
+          "es": "sospechar",
+          "img": "🕵️"
+        },
+        {
+          "en": "assume",
+          "es": "suponer",
+          "img": "🤔"
+        },
+        {
+          "en": "doubt",
+          "es": "dudar",
+          "img": "❓"
+        },
+        {
+          "en": "believe in",
+          "es": "creer en",
+          "img": "🙏",
+          "dict": "believe"
+        },
+        {
+          "en": "be convinced",
+          "es": "estar convencido/a",
+          "img": "✔️",
+          "dict": "convinced"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Obligación en el pasado: had to, was supposed to, didn't have to, needn't have",
+      "explain": "Para hablar de lo que era **obligatorio** (o no) en el pasado.",
+      "table": {
+        "columns": [
+          "Forma",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==had to== + verbo",
+            "tuve que (y lo hice)",
+            "I ==had to== work on Sunday."
+          ],
+          [
+            "==was supposed to== + verbo",
+            "se suponía que (y no se hizo)",
+            "I ==was supposed to== call her, but I forgot."
+          ],
+          [
+            "==didn't have to== + verbo",
+            "no era necesario (y no lo hice)",
+            "We ==didn't have to== pay. It was free."
+          ],
+          [
+            "==needn't have== + V3",
+            "no era necesario (pero lo hice)",
+            "You ==needn't have brought== food. We had plenty."
+          ],
+          [
+            "==should have== + V3",
+            "debí (y no lo hice)",
+            "I ==should have checked== the address."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Yesterday I ~~must~~ work late.",
+        "right": "Yesterday I ==had to== work late. (*must* no tiene pasado)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Modales con varios usos",
+      "explain": "El mismo modal cambia de significado según el contexto.",
+      "table": {
+        "columns": [
+          "Modal",
+          "Uso",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==must==",
+            "obligación / deducción",
+            "You ==must== wear a helmet. · She ==must== be tired."
+          ],
+          [
+            "==could==",
+            "habilidad pasada / posibilidad / petición",
+            "I ==could== swim at 5. · It ==could== rain. · ==Could== you help me?"
+          ],
+          [
+            "==might / may==",
+            "posibilidad / permiso (may)",
+            "He ==might== be lost. · ==May== I come in?"
+          ],
+          [
+            "==can't==",
+            "prohibición / imposibilidad",
+            "You ==can't== park here. · That ==can't== be true!"
+          ]
+        ]
+      },
+      "tip": "Para deducir: **must** (seguro que sí) ↔ **can't** (seguro que no). **might / could** = tal vez."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "swNj5cJkbmE",
+          "title": "Be supposed to en inglés: formas y usos",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "14:50"
+        },
+        {
+          "youtube": "rrzjOeh_9TI",
+          "title": "Modal verbs of deduction: must, can't, could, may",
+          "channel": "Inglés Para Perezosos",
+          "duration": "11:43"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-5a"
+    },
+    {
+      "type": "speaking",
+      "title": "Cuenta un error y un misterio",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Have you ever made a big mistake at work?",
+          "es": "¿Has cometido un gran error en el trabajo?"
+        },
+        {
+          "who": "B",
+          "en": "Yes! I ==was supposed to== send a report, but I sent the wrong file. I ==had to== apologize to my boss.",
+          "es": "¡Sí! Se suponía que enviaría un reporte, pero mandé el archivo equivocado. Tuve que disculparme."
+        },
+        {
+          "who": "A",
+          "en": "Do you believe in ghosts?",
+          "es": "¿Crees en los fantasmas?"
+        },
+        {
+          "who": "B",
+          "en": "I ==doubt== they exist, but my grandma's house ==might== be haunted.",
+          "es": "Dudo que existan, pero la casa de mi abuela podría estar embrujada."
+        }
+      ],
+      "items": [
+        "Last month I had to ==…==, but I didn't have to ==…==.",
+        "I was supposed to ==…==, but ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "must, have to, mustn't, needn't",
+          "url": "https://www.englisch-hilfen.de/en/grammar/must.htm"
+        },
+        {
+          "title": "have to, has to, had to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/have_to.htm"
+        },
+        {
+          "title": "Modals",
+          "url": "https://www.englisch-hilfen.de/en/grammar/hilfsverben2.htm"
+        }
+      ]
+    }
+  ]
+}

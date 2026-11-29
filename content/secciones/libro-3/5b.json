@@ -1,0 +1,290 @@
+{
+  "book": 3,
+  "section": "5B",
+  "title": "Ciudades: describir y contrastar",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Ciudades y sus características",
+      "words": [
+        {
+          "en": "skyline",
+          "es": "perfil de la ciudad",
+          "img": "🏙️"
+        },
+        {
+          "en": "downtown",
+          "es": "centro",
+          "img": "🏢"
+        },
+        {
+          "en": "suburb",
+          "es": "suburbio, afueras",
+          "img": "🏡"
+        },
+        {
+          "en": "nightlife",
+          "es": "vida nocturna",
+          "img": "🌃"
+        },
+        {
+          "en": "cost of living",
+          "es": "costo de vida",
+          "img": "💰",
+          "dict": "cost-of-living"
+        },
+        {
+          "en": "crowded",
+          "es": "lleno de gente",
+          "img": "👥"
+        },
+        {
+          "en": "safe",
+          "es": "seguro/a",
+          "img": "🛡️"
+        },
+        {
+          "en": "vibrant",
+          "es": "lleno/a de vida",
+          "img": "🎉"
+        },
+        {
+          "en": "historic district",
+          "es": "centro histórico",
+          "img": "🏛️",
+          "dict": "historic"
+        },
+        {
+          "en": "bike lane",
+          "es": "ciclovía",
+          "img": "🚲",
+          "dict": "cycle-lane"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Compound terms",
+      "words": [
+        {
+          "en": "ghost town",
+          "es": "pueblo fantasma",
+          "img": "👻",
+          "dict": "ghost-town"
+        },
+        {
+          "en": "hometown",
+          "es": "ciudad natal",
+          "img": "🏠"
+        },
+        {
+          "en": "small town",
+          "es": "pueblo",
+          "img": "🏘️",
+          "dict": "town"
+        },
+        {
+          "en": "college town",
+          "es": "ciudad universitaria",
+          "img": "🎓",
+          "dict": "college"
+        },
+        {
+          "en": "border town",
+          "es": "ciudad fronteriza",
+          "img": "🛂",
+          "dict": "border"
+        },
+        {
+          "en": "tourist trap",
+          "es": "trampa para turistas",
+          "img": "📸",
+          "dict": "tourist-trap"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "El orden de los adjetivos",
+      "explain": "Cuando usas varios adjetivos antes de un sustantivo, siguen un orden. Normalmente no se ponen más de 2 o 3.",
+      "examples": [
+        {
+          "en": "Guanajuato is a ==beautiful old colonial== city.",
+          "es": "Guanajuato es una bella ciudad colonial antigua."
+        },
+        {
+          "en": "We stayed in a ==small quiet beach== town."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Opinión",
+          "Tamaño",
+          "Edad",
+          "Forma",
+          "Color",
+          "Origen",
+          "Material",
+          "Propósito",
+          "Sustantivo"
+        ],
+        "rows": [
+          [
+            "beautiful",
+            "big",
+            "old",
+            "",
+            "white",
+            "colonial",
+            "stone",
+            "",
+            "church"
+          ],
+          [
+            "charming",
+            "small",
+            "",
+            "",
+            "",
+            "Mexican",
+            "",
+            "fishing",
+            "town"
+          ],
+          [
+            "ugly",
+            "",
+            "new",
+            "tall",
+            "gray",
+            "",
+            "glass",
+            "office",
+            "building"
+          ]
+        ]
+      },
+      "tip": "Truco para recordarlo: **OSASCOMP** (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose)."
+    },
+    {
+      "type": "grammar",
+      "title": "Contrastar ideas: although, even though, however, despite, whereas",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Va con",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==although / even though==",
+            "+ oración",
+            "==Although== CDMX is huge, it's easy to get around."
+          ],
+          [
+            "==however==",
+            "al inicio de otra oración, con coma",
+            "Monterrey is modern. ==However,== it's very hot."
+          ],
+          [
+            "==despite / in spite of==",
+            "+ sustantivo o -ing",
+            "==Despite== the traffic, I love my city."
+          ],
+          [
+            "==whereas / while==",
+            "compara dos cosas opuestas",
+            "Oaxaca is calm, ==whereas== Cancún is very busy."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~Despite~~ it was raining, we went out.",
+        "right": "==Although== it was raining… / ==Despite== the rain…"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso: relative clauses para describir lugares",
+      "examples": [
+        {
+          "en": "Puebla is the city ==where== I grew up."
+        },
+        {
+          "en": "Zacatecas==, which== has a famous cable car==,== is a great weekend trip."
+        },
+        {
+          "en": "A ghost town is a town ==that== nobody lives in anymore."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "YFbS8OvyDPE",
+          "title": "El orden correcto de los adjetivos en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "11:30"
+        },
+        {
+          "youtube": "6OZyFcKFZg4",
+          "title": "How to use although, even though, and though",
+          "channel": "Inglés con el Güero",
+          "duration": "10:42"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-5b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Qué ciudad recomiendas?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Where should I live, Guadalajara or Mérida?",
+          "es": "¿Dónde debería vivir, en Guadalajara o en Mérida?"
+        },
+        {
+          "who": "B",
+          "en": "Guadalajara has a ==vibrant== nightlife, ==whereas== Mérida is very ==safe== and quiet.",
+          "es": "Guadalajara tiene mucha vida nocturna, mientras que Mérida es muy segura y tranquila."
+        },
+        {
+          "who": "A",
+          "en": "What about the weather?",
+          "es": "¿Y el clima?"
+        },
+        {
+          "who": "B",
+          "en": "==Although== Mérida is very hot, I'd choose it. ==Despite== the heat, the cost of living is lower.",
+          "es": "Aunque Mérida es muy caliente, yo la elegiría. A pesar del calor, el costo de vida es más bajo."
+        }
+      ],
+      "items": [
+        "My hometown is a ==(adjetivos en orden)== city.",
+        "Although ==…==, I'd like to live in ==…== because ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Order of adjectives",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adjectives_order.htm"
+        },
+        {
+          "title": "Conjunctions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/conjunctions.htm"
+        },
+        {
+          "title": "Relative clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/relative_clauses.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "3-6a",
+  "title": "Reduced time clauses, razones y phrasal verbs",
+  "book": 3,
+  "section": "6A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ dinner, I watched a movie.",
+      "options": [
+        "After eat",
+        "After eating",
+        "After I eating"
+      ],
+      "answer": 1,
+      "why": "Mismo sujeto: **After eating**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ in the office, she listens to music.",
+      "options": [
+        "While working",
+        "While she work",
+        "While worked"
+      ],
+      "answer": 0,
+      "why": "*While I am working* → **While working**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You'll be tired tomorrow ___ you go to bed now.",
+      "options": [
+        "unless",
+        "as long as",
+        "in case"
+      ],
+      "answer": 0,
+      "why": "**unless** = si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Take an umbrella ___ it rains.",
+      "options": [
+        "in case",
+        "unless",
+        "as long as"
+      ],
+      "answer": 0,
+      "why": "Por si acaso: **in case**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The vitamins helped me ___ the flu.",
+      "options": [
+        "fight off",
+        "hold out",
+        "prop up"
+      ],
+      "answer": 0,
+      "why": "**fight off** = combatir una enfermedad."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ when I was a kid. I was always late for school.",
+      "options": [
+        "overslept",
+        "fell asleep",
+        "took a nap"
+      ],
+      "answer": 0,
+      "why": "Dormirse de más = **oversleep**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I ran ___ of coffee, so I bought more.",
+      "answer": "out",
+      "why": "**run out of** = quedarse sin."
+    }
+  ]
+}

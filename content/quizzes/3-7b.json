@@ -1,0 +1,80 @@
+{
+  "id": "3-7b",
+  "title": "Pasiva y preguntas para opinar",
+  "book": 3,
+  "section": "7B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "A new hospital ___ in my neighborhood right now.",
+      "options": [
+        "is building",
+        "is being built",
+        "has built"
+      ],
+      "answer": 1,
+      "why": "Pasiva en continuo: **is being built**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My account ___. I can't log in!",
+      "options": [
+        "has been hacked",
+        "has hacked",
+        "is hack"
+      ],
+      "answer": 0,
+      "why": "Pasiva en present perfect: **has been hacked**."
+    },
+    {
+      "type": "choice",
+      "prompt": "In the future, more jobs ___ by robots.",
+      "options": [
+        "will do",
+        "will be done",
+        "will been done"
+      ],
+      "answer": 1,
+      "why": "Pasiva en futuro: **will be done**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ think it's dangerous to share your location?",
+      "options": [
+        "Don't you",
+        "Do you not to",
+        "Aren't you"
+      ],
+      "answer": 0,
+      "why": "Pregunta negativa para opinar: **Don't you think…?**"
+    },
+    {
+      "type": "choice",
+      "prompt": "“Sin embargo” (formal) =",
+      "options": [
+        "Furthermore",
+        "Nevertheless",
+        "As a result"
+      ],
+      "answer": 1,
+      "why": "**Nevertheless**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Her video ___ in one day.",
+      "options": [
+        "went viral",
+        "was viral going",
+        "uploaded"
+      ],
+      "answer": 0,
+      "why": "**go viral** = hacerse viral."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The photos have ___ (upload) to the cloud.",
+      "answer": "been uploaded",
+      "why": "Present perfect pasivo: **have been uploaded**."
+    }
+  ]
+}

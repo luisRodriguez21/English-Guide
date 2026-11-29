@@ -205,13 +205,13 @@ class Content
                     $decks[$r['book'].'-pv-'.strtolower($r['section'])] = [
                         'id' => $r['book'].'-pv-'.strtolower($r['section']),
                         'book' => $r['book'],
-                        'label' => 'Phrasal verbs · Lección '.$lesson,
+                        'label' => 'Expresiones · '.$r['section'],
                         'kind' => 'Phrasal verb',
                         'cards' => collect($block['items'])->map(fn ($p) => [
                             'front' => $p['verb'],
                             'es' => $p['es'],
                             'meaning' => $p['meaning'],
-                            'forms' => implode(' · ', [$p['forms']['past'], $p['forms']['participle'], $p['forms']['ing']]),
+                            'forms' => isset($p['forms']) ? implode(' · ', [$p['forms']['past'], $p['forms']['participle'], $p['forms']['ing']]) : null,
                             'example' => Inline::plain($p['example']),
                         ])->all(),
                     ];

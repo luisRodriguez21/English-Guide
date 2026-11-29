@@ -1,0 +1,245 @@
+{
+  "book": 3,
+  "section": "1B",
+  "title": "Momentos clave, arrepentimientos e hipótesis",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Momentos decisivos y personalidad",
+      "words": [
+        {
+          "en": "milestone",
+          "es": "hito, momento importante",
+          "img": "🏁"
+        },
+        {
+          "en": "turning point",
+          "es": "punto de quiebre",
+          "img": "🔄"
+        },
+        {
+          "en": "graduate",
+          "es": "graduarse",
+          "img": "🎓"
+        },
+        {
+          "en": "get promoted",
+          "es": "ser ascendido",
+          "img": "📈",
+          "dict": "promote"
+        },
+        {
+          "en": "fall in love",
+          "es": "enamorarse",
+          "img": "❤️",
+          "dict": "fall-in-love"
+        },
+        {
+          "en": "move abroad",
+          "es": "irse a vivir al extranjero",
+          "img": "✈️",
+          "dict": "abroad"
+        },
+        {
+          "en": "mature",
+          "es": "maduro/a",
+          "img": "🧠"
+        },
+        {
+          "en": "rebellious",
+          "es": "rebelde",
+          "img": "🤘"
+        },
+        {
+          "en": "ambitious",
+          "es": "ambicioso/a",
+          "img": "🚀"
+        },
+        {
+          "en": "sensible",
+          "es": "sensato/a",
+          "img": "⚖️"
+        },
+        {
+          "en": "regret",
+          "es": "arrepentirse",
+          "img": "😔"
+        }
+      ],
+      "intro": "Ojo: **sensible** es *sensato*, no *sensible* (sensible = **sensitive**)."
+    },
+    {
+      "type": "grammar",
+      "title": "Time clauses: before, after, once, the moment, as soon as, until, by the time",
+      "explain": "Unen dos acciones en el tiempo. Regla clave: **después de estas palabras no va *will***, aunque hables del futuro; va presente.",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==before / after==",
+            "antes / después de",
+            "==After== I graduated, I moved to Monterrey."
+          ],
+          [
+            "==once==",
+            "una vez que",
+            "==Once== you finish, call me."
+          ],
+          [
+            "==the moment / as soon as==",
+            "en cuanto",
+            "==As soon as== she got the job, she bought a car."
+          ],
+          [
+            "==until==",
+            "hasta que",
+            "I won't leave ==until== you arrive."
+          ],
+          [
+            "==by the time==",
+            "para cuando",
+            "==By the time== I was 25, I had lived in three countries."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I will call you when I ~~will arrive~~.",
+        "right": "I will call you when I ==arrive==."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Arrepentimientos: should (not) have + participio",
+      "explain": "Para decir lo que **debiste** o **no debiste** hacer en el pasado (y ya no se puede cambiar).",
+      "formula": [
+        "should have + V3 → debí haber…",
+        "shouldn't have + V3 → no debí haber…"
+      ],
+      "examples": [
+        {
+          "en": "I ==should have studied== more for the exam.",
+          "es": "Debí haber estudiado más."
+        },
+        {
+          "en": "You ==shouldn't have told== her the secret.",
+          "es": "No debiste haberle dicho el secreto."
+        },
+        {
+          "en": "We ==should have left== earlier. Now we're late.",
+          "es": "Debimos salir más temprano."
+        }
+      ],
+      "tip": "En la conversación suena *should've* (/shud-uv/). Nunca se escribe *should of*.",
+      "common_error": {
+        "wrong": "I should have ~~went~~.",
+        "right": "I should have ==gone==. (participio, no pasado)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Situaciones hipotéticas en el pasado (tercer condicional)",
+      "explain": "Imaginas un pasado distinto: algo **no pasó**, y su resultado tampoco. **If + had + V3, would / could have + V3**.",
+      "formula": [
+        "If + had + participio, would have + participio",
+        "If + had + participio, could have + participio (habría podido)"
+      ],
+      "examples": [
+        {
+          "en": "==If== I ==had known==, I ==would have helped== you.",
+          "es": "Si hubiera sabido, te habría ayudado. (no sabía)"
+        },
+        {
+          "en": "==If== she ==hadn't missed== the bus, she ==could have taken== the exam.",
+          "es": "Si no hubiera perdido el camión, habría podido presentar el examen."
+        },
+        {
+          "en": "Messi ==wouldn't have won== the World Cup ==if== Argentina ==had lost== the final."
+        }
+      ],
+      "tip": "El orden puede invertirse sin cambiar nada: *I would have helped you **if** I had known.* (sin coma)",
+      "common_error": {
+        "wrong": "If I ~~would have known~~…",
+        "right": "If I ==had known==… (*would* nunca va en la parte del *if*)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "UO2op3sVQ5E",
+          "title": "Conditional 3 in English explained easily",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "9:35"
+        },
+        {
+          "youtube": "x4mAWplIlzQ",
+          "title": "Should vs should have en inglés",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "8:08"
+        },
+        {
+          "youtube": "34V9u7lhFAs",
+          "title": "Future time clauses: explicación en español",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "3:23"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-1b"
+    },
+    {
+      "type": "speaking",
+      "title": "Habla de tus momentos clave",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What was a ==turning point== in your life?",
+          "es": "¿Cuál fue un punto de quiebre en tu vida?"
+        },
+        {
+          "who": "B",
+          "en": "==When== I moved to Querétaro. ==As soon as== I arrived, I found a new job.",
+          "es": "Cuando me mudé a Querétaro. En cuanto llegué, encontré trabajo."
+        },
+        {
+          "who": "A",
+          "en": "Do you have any regrets?",
+          "es": "¿Te arrepientes de algo?"
+        },
+        {
+          "who": "B",
+          "en": "I ==should have learned== English earlier. ==If I had started== at 15, I ==would have gotten== better jobs.",
+          "es": "Debí aprender inglés antes. Si hubiera empezado a los 15, habría conseguido mejores trabajos."
+        }
+      ],
+      "items": [
+        "A milestone in my life was when ==…==.",
+        "I should have ==…==.",
+        "If I had ==…==, I would have ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Conditional sentences type III",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if_type3.htm"
+        },
+        {
+          "title": "Conditional perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/conditional_perfect.htm"
+        },
+        {
+          "title": "Should (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+        }
+      ]
+    }
+  ]
+}

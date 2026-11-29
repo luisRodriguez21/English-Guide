@@ -1,0 +1,91 @@
+{
+  "id": "3-9b",
+  "title": "Prefijos, condicionales y wish",
+  "book": 3,
+  "section": "9B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The opposite of *possible* is…",
+      "options": [
+        "unpossible",
+        "impossible",
+        "dispossible"
+      ],
+      "answer": 1,
+      "why": "Antes de **p** va **im-**: impossible."
+    },
+    {
+      "type": "choice",
+      "prompt": "The opposite of *honest* is…",
+      "options": [
+        "unhonest",
+        "dishonest",
+        "inhonest"
+      ],
+      "answer": 1,
+      "why": "**dishonest**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I wouldn't call him ___ it was an emergency.",
+      "options": [
+        "unless",
+        "even if",
+        "only"
+      ],
+      "answer": 0,
+      "why": "A menos que: **unless**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She wouldn't eat insects ___ you paid her.",
+      "options": [
+        "unless",
+        "even if",
+        "only if"
+      ],
+      "answer": 1,
+      "why": "Incluso si: **even if**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If I ___ you, I would apologize.",
+      "options": [
+        "am",
+        "were",
+        "would be"
+      ],
+      "answer": 1,
+      "why": "Se dice **If I were you**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I wish I ___ taller.",
+      "options": [
+        "am",
+        "were",
+        "would be"
+      ],
+      "answer": 1,
+      "why": "Deseo sobre el presente: **wish + pasado** (were)."
+    },
+    {
+      "type": "choice",
+      "prompt": "I wish I ___ that. Now she's angry.",
+      "options": [
+        "didn't say",
+        "hadn't said",
+        "wouldn't say"
+      ],
+      "answer": 1,
+      "why": "Arrepentimiento del pasado: **wish + past perfect**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa con prefijo: He doesn't follow the rules. He ___ (obey) his parents.",
+      "answer": "disobeys",
+      "why": "dis- + obey → **disobeys** (he → -s)."
+    }
+  ]
+}

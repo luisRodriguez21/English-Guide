@@ -1,0 +1,209 @@
+{
+  "book": 3,
+  "section": "13A",
+  "title": "Música y entretenimiento",
+  "blocks": [
+    {
+      "type": "phrasal_verbs",
+      "title": "Expresiones con música y del espectáculo (comunes, pueden no ser las del libro)",
+      "items": [
+        {
+          "verb": "ring a bell",
+          "es": "sonarte (familiar)",
+          "meaning": "sound familiar",
+          "example": "Her name ==rings a bell==."
+        },
+        {
+          "verb": "face the music",
+          "es": "afrontar las consecuencias",
+          "meaning": "accept the results of your actions",
+          "example": "You broke it; now ==face the music==."
+        },
+        {
+          "verb": "play it by ear",
+          "es": "improvisar sobre la marcha",
+          "meaning": "decide as things happen",
+          "example": "Let's ==play it by ear== this weekend."
+        },
+        {
+          "verb": "be music to my ears",
+          "es": "ser música para mis oídos",
+          "meaning": "be great news",
+          "example": "A day off? That's ==music to my ears==!"
+        },
+        {
+          "verb": "steal the show",
+          "es": "robarse el show",
+          "meaning": "get the most attention",
+          "example": "The little girl ==stole the show==."
+        },
+        {
+          "verb": "break a leg",
+          "es": "¡mucha suerte! (antes de actuar)",
+          "meaning": "good luck (to a performer)",
+          "example": "==Break a leg== tonight!"
+        },
+        {
+          "verb": "the show must go on",
+          "es": "el show debe continuar",
+          "meaning": "continue despite problems",
+          "example": "The singer was sick, but ==the show must go on==."
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Música",
+      "words": [
+        {
+          "en": "lyrics",
+          "es": "letra (de canción)",
+          "img": "📝"
+        },
+        {
+          "en": "catchy",
+          "es": "pegajoso/a",
+          "img": "🎶"
+        },
+        {
+          "en": "beat",
+          "es": "ritmo",
+          "img": "🥁"
+        },
+        {
+          "en": "live concert",
+          "es": "concierto en vivo",
+          "img": "🎤",
+          "dict": "live"
+        },
+        {
+          "en": "playlist",
+          "es": "lista de reproducción",
+          "img": "📃"
+        },
+        {
+          "en": "cover",
+          "es": "versión (de otra canción)",
+          "img": "🔁"
+        },
+        {
+          "en": "tune",
+          "es": "melodía",
+          "img": "🎼"
+        },
+        {
+          "en": "band",
+          "es": "banda",
+          "img": "🎸"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Comparativos dobles: the… the…",
+      "explain": "Para decir que **una cosa cambia y otra cambia también**: *mientras más…, más…*",
+      "formula": [
+        "The + comparativo + sujeto + verbo, the + comparativo + sujeto + verbo",
+        "The ==more== you practice, the ==better== you play."
+      ],
+      "examples": [
+        {
+          "en": "==The louder== the music, ==the happier== I am.",
+          "es": "Mientras más fuerte la música, más feliz estoy."
+        },
+        {
+          "en": "==The more== I listen to it, ==the more== I like it."
+        },
+        {
+          "en": "==The sooner, the better.==",
+          "es": "Entre más pronto, mejor."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "will y would para hábitos y verdades generales",
+      "explain": "**will** = hábito típico del presente o algo que siempre pasa. **would** = hábito repetido del pasado.",
+      "examples": [
+        {
+          "en": "My son ==will== listen to the same song 20 times in a row.",
+          "es": "Mi hijo escucha la misma canción 20 veces seguidas (lo hace siempre)."
+        },
+        {
+          "en": "Music ==will== always bring people together."
+        },
+        {
+          "en": "When I was a teenager, I ==would== spend hours making playlists."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "DfFd39RkWIs",
+          "title": "The… the… comparatives",
+          "channel": "BBC Learning English",
+          "duration": "1:01"
+        },
+        {
+          "youtube": "P6qfbVCqiP0",
+          "title": "Usos de “would” en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "8:50"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "3-13a"
+    },
+    {
+      "type": "speaking",
+      "title": "Tus gustos musicales",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What kind of music do you like?",
+          "es": "¿Qué música te gusta?"
+        },
+        {
+          "who": "B",
+          "en": "Anything ==catchy==. ==The more== I hear a song, ==the more== I sing it!",
+          "es": "Cualquier cosa pegajosa. ¡Entre más la oigo, más la canto!"
+        },
+        {
+          "who": "A",
+          "en": "Did you use to go to concerts?",
+          "es": "¿Ibas a conciertos?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. In college, we ==would== go to a ==live concert== every month.",
+          "es": "Sí. En la universidad íbamos a un concierto cada mes."
+        }
+      ],
+      "items": [
+        "The more ==…==, the more ==…==.",
+        "When I was younger, I would ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Comparison of adjectives",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adjektive_steig.htm"
+        },
+        {
+          "title": "Idioms",
+          "url": "https://www.englisch-hilfen.de/en/words/idioms.htm"
+        },
+        {
+          "title": "as… as… phrases",
+          "url": "https://www.englisch-hilfen.de/en/words/phrases_as_as.htm"
+        }
+      ]
+    }
+  ]
+}
