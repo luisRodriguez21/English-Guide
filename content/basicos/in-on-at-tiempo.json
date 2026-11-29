@@ -1,0 +1,75 @@
+{
+  "slug": "in-on-at-tiempo",
+  "order": 119,
+  "icon": "🗓️",
+  "title": "In, on, at (tiempo)",
+  "summary": "Con horas, días, meses y años.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "El embudo del tiempo",
+      "table": {
+        "columns": [
+          "",
+          "Con…",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==at==",
+            "horas y momentos exactos",
+            "at 7:00, at night, at noon"
+          ],
+          [
+            "==on==",
+            "días y fechas",
+            "on Monday, on May 5th, on my birthday"
+          ],
+          [
+            "==in==",
+            "meses, años, estaciones, partes del día",
+            "in June, in 2027, in summer, in the morning"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~in~~ Monday / ~~on~~ the morning / ~~in~~ night",
+        "right": "==on== Monday / ==in== the morning / ==at== night"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "0zty7Tn-i7c",
+          "title": "Preposiciones en inglés: in, on, at",
+          "channel": "Inglés con el Güero",
+          "duration": "12:09"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "4B"
+        ],
+        [
+          1,
+          "7B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Prepositions with expressions of time",
+          "url": "https://www.englisch-hilfen.de/en/grammar/preposition_time.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

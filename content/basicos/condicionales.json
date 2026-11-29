@@ -1,0 +1,98 @@
+{
+  "slug": "condicionales",
+  "order": 124,
+  "icon": "🔀",
+  "title": "Condicionales (if)",
+  "summary": "Los 4 tipos en una tabla.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Los condicionales",
+      "table": {
+        "columns": [
+          "Tipo",
+          "Para",
+          "Fórmula",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==0==",
+            "verdades",
+            "If + presente, presente",
+            "If you heat ice, it melts."
+          ],
+          [
+            "==1==",
+            "posible en el futuro",
+            "If + presente, will + verbo",
+            "If it rains, I'll stay home."
+          ],
+          [
+            "==2==",
+            "imaginario ahora",
+            "If + pasado, would + verbo",
+            "If I had money, I would travel."
+          ],
+          [
+            "==3==",
+            "pasado que no pasó",
+            "If + had + V3, would have + V3",
+            "If I had studied, I would have passed."
+          ]
+        ]
+      },
+      "tip": "Después de *if* **nunca** va *will* ni *would*. Se dice *If I **were** you…*",
+      "common_error": {
+        "wrong": "If it ~~will rain~~…",
+        "right": "If it ==rains==…"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "ahobuit-Fd0",
+          "title": "Primera condicional en inglés",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "1:56"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "7A"
+        ],
+        [
+          3,
+          "1B"
+        ],
+        [
+          3,
+          "9B"
+        ],
+        [
+          3,
+          "10A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Conditional sentences",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if.htm"
+        },
+        {
+          "title": "Zero conditional",
+          "url": "https://www.englisch-hilfen.de/en/grammar/zero_conditional.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

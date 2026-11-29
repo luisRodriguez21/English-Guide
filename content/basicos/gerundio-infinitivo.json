@@ -1,0 +1,83 @@
+{
+  "slug": "gerundio-infinitivo",
+  "order": 126,
+  "icon": "⚖️",
+  "title": "Gerundio o infinitivo",
+  "summary": "-ing o to + verbo.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Cuándo va cada uno",
+      "examples": [
+        {
+          "en": "I enjoy ==reading==."
+        },
+        {
+          "en": "I want ==to learn== English."
+        }
+      ],
+      "table": {
+        "columns": [
+          "+ -ing",
+          "+ to + verbo"
+        ],
+        "rows": [
+          [
+            "enjoy, avoid, finish, mind, keep, can't stand",
+            "want, need, decide, hope, plan, would like"
+          ],
+          [
+            "después de preposición: good **at** dancing",
+            "después de adjetivo: easy **to** learn"
+          ],
+          [
+            "como sujeto: **Swimming** is fun.",
+            "para propósito: I came **to** help."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I enjoy ~~to read~~. / I want ~~learning~~.",
+        "right": "I enjoy ==reading==. / I want ==to learn==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "L81qZzPMZYk",
+          "title": "Verbos en inglés: infinitivo vs. gerundio",
+          "channel": "Inglés con el Güero",
+          "duration": "15:12"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "2B"
+        ],
+        [
+          3,
+          "4B"
+        ],
+        [
+          3,
+          "10B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Infinitive or gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

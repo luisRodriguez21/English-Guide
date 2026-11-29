@@ -1,0 +1,80 @@
+{
+  "slug": "there-is",
+  "order": 116,
+  "icon": "📍",
+  "title": "There is / there are",
+  "summary": "Cómo decir “hay”.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Hay",
+      "table": {
+        "columns": [
+          "",
+          "Uno",
+          "Varios"
+        ],
+        "rows": [
+          [
+            "+",
+            "There ==is== a bank.",
+            "There ==are== two banks."
+          ],
+          [
+            "–",
+            "There ==isn't a== park.",
+            "There ==aren't any== parks."
+          ],
+          [
+            "?",
+            "==Is there a== gym?",
+            "==Are there any== cafés?"
+          ],
+          [
+            "pasado",
+            "There ==was==…",
+            "There ==were==…"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~Have~~ a lot of people.",
+        "right": "==There are== a lot of people."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "iI_-rzo6cOE",
+          "title": "Cómo usar there is y there are en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "13:03"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "5B"
+        ],
+        [
+          1,
+          "13A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "there is / there are",
+          "url": "https://www.englisch-hilfen.de/en/grammar/there_is_there_are.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

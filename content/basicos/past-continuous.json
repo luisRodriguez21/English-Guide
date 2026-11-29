@@ -1,0 +1,64 @@
+{
+  "slug": "past-continuous",
+  "order": 105,
+  "icon": "⏯️",
+  "title": "Past continuous",
+  "summary": "Lo que estaba pasando.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "Para una acción **en progreso** en el pasado; muchas veces otra acción corta la interrumpe.",
+      "formula": [
+        "was / were + -ing",
+        "I ==was sleeping== when the phone ==rang==."
+      ],
+      "examples": [
+        {
+          "en": "At 9 p.m. we ==were watching== TV."
+        },
+        {
+          "en": "She ==was driving== when it started to rain."
+        },
+        {
+          "en": "What ==were== you ==doing==?"
+        }
+      ],
+      "tip": "**while** + acción larga (continuo) · **when** + acción corta (pasado simple)."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "VLj-Dbz-CWk",
+          "title": "Past simple vs past continuous",
+          "channel": "Clases de inglés en español",
+          "duration": "6:31"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "8B"
+        ],
+        [
+          2,
+          "12B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Past progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_prog.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

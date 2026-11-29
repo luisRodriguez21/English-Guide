@@ -1,0 +1,83 @@
+{
+  "slug": "posesivos",
+  "order": 113,
+  "icon": "🔐",
+  "title": "Posesivos: my, mine, 's",
+  "summary": "De quién es algo.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Tres formas de decir “de quién es”",
+      "examples": [
+        {
+          "en": "Is this ==your== phone? — No, it's ==hers==."
+        },
+        {
+          "en": "==Their== house is bigger than ==ours==."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Forma",
+          "Va…",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==my, your, his, her, its, our, their==",
+            "antes de la cosa",
+            "This is ==my== car."
+          ],
+          [
+            "==mine, yours, his, hers, ours, theirs==",
+            "sola, sin la cosa",
+            "The car is ==mine==."
+          ],
+          [
+            "nombre + =='s==",
+            "con personas",
+            "==Ana's== car / my ==parents'== house"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "the car ~~of my brother~~ / ~~it's~~ color",
+        "right": "==my brother's== car / ==its== color (sin apóstrofo)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "8CizVFqoBxs",
+          "title": "Adjetivos posesivos y pronombres posesivos",
+          "channel": "Inglés con el Güero",
+          "duration": "15:48"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "4A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Possessive pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pronomen.htm"
+        },
+        {
+          "title": "s-genitive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/genitiv.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

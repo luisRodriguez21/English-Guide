@@ -1,0 +1,48 @@
+{
+  "slug": "used-to",
+  "order": 109,
+  "icon": "🕹️",
+  "title": "Used to",
+  "summary": "Lo que hacías antes y ya no.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "**used to + verbo** = hábitos o estados del pasado que **ya no** son así. En español: *jugaba, vivía, tenía*.",
+      "formula": [
+        "+ I ==used to== play soccer.",
+        "– I ==didn't use to== like coffee.",
+        "? ==Did== you ==use to== live here?"
+      ],
+      "common_error": {
+        "wrong": "Did you ~~used to~~…?",
+        "right": "Did you ==use to==…? (sin -d con *did*)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "kR003tewFXQ",
+          "title": "Usos de “used to” en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "8:22"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "3A"
+        ],
+        [
+          3,
+          "8B"
+        ]
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

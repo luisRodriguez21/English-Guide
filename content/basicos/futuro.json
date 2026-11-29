@@ -1,0 +1,96 @@
+{
+  "slug": "futuro",
+  "order": 107,
+  "icon": "⏭️",
+  "title": "El futuro: will y going to",
+  "summary": "Cuándo usar cada uno.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Will o going to",
+      "examples": [
+        {
+          "en": "==Will== you marry me? — Yes, I ==will==!"
+        },
+        {
+          "en": "We=='re going to== move next month."
+        }
+      ],
+      "table": {
+        "columns": [
+          "",
+          "will",
+          "going to"
+        ],
+        "rows": [
+          [
+            "Uso",
+            "decisión del momento, predicción, promesa",
+            "plan ya decidido, algo que se ve venir"
+          ],
+          [
+            "Ejemplo",
+            "I=='ll== help you!",
+            "I=='m going to== study medicine."
+          ],
+          [
+            "Ejemplo",
+            "I think it ==will== rain.",
+            "Look at those clouds! It=='s going to== rain."
+          ]
+        ]
+      },
+      "tip": "También puedes usar el **present continuous** para planes con fecha: *I'm flying to Lima on Friday.*",
+      "common_error": {
+        "wrong": "I ~~will to go~~. / I ~~going to~~ go.",
+        "right": "I ==will go==. / I=='m going to== go."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "P5NFYbzr2xI",
+          "title": "Will vs. going to: differences",
+          "channel": "Mr. Rivera",
+          "duration": "12:57"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "7B"
+        ],
+        [
+          2,
+          "2A"
+        ],
+        [
+          2,
+          "5A"
+        ],
+        [
+          3,
+          "1A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "will-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/will_fut.htm"
+        },
+        {
+          "title": "going to-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/going_to.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

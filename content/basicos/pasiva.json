@@ -1,0 +1,90 @@
+{
+  "slug": "pasiva",
+  "order": 125,
+  "icon": "🔄",
+  "title": "La voz pasiva",
+  "summary": "Cuando importa la acción, no quién la hace.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "**be + participio (V3)**. Solo cambia el tiempo de *be*.",
+      "examples": [
+        {
+          "en": "*Coco* ==was made by== Pixar.",
+          "es": "con **by** dices quién lo hizo"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "presente",
+            "English ==is spoken== here."
+          ],
+          [
+            "pasado",
+            "The house ==was built== in 1900."
+          ],
+          [
+            "present perfect",
+            "My phone ==has been stolen==."
+          ],
+          [
+            "futuro",
+            "It ==will be finished== tomorrow."
+          ],
+          [
+            "con modal",
+            "It ==can be done==."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "The car ~~was repair~~.",
+        "right": "The car ==was repaired==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "lqcckrGGUm8",
+          "title": "Voz pasiva en inglés: aprende a usarla correctamente",
+          "channel": "Inglés con el Güero",
+          "duration": "15:47"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "8A"
+        ],
+        [
+          3,
+          "3A"
+        ],
+        [
+          3,
+          "7B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Passive voice",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passive.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

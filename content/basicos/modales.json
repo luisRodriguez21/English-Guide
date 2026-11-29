@@ -1,0 +1,109 @@
+{
+  "slug": "modales",
+  "order": 110,
+  "icon": "🔑",
+  "title": "Modales: can, should, must…",
+  "summary": "Poder, deber, tener que, quizá.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Los modales más usados",
+      "explain": "Van con el verbo **en base**, sin *to* y sin *-s*: *She **can** swim* (no *cans*, no *can to*).",
+      "table": {
+        "columns": [
+          "Modal",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==can / can't==",
+            "poder, saber hacer",
+            "I ==can== swim."
+          ],
+          [
+            "==could==",
+            "podía / podría (cortés)",
+            "==Could== you help me?"
+          ],
+          [
+            "==should==",
+            "debería (consejo)",
+            "You ==should== rest."
+          ],
+          [
+            "==must==",
+            "debe (obligación fuerte / deducción)",
+            "You ==must== wear a seatbelt."
+          ],
+          [
+            "==have to==",
+            "tener que",
+            "I ==have to== work tomorrow."
+          ],
+          [
+            "==don't have to==",
+            "no es necesario",
+            "You ==don't have to== pay."
+          ],
+          [
+            "==might / may==",
+            "quizá",
+            "It ==might== rain."
+          ],
+          [
+            "==would like==",
+            "me gustaría",
+            "I=='d like== a coffee."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "She ~~cans~~ dance. / You should ~~to~~ go.",
+        "right": "She ==can== dance. / You should ==go==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "-r67MzBrdE0",
+          "title": "Verbos modales en inglés: cómo y cuándo usarlos",
+          "channel": "Inglés con el Güero",
+          "duration": "22:14"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "7A"
+        ],
+        [
+          1,
+          "14B"
+        ],
+        [
+          2,
+          "5A"
+        ],
+        [
+          2,
+          "9B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Modals",
+          "url": "https://www.englisch-hilfen.de/en/grammar/hilfsverben1.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

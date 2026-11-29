@@ -1,0 +1,78 @@
+{
+  "slug": "this-that",
+  "order": 115,
+  "icon": "👉",
+  "title": "This, that, these, those",
+  "summary": "Este, ese, estos, esos.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Cerca o lejos, uno o varios",
+      "examples": [
+        {
+          "en": "==This== is my friend Ana."
+        },
+        {
+          "en": "Are ==those== your keys?"
+        }
+      ],
+      "table": {
+        "columns": [
+          "",
+          "Cerca",
+          "Lejos"
+        ],
+        "rows": [
+          [
+            "Uno",
+            "==this==",
+            "==that=="
+          ],
+          [
+            "Varios",
+            "==these==",
+            "==those=="
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "vNy4xYiG7q8",
+          "title": "Explicación de this, that, these, those",
+          "channel": "Inglés Paso a Paso con Lucie",
+          "duration": "8:50"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "1A"
+        ],
+        [
+          1,
+          "1B"
+        ],
+        [
+          1,
+          "2B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "this, that, these, those",
+          "url": "https://www.englisch-hilfen.de/en/grammar/this_that.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

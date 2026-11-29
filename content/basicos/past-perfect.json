@@ -1,0 +1,60 @@
+{
+  "slug": "past-perfect",
+  "order": 108,
+  "icon": "⏪",
+  "title": "Past perfect",
+  "summary": "Lo que había pasado antes de otra cosa.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "**had + V3**. Marca la acción **más antigua** cuando hablas de dos cosas en el pasado.",
+      "examples": [
+        {
+          "en": "When I arrived, the class ==had started==.",
+          "es": "Cuando llegué, la clase ya había empezado."
+        },
+        {
+          "en": "She ==had never flown== before that trip."
+        },
+        {
+          "en": "I realized I ==had left== my keys at home."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Jci-MgO5M50",
+          "title": "Pasado perfecto en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "16:20"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "12B"
+        ],
+        [
+          3,
+          "1B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Past perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_perfect.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

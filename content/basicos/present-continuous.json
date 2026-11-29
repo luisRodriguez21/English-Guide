@@ -1,0 +1,78 @@
+{
+  "slug": "present-continuous",
+  "order": 103,
+  "icon": "▶️",
+  "title": "Present continuous",
+  "summary": "Lo que está pasando ahora.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "Para lo que pasa **en este momento** o **estos días**, y para planes ya arreglados.",
+      "formula": [
+        "+ I=='m working== / She=='s working==",
+        "– I=='m not working== / They ==aren't working==",
+        "? ==Are== you ==working==?"
+      ],
+      "examples": [
+        {
+          "en": "Look! It=='s raining==."
+        },
+        {
+          "en": "I=='m studying== English this year."
+        },
+        {
+          "en": "We=='re having== dinner with my parents tonight.",
+          "es": "plan arreglado"
+        }
+      ],
+      "tip": "Palabras pista: *now, right now, at the moment, look!, listen!*",
+      "common_error": {
+        "wrong": "I ~~working~~. / I ~~am work~~.",
+        "right": "I=='m working==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "oqT3evE9k14",
+          "title": "Present continuous in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:04"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "4A"
+        ],
+        [
+          1,
+          "4B"
+        ],
+        [
+          1,
+          "11B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Present progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_pro.htm"
+        },
+        {
+          "title": "Simple present vs present progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/simple_present_progressive_contrasted.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

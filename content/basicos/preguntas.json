@@ -1,0 +1,152 @@
+{
+  "slug": "preguntas",
+  "order": 120,
+  "icon": "❓",
+  "title": "Cómo hacer preguntas",
+  "summary": "Wh- words y el auxiliar correcto.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Palabras para preguntar",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Pregunta por",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "what",
+            "qué / cuál",
+            "What is your name?"
+          ],
+          [
+            "where",
+            "dónde",
+            "Where do you live?"
+          ],
+          [
+            "when",
+            "cuándo",
+            "When is your birthday?"
+          ],
+          [
+            "who",
+            "quién",
+            "Who is that?"
+          ],
+          [
+            "why",
+            "por qué",
+            "Why are you sad?"
+          ],
+          [
+            "how",
+            "cómo",
+            "How are you?"
+          ],
+          [
+            "how much / many",
+            "cuánto(s)",
+            "How much is it?"
+          ],
+          [
+            "how old",
+            "edad",
+            "How old are you?"
+          ],
+          [
+            "which",
+            "cuál (entre opciones)",
+            "Which one do you want?"
+          ],
+          [
+            "whose",
+            "de quién",
+            "Whose phone is this?"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "El orden",
+      "explain": "Palabra Wh- + **auxiliar** + sujeto + verbo. El auxiliar depende del tiempo.",
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Auxiliar",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "con be",
+            "am / is / are / was",
+            "Where ==is== she?"
+          ],
+          [
+            "presente",
+            "do / does",
+            "What ==do== you ==do==?"
+          ],
+          [
+            "pasado",
+            "did",
+            "Where ==did== you ==go==?"
+          ],
+          [
+            "con modal",
+            "can / will / should",
+            "What ==can== I ==do==?"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Where ~~you live~~? / What ~~you did~~?",
+        "right": "Where ==do you live==? / What ==did you do==?"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "SB88z7v_MgI",
+          "title": "WH-questions with the verb to be",
+          "channel": "Aprende Ingles con Karina",
+          "duration": "5:19"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "3A"
+        ],
+        [
+          1,
+          "5A"
+        ],
+        [
+          1,
+          "9B"
+        ],
+        [
+          2,
+          "3B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Word order: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/frage.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

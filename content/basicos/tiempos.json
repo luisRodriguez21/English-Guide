@@ -1,0 +1,116 @@
+{
+  "slug": "tiempos",
+  "order": 100,
+  "icon": "🕰️",
+  "title": "Los tiempos en una tabla",
+  "summary": "Todos los tiempos verbales en una sola página.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Los tiempos verbales",
+      "explain": "Cada tiempo en una línea: **para qué sirve**, cómo se forma y un ejemplo con *work*.",
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Para qué",
+          "Fórmula",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==Present simple==",
+            "rutinas, verdades",
+            "verbo / verbo-s",
+            "I ==work== every day."
+          ],
+          [
+            "==Present continuous==",
+            "ahora mismo",
+            "am/is/are + -ing",
+            "I=='m working== now."
+          ],
+          [
+            "==Past simple==",
+            "pasado terminado",
+            "verbo-ed / irregular",
+            "I ==worked== yesterday."
+          ],
+          [
+            "==Past continuous==",
+            "en progreso en el pasado",
+            "was/were + -ing",
+            "I ==was working== at 8."
+          ],
+          [
+            "==Present perfect==",
+            "experiencia / hasta hoy",
+            "have/has + V3",
+            "I=='ve worked== here for 2 years."
+          ],
+          [
+            "==Present perfect continuous==",
+            "duración hasta hoy",
+            "have/has been + -ing",
+            "I=='ve been working== all day."
+          ],
+          [
+            "==Past perfect==",
+            "antes de otro pasado",
+            "had + V3",
+            "I ==had worked== before I studied."
+          ],
+          [
+            "==Future (will)==",
+            "decisión, predicción",
+            "will + verbo",
+            "I=='ll work== tomorrow."
+          ],
+          [
+            "==Future (going to)==",
+            "plan decidido",
+            "am/is/are going to + verbo",
+            "I=='m going to work== on Saturday."
+          ],
+          [
+            "==Future continuous==",
+            "en progreso en el futuro",
+            "will be + -ing",
+            "I=='ll be working== at 9."
+          ],
+          [
+            "==Future perfect==",
+            "terminado antes de un momento futuro",
+            "will have + V3",
+            "I=='ll have worked== 10 years by 2030."
+          ]
+        ]
+      },
+      "tip": "Para elegir, pregúntate: ¿**cuándo** pasa? y ¿está **terminado** o **en progreso**?"
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "3QbIBHSSYdU",
+          "title": "How to differentiate the present: simple, continuous, perfect",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "11:44"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "English tenses (table)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/english_tenses.htm"
+        },
+        {
+          "title": "When to use which tense?",
+          "url": "https://www.englisch-hilfen.de/en/grammar/when_which_tense.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

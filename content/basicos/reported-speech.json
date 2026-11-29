@@ -1,0 +1,80 @@
+{
+  "slug": "reported-speech",
+  "order": 128,
+  "icon": "💬",
+  "title": "Reported speech",
+  "summary": "Contar lo que alguien dijo.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Cómo funciona",
+      "explain": "Con **said / told + persona**, el tiempo **retrocede** un paso.",
+      "table": {
+        "columns": [
+          "Dijo",
+          "Se reporta"
+        ],
+        "rows": [
+          [
+            "\"I am tired.\"",
+            "She said she ==was== tired."
+          ],
+          [
+            "\"I will call.\"",
+            "He said he ==would== call."
+          ],
+          [
+            "\"I saw it.\"",
+            "She said she ==had seen== it."
+          ],
+          [
+            "\"Call me.\"",
+            "He told me ==to call== him."
+          ],
+          [
+            "\"Are you OK?\"",
+            "She asked ==if I was== OK."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "She ~~said me~~… / He asked where ~~did I live~~.",
+        "right": "She ==told me==… / He asked where ==I lived==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "HLFqFIjelFg",
+          "title": "Reported speech explained simply",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "3:51"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "10A"
+        ],
+        [
+          3,
+          "6B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Reported speech: statements",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

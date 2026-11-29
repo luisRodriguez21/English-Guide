@@ -1,0 +1,77 @@
+{
+  "slug": "present-perfect",
+  "order": 106,
+  "icon": "✅",
+  "title": "Present perfect",
+  "summary": "Experiencias y cosas que llegan hasta hoy.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "**have / has + participio (V3)**. Para experiencias **sin decir cuándo**, y para algo que empezó en el pasado y **sigue**.",
+      "formula": [
+        "+ I=='ve been== to Cancún. / She=='s lived== here for 5 years.",
+        "– I ==haven't finished== yet.",
+        "? ==Have== you ever ==eaten== sushi?"
+      ],
+      "examples": [
+        {
+          "en": "I=='ve never seen== snow."
+        },
+        {
+          "en": "We=='ve known== each other ==since== 2015."
+        },
+        {
+          "en": "==Has== the movie ==started==? — Yes, it ==has==."
+        }
+      ],
+      "tip": "Pistas: *ever, never, already, yet, just, for, since*. Si dices **cuándo** (*yesterday*), usa pasado simple.",
+      "common_error": {
+        "wrong": "I ~~have seen~~ him yesterday.",
+        "right": "I ==saw== him yesterday."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "N9V48CLLS6g",
+          "title": "Present perfect in English explained in Spanish",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:10"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "14A"
+        ],
+        [
+          3,
+          "4A"
+        ],
+        [
+          3,
+          "7A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Present perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf.htm"
+        },
+        {
+          "title": "Present perfect vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

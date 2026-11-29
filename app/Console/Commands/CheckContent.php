@@ -65,6 +65,7 @@ class CheckContent extends Command
                     'videos' => $this->requireList($at, $b, 'items', ['youtube', 'title', 'channel']),
                     'links' => $this->requireList($at, $b, 'items', ['title', 'url']),
                     'video' => empty($b['src']) ? $this->fail_($at, 'falta "src"') : null,
+                    'related' => collect($b['items'] ?? [])->each(fn ($r) => $content->section($r[0], $r[1]) ? null : $this->fail_($at, "la sección {$r[0]}-{$r[1]} no existe")) && false ?: null,
                     'diagram' => view()->exists('diagrams.'.($b['svg'] ?? '')) ? null : $this->fail_($at, "no existe el dibujo resources/views/diagrams/{$b['svg']}.blade.php"),
                     default => $this->fail_($at, "tipo de bloque desconocido \"{$b['type']}\""),
                 };
@@ -135,13 +136,21 @@ class CheckContent extends Command
     private function checkOnline(array $links, array $videos): void
     {
         $this->info('Comprobando '.count($links).' enlaces y '.count($videos).' videos…');
-        foreach (array_chunk(array_keys($links), 15) as $chunk) {
+        foreach (array_chunk(array_keys($links), 8) as $chunk) {
             $responses = Http::pool(fn (Pool $pool) => array_map(
                 fn ($url) => $pool->as($url)->withHeaders(['User-Agent' => 'Mozilla/5.0'])->withoutRedirecting()->timeout(15)->get($url),
                 $chunk
             ));
             foreach ($responses as $url => $res) {
                 $status = $res instanceof \Throwable ? 'sin respuesta' : $res->status();
+                if ($status !== 200) {
+                    // Segundo intento, uno por uno: algunos sitios cortan muchas peticiones seguidas.
+                    try {
+                        $status = Http::withHeaders(['User-Agent' => 'Mozilla/5.0'])->withoutRedirecting()->timeout(20)->get($url)->status();
+                    } catch (\Throwable) {
+                        $status = 'sin respuesta';
+                    }
+                }
                 if ($status !== 200) {
                     $this->fail_($links[$url], "enlace roto o redirigido ($status): $url");
                 }

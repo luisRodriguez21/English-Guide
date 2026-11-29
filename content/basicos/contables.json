@@ -1,0 +1,90 @@
+{
+  "slug": "contables",
+  "order": 121,
+  "icon": "🧮",
+  "title": "Much, many, some, any",
+  "summary": "Contables e incontables.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Contable o incontable",
+      "table": {
+        "columns": [
+          "",
+          "Contables (apples)",
+          "Incontables (water)"
+        ],
+        "rows": [
+          [
+            "¿cuánto?",
+            "==How many== apples?",
+            "==How much== water?"
+          ],
+          [
+            "mucho",
+            "==many== / a lot of",
+            "==much== / a lot of"
+          ],
+          [
+            "poco",
+            "==a few==",
+            "==a little=="
+          ],
+          [
+            "algo de (+)",
+            "==some== apples",
+            "==some== water"
+          ],
+          [
+            "nada de (– / ?)",
+            "not ==any== apples",
+            "not ==any== water"
+          ]
+        ]
+      },
+      "tip": "**a lot of** sirve para los dos. *much* y *many* se usan más en negativos y preguntas."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "WcXgZvTUQ9M",
+          "title": "How much vs. how many en inglés",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "13:31"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "6B"
+        ],
+        [
+          1,
+          "13A"
+        ],
+        [
+          2,
+          "3B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "much, many",
+          "url": "https://www.englisch-hilfen.de/en/grammar/much_many.htm"
+        },
+        {
+          "title": "some / any",
+          "url": "https://www.englisch-hilfen.de/en/grammar/some_any.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

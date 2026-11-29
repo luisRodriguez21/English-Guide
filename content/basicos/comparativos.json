@@ -1,0 +1,106 @@
+{
+  "slug": "comparativos",
+  "order": 123,
+  "icon": "📏",
+  "title": "Comparativos y superlativos",
+  "summary": "Más… que, el más…",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Reglas",
+      "examples": [
+        {
+          "en": "Mexico City is ==bigger than== Monterrey."
+        },
+        {
+          "en": "This is ==the best== taco in town."
+        },
+        {
+          "en": "My car is ==as old as== yours.",
+          "es": "igualdad: as… as"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Adjetivo",
+          "Comparativo",
+          "Superlativo"
+        ],
+        "rows": [
+          [
+            "corto: tall",
+            "taller than",
+            "the tallest"
+          ],
+          [
+            "termina en y: easy",
+            "easier than",
+            "the easiest"
+          ],
+          [
+            "largo: expensive",
+            "more expensive than",
+            "the most expensive"
+          ],
+          [
+            "good",
+            "better than",
+            "the best"
+          ],
+          [
+            "bad",
+            "worse than",
+            "the worst"
+          ],
+          [
+            "far",
+            "farther than",
+            "the farthest"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "~~more big~~ / ~~the most good~~",
+        "right": "==bigger== / ==the best=="
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "x2_-XmYDH04",
+          "title": "¿Qué son los comparativos y superlativos en inglés?",
+          "channel": "Inglés con el Güero",
+          "duration": "20:50"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "10B"
+        ],
+        [
+          2,
+          "1B"
+        ],
+        [
+          2,
+          "4A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Comparison of adjectives",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adjektive_steig.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

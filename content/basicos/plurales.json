@@ -1,0 +1,79 @@
+{
+  "slug": "plurales",
+  "order": 117,
+  "icon": "👥",
+  "title": "Plurales",
+  "summary": "Cómo se forma el plural.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Reglas",
+      "table": {
+        "columns": [
+          "Regla",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "+ s",
+            "book → books"
+          ],
+          [
+            "+ es (s, sh, ch, x, o)",
+            "bus → buses, watch → watches, tomato → tomatoes"
+          ],
+          [
+            "y → ies",
+            "city → cities"
+          ],
+          [
+            "f / fe → ves",
+            "knife → knives"
+          ],
+          [
+            "irregulares",
+            "man → men, woman → women, child → children, person → people, tooth → teeth, foot → feet, mouse → mice"
+          ],
+          [
+            "iguales",
+            "fish, sheep"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "QWvx1czzG4Y",
+          "title": "Singular y plural en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "7:37"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "1B"
+        ],
+        [
+          1,
+          "10B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Plural of nouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/plural.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

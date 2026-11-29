@@ -1,0 +1,93 @@
+{
+  "slug": "to-be",
+  "order": 101,
+  "icon": "🟰",
+  "title": "El verbo to be",
+  "summary": "Ser y estar: am, is, are, was, were.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "**to be** = **ser** y **estar** a la vez. También se usa para la edad, el hambre o el frío: *I'm 30*, *I'm hungry*.",
+      "examples": [
+        {
+          "en": "She ==is== a doctor. They ==are== at home."
+        },
+        {
+          "en": "I ==am not== tired. / He ==isn't== here.",
+          "es": "negativo: + not"
+        },
+        {
+          "en": "==Are== you OK? — Yes, I ==am==. / ==Was== it fun? — No, it ==wasn't==.",
+          "es": "pregunta: el verbo va primero"
+        }
+      ],
+      "table": {
+        "columns": [
+          "",
+          "Presente",
+          "Pasado"
+        ],
+        "rows": [
+          [
+            "I",
+            "==am== (I'm)",
+            "==was=="
+          ],
+          [
+            "he / she / it",
+            "==is== (he's)",
+            "==was=="
+          ],
+          [
+            "you / we / they",
+            "==are== (you're)",
+            "==were=="
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I ~~have~~ 25 years. / ~~Is~~ cold.",
+        "right": "I ==am== 25 (years old). / ==It's== cold."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "xeoYcCAnQlU",
+          "title": "Sentences with the verb to be",
+          "channel": "Ingles Fácil - ALEMA",
+          "duration": "6:03"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "2A"
+        ],
+        [
+          1,
+          "3A"
+        ],
+        [
+          1,
+          "9B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "The verb be",
+          "url": "https://www.englisch-hilfen.de/en/grammar/be.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

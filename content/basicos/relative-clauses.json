@@ -1,0 +1,90 @@
+{
+  "slug": "relative-clauses",
+  "order": 127,
+  "icon": "🔗",
+  "title": "Who, which, that, where, whose",
+  "summary": "Para unir ideas y describir.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Pronombres relativos",
+      "table": {
+        "columns": [
+          "Palabra",
+          "Para",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "who",
+            "personas",
+            "The man ==who== called you."
+          ],
+          [
+            "which",
+            "cosas",
+            "The book ==which== I read."
+          ],
+          [
+            "that",
+            "personas o cosas",
+            "The app ==that== I use."
+          ],
+          [
+            "where",
+            "lugares",
+            "The city ==where== I was born."
+          ],
+          [
+            "whose",
+            "posesión",
+            "The girl ==whose== dog is lost."
+          ],
+          [
+            "when",
+            "tiempo",
+            "The day ==when== we met."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "cpLnfqOas8Y",
+          "title": "Cómo usar las defining and non-defining clauses",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:03"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          2,
+          "9A"
+        ],
+        [
+          3,
+          "3A"
+        ],
+        [
+          3,
+          "8A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Relative pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/who_which.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "past-simple",
+  "order": 104,
+  "icon": "⏮️",
+  "title": "Past simple",
+  "summary": "Lo que pasó y terminó.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué es",
+      "explain": "Para acciones **terminadas** en el pasado. Regulares: **-ed**. Irregulares: de memoria. Preguntas y negativos con **did** + verbo base.",
+      "formula": [
+        "+ I ==worked== / I ==went==",
+        "– I ==didn't work== / I ==didn't go==",
+        "? ==Did== you ==work==? — Yes, I ==did==."
+      ],
+      "examples": [
+        {
+          "en": "We ==visited== Oaxaca last year."
+        },
+        {
+          "en": "I ==saw== a great movie yesterday."
+        },
+        {
+          "en": "==Did== you ==call== her? — No, I ==didn't==."
+        }
+      ],
+      "tip": "Palabras pista: *yesterday, last week, ago, in 2020*.",
+      "common_error": {
+        "wrong": "Did you ~~went~~? / I didn't ~~saw~~.",
+        "right": "Did you ==go==? / I didn't ==see==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "3jWLMZrTzyQ",
+          "title": "Simple past: regular and irregular verbs",
+          "channel": "Ingles Fácil - ALEMA",
+          "duration": "18:55"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "9A"
+        ],
+        [
+          1,
+          "9B"
+        ],
+        [
+          1,
+          "12B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/sim_past.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

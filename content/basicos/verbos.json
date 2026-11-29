@@ -1,6 +1,6 @@
 {
   "slug": "verbos",
-  "order": 20,
+  "order": 111,
   "icon": "🏃",
   "title": "Verbos más usados",
   "summary": "Los verbos irregulares que más se usan, en sus tres formas.",
@@ -339,5 +339,6 @@
         }
       ]
     }
-  ]
+  ],
+  "group": "gramatica"
 }

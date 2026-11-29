@@ -1,0 +1,92 @@
+{
+  "slug": "frecuencia",
+  "order": 122,
+  "icon": "📊",
+  "title": "Adverbios de frecuencia",
+  "summary": "Always, usually, sometimes, never…",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Qué tan seguido",
+      "explain": "Van **antes del verbo** pero **después de be**.",
+      "examples": [
+        {
+          "en": "I ==always== have breakfast."
+        },
+        {
+          "en": "She is ==never== late."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Adverbio",
+          "%"
+        ],
+        "rows": [
+          [
+            "always",
+            "100 %"
+          ],
+          [
+            "usually",
+            "80 %"
+          ],
+          [
+            "often",
+            "60 %"
+          ],
+          [
+            "sometimes",
+            "40 %"
+          ],
+          [
+            "rarely / hardly ever",
+            "10 %"
+          ],
+          [
+            "never",
+            "0 %"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I eat ~~always~~ rice.",
+        "right": "I ==always eat== rice."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "70aq3hZhrXw",
+          "title": "Adverbs of frequency in the simple present",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "11:53"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "6B"
+        ],
+        [
+          1,
+          "12A"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Adverbs of frequency",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adverbien1.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}

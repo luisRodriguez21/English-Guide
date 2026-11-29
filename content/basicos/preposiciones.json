@@ -1,6 +1,6 @@
 {
   "slug": "preposiciones",
-  "order": 22,
+  "order": 118,
   "icon": "📦",
   "title": "Preposiciones de lugar",
   "summary": "Dónde está algo: in, on, under, next to…",
@@ -115,5 +115,6 @@
         }
       ]
     }
-  ]
+  ],
+  "group": "gramatica"
 }

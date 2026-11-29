@@ -1,6 +1,6 @@
 {
   "slug": "pronombres",
-  "order": 21,
+  "order": 112,
   "icon": "🙋",
   "title": "Pronombres",
   "summary": "Yo, mi, mío… en una sola tabla.",
@@ -106,5 +106,6 @@
         }
       ]
     }
-  ]
+  ],
+  "group": "gramatica"
 }

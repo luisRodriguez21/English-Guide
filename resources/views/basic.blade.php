@@ -2,7 +2,7 @@
 
 @section('content')
 @php
-    $jumpLabels = ['vocabulary' => 'Vocabulario', 'grammar' => 'Reglas', 'diagram' => 'Dibujo', 'videos' => 'Video', 'speaking' => 'Frases', 'links' => 'Más práctica'];
+    $jumpLabels = ['vocabulary' => 'Vocabulario', 'grammar' => 'Reglas', 'diagram' => 'Dibujo', 'videos' => 'Video', 'speaking' => 'Frases', 'related' => 'En los libros', 'links' => 'Más práctica'];
     $jumps = collect($basic['blocks'])->pluck('type')->unique()->filter(fn ($t) => isset($jumpLabels[$t]))->map(fn ($t) => [$t, $jumpLabels[$t]])->values();
 @endphp
 <div class="wrap">

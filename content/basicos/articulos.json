@@ -1,0 +1,84 @@
+{
+  "slug": "articulos",
+  "order": 114,
+  "icon": "🅰️",
+  "title": "Artículos: a, an, the",
+  "summary": "Cuándo usar cada uno (o ninguno).",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "a / an / the / nada",
+      "table": {
+        "columns": [
+          "",
+          "Cuándo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==a==",
+            "uno cualquiera, sonido de consonante",
+            "a car, a university"
+          ],
+          [
+            "==an==",
+            "uno cualquiera, sonido de vocal",
+            "an apple, an hour"
+          ],
+          [
+            "==the==",
+            "ya sabemos cuál / es único",
+            "the sun, the car I bought"
+          ],
+          [
+            "nada",
+            "plurales o incontables en general",
+            "I love dogs. Water is important."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "She is ~~doctor~~. / I like ~~the~~ music.",
+        "right": "She is ==a== doctor. / I like ==music==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "b6nAjOS0XGo",
+          "title": "Articles a, an and the",
+          "channel": "LearnFree en Español",
+          "duration": "2:32"
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "items": [
+        [
+          1,
+          "1A"
+        ],
+        [
+          3,
+          "11B"
+        ]
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Indefinite article a/an",
+          "url": "https://www.englisch-hilfen.de/en/grammar/artikel2.htm"
+        },
+        {
+          "title": "Definite article the",
+          "url": "https://www.englisch-hilfen.de/en/grammar/artikel.htm"
+        }
+      ]
+    }
+  ],
+  "group": "gramatica"
+}
