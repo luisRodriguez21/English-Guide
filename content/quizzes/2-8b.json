@@ -1,0 +1,69 @@
+{
+  "id": "2-8b",
+  "title": "Pasado continuo y present perfect continuous",
+  "book": 2,
+  "section": "8B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I ___ TV when you called.",
+      "options": [
+        "watched",
+        "was watching",
+        "have watched"
+      ],
+      "answer": 1,
+      "why": "Acción en progreso: **was watching**."
+    },
+    {
+      "type": "choice",
+      "prompt": "While she was cooking, the phone ___.",
+      "options": [
+        "rang",
+        "was ringing",
+        "has rung"
+      ],
+      "answer": 0,
+      "why": "Acción corta que interrumpe: **rang**."
+    },
+    {
+      "type": "choice",
+      "prompt": "What ___ at 10 p.m. last night?",
+      "options": [
+        "did you do",
+        "were you doing",
+        "have you been doing"
+      ],
+      "answer": 1,
+      "why": "Momento concreto en progreso: **were you doing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ a lot of coffee lately.",
+      "options": [
+        "drink",
+        "'ve been drinking",
+        "was drinking"
+      ],
+      "answer": 1,
+      "why": "Últimamente: **have been drinking**."
+    },
+    {
+      "type": "choice",
+      "prompt": "De repente =",
+      "options": [
+        "suddenly",
+        "meanwhile",
+        "lately"
+      ],
+      "answer": 0,
+      "why": "**suddenly**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: They ___ (play) soccer when it started to rain.",
+      "answer": "were playing",
+      "why": "Plural en progreso: **were playing**."
+    }
+  ]
+}

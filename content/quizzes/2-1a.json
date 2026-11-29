@@ -1,0 +1,83 @@
+{
+  "id": "2-1a",
+  "title": "Gustos y restaurante",
+  "book": 2,
+  "section": "1A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I love tacos. — ___",
+      "options": [
+        "So do I.",
+        "So am I.",
+        "Neither do I."
+      ],
+      "answer": 0,
+      "why": "*love* (presente simple) → **So do I.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm tired. — ___",
+      "options": [
+        "So do I.",
+        "So am I.",
+        "I do too."
+      ],
+      "answer": 1,
+      "why": "Con *am* → **So am I.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I can't dance. — ___",
+      "options": [
+        "Neither can I.",
+        "So can I.",
+        "Me too."
+      ],
+      "answer": 0,
+      "why": "Negativo con *can* → **Neither can I.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I didn't like the movie. — I didn't ___.",
+      "options": [
+        "too",
+        "either",
+        "neither"
+      ],
+      "answer": 1,
+      "why": "Negativo → **either**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mesero: What would you like? — ___",
+      "options": [
+        "I want soup.",
+        "I'd like the soup, please.",
+        "Give me soup."
+      ],
+      "answer": 1,
+      "why": "Cortés: **I'd like…, please.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "La cuenta =",
+      "options": [
+        "the bill / the check",
+        "the tip",
+        "the menu"
+      ],
+      "answer": 0,
+      "why": "**the check** (EE. UU.) / *the bill* (UK)."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I don't eat meat. — ___ do I. (yo tampoco)",
+      "answer": "Neither",
+      "why": "**Neither do I.**",
+      "accept": [
+        "Nor"
+      ]
+    }
+  ]
+}

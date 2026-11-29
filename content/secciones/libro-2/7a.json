@@ -1,0 +1,179 @@
+{
+  "book": 2,
+  "section": "7A",
+  "title": "Antes y ahora: contrastes y consecuencias",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cambios en el tiempo",
+      "words": [
+        {
+          "en": "nowadays",
+          "es": "hoy en día",
+          "img": "📱"
+        },
+        {
+          "en": "these days",
+          "es": "estos días",
+          "img": "📅",
+          "dict": false
+        },
+        {
+          "en": "in the past",
+          "es": "en el pasado",
+          "img": "📜",
+          "dict": false
+        },
+        {
+          "en": "in the future",
+          "es": "en el futuro",
+          "img": "🚀",
+          "dict": false
+        },
+        {
+          "en": "back then",
+          "es": "en ese entonces",
+          "img": "⏪",
+          "dict": false
+        },
+        {
+          "en": "consequence",
+          "es": "consecuencia",
+          "img": "➡️"
+        },
+        {
+          "en": "climate change",
+          "es": "cambio climático",
+          "img": "🌡️",
+          "dict": "climate-change"
+        },
+        {
+          "en": "population",
+          "es": "población",
+          "img": "👥"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Contrastes de tiempo",
+      "explain": "Para comparar el pasado, el presente y el futuro, cada tiempo va con sus expresiones.",
+      "table": {
+        "columns": [
+          "Época",
+          "Expresión",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "pasado",
+            "==In the past / Back then / 50 years ago==",
+            "==In the past==, people ==wrote== letters."
+          ],
+          [
+            "presente",
+            "==Nowadays / These days / Today==",
+            "==Nowadays==, people ==send== messages."
+          ],
+          [
+            "futuro",
+            "==In the future / Soon / In 20 years==",
+            "==In 20 years==, people ==will probably talk== to AI."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Condicionales con if (primer condicional)",
+      "explain": "Para consecuencias **posibles y reales**: **If + presente, will + verbo**.",
+      "formula": [
+        "If + presente, will / won't + verbo",
+        "If + presente, may / might / can + verbo (menos seguro)"
+      ],
+      "examples": [
+        {
+          "en": "==If== we ==don't save== water, there ==won't be== enough for everyone."
+        },
+        {
+          "en": "==If== you ==study== every day, you=='ll pass== the exam."
+        },
+        {
+          "en": "==If== it ==rains==, we ==might== stay home."
+        }
+      ],
+      "common_error": {
+        "wrong": "If it ~~will rain~~, I'll stay home.",
+        "right": "If it ==rains==, I'll stay home."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "_1zT6qeNeJ0",
+          "title": "First conditional: cómo usar el primer condicional en inglés",
+          "channel": "Inglés 3.0",
+          "duration": "4:06"
+        },
+        {
+          "youtube": "xuUzXD1VTig",
+          "title": "First conditional in English",
+          "channel": "Ingles Fácil - ALEMA",
+          "duration": "12:45"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-7a"
+    },
+    {
+      "type": "speaking",
+      "title": "Antes, ahora y después",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How was life different ==in the past==?",
+          "es": "¿Cómo era la vida antes?"
+        },
+        {
+          "who": "B",
+          "en": "==Back then==, families ==were== bigger. ==Nowadays==, many people ==live== alone.",
+          "es": "En ese entonces las familias eran más grandes. Hoy mucha gente vive sola."
+        },
+        {
+          "who": "A",
+          "en": "What will happen ==if== cities keep growing?",
+          "es": "¿Qué pasará si las ciudades siguen creciendo?"
+        },
+        {
+          "who": "B",
+          "en": "==If== there ==are== more cars, there ==will be== more pollution.",
+          "es": "Si hay más coches, habrá más contaminación."
+        }
+      ],
+      "items": [
+        "In the past, people ==…==. Nowadays, ==…==.",
+        "If I ==…==, I will ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "if clause I",
+          "url": "https://www.englisch-hilfen.de/en/grammar/if_type1.htm"
+        },
+        {
+          "title": "Simple present vs will-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/simple_present_will_future_contrasted.htm"
+        },
+        {
+          "title": "Signal words",
+          "url": "https://www.englisch-hilfen.de/en/grammar/signalwoerter.htm"
+        }
+      ]
+    }
+  ]
+}

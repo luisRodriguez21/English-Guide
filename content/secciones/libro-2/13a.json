@@ -1,0 +1,181 @@
+{
+  "book": 2,
+  "section": "13A",
+  "title": "Vivir en otro país: costumbres y expectativas",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cultura y emociones",
+      "words": [
+        {
+          "en": "culture shock",
+          "es": "choque cultural",
+          "img": "😵",
+          "dict": "culture-shock"
+        },
+        {
+          "en": "homesick",
+          "es": "que extraña su casa",
+          "img": "🏠"
+        },
+        {
+          "en": "custom",
+          "es": "costumbre",
+          "img": "📜"
+        },
+        {
+          "en": "embarrassed",
+          "es": "avergonzado/a",
+          "img": "😳"
+        },
+        {
+          "en": "anxious",
+          "es": "ansioso/a",
+          "img": "😟"
+        },
+        {
+          "en": "curious",
+          "es": "curioso/a",
+          "img": "🧐"
+        },
+        {
+          "en": "fascinated",
+          "es": "fascinado/a",
+          "img": "🤩"
+        },
+        {
+          "en": "greet",
+          "es": "saludar",
+          "img": "👋"
+        },
+        {
+          "en": "bow",
+          "es": "hacer una reverencia",
+          "img": "🙇"
+        },
+        {
+          "en": "tip",
+          "es": "dejar propina",
+          "img": "💵"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con relative clauses para opinar",
+      "explain": "Empiezan con una frase sustantiva + relative clause, y luego **is / would be**.",
+      "examples": [
+        {
+          "en": "==One thing (that) I would miss== is my family.",
+          "es": "Una cosa que extrañaría es mi familia."
+        },
+        {
+          "en": "==Something (that) I'd be curious about== is the food."
+        },
+        {
+          "en": "==The thing I'd be most anxious about== would be the language."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Expectativas: custom, supposed to, expected to, acceptable",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==It's the custom to== + verbo",
+            "In Japan, ==it's the custom to== take off your shoes."
+          ],
+          [
+            "==You're (not) supposed to== + verbo",
+            "==You're supposed to== tip 15% in the US."
+          ],
+          [
+            "==You're expected to== + verbo",
+            "==You're expected to== be on time."
+          ],
+          [
+            "==It's (not) acceptable to== + verbo",
+            "==It's not acceptable to== eat with your hands there."
+          ],
+          [
+            "==It's rude to== + verbo",
+            "==It's rude to== talk loudly on the train."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "6rsJQn_FfaQ",
+          "title": "How to use “be supposed to” in English",
+          "channel": "Learn English with Papa Teach Me",
+          "duration": "8:02"
+        },
+        {
+          "youtube": "pEa29SOZNkk",
+          "title": "How to use “be supposed to” properly",
+          "channel": "English with Lucy",
+          "duration": "9:59"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-13a"
+    },
+    {
+      "type": "speaking",
+      "title": "Costumbres de distintos países",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "If you moved abroad, what would you miss?",
+          "es": "Si te fueras a vivir fuera, ¿qué extrañarías?"
+        },
+        {
+          "who": "B",
+          "en": "==One thing I'd miss== is the food. I'd be very ==homesick==.",
+          "es": "Una cosa que extrañaría es la comida. Extrañaría mucho mi casa."
+        },
+        {
+          "who": "A",
+          "en": "In Mexico, ==it's the custom to== greet everyone with a kiss.",
+          "es": "En México se acostumbra saludar a todos con beso."
+        },
+        {
+          "who": "B",
+          "en": "Right. In Japan, ==you're supposed to== bow. ==It's rude to== hug strangers.",
+          "es": "Sí. En Japón se supone que haces reverencia. Es grosero abrazar a desconocidos."
+        }
+      ],
+      "items": [
+        "One thing I would miss is ==…==.",
+        "In my country, you're supposed to ==…==, and it's rude to ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Meeting people",
+          "url": "https://www.englisch-hilfen.de/en/words/meeting.htm"
+        },
+        {
+          "title": "False friends",
+          "url": "https://www.englisch-hilfen.de/en/words/false_friends.htm"
+        },
+        {
+          "title": "Relative clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/relative_clauses.htm"
+        }
+      ]
+    }
+  ]
+}

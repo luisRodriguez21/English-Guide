@@ -1,0 +1,180 @@
+{
+  "book": 2,
+  "section": "2B",
+  "title": "Cambios en la vida y planes a futuro",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cambios de vida",
+      "words": [
+        {
+          "en": "move",
+          "es": "mudarse",
+          "img": "📦"
+        },
+        {
+          "en": "get married",
+          "es": "casarse",
+          "img": "💍",
+          "dict": "get-married"
+        },
+        {
+          "en": "change jobs",
+          "es": "cambiar de trabajo",
+          "img": "💼",
+          "dict": false
+        },
+        {
+          "en": "retire",
+          "es": "jubilarse",
+          "img": "🏖️"
+        },
+        {
+          "en": "lose weight",
+          "es": "bajar de peso",
+          "img": "⚖️",
+          "dict": "lose-weight"
+        },
+        {
+          "en": "grow up",
+          "es": "crecer",
+          "img": "🌱",
+          "dict": "grow-up"
+        },
+        {
+          "en": "save money",
+          "es": "ahorrar",
+          "img": "🐷",
+          "dict": "save"
+        },
+        {
+          "en": "settle down",
+          "es": "sentar cabeza",
+          "img": "🏡",
+          "dict": "settle-down"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Describir cambios",
+      "explain": "Para hablar de cómo has cambiado se combinan varios tiempos y el comparativo.",
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "presente",
+            "I ==live== in Mérida now."
+          ],
+          [
+            "pasado",
+            "I ==lived== with my parents until 2020."
+          ],
+          [
+            "present perfect",
+            "I=='ve changed== a lot. I=='ve stopped== smoking."
+          ],
+          [
+            "comparativo",
+            "I'm ==more confident than== before. My hair is ==shorter==."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Verbo + infinitivo (planes y esperanzas)",
+      "explain": "Estos verbos van seguidos de **to + verbo**.",
+      "formula": [
+        "want · hope · plan · would like · decide · expect · intend · promise + **to** + verbo"
+      ],
+      "examples": [
+        {
+          "en": "I ==hope to== travel to Japan someday.",
+          "es": "Espero viajar a Japón algún día."
+        },
+        {
+          "en": "We ==plan to== buy a house in two years."
+        },
+        {
+          "en": "She ==decided to== go back to school."
+        }
+      ],
+      "common_error": {
+        "wrong": "I hope ~~traveling~~.",
+        "right": "I hope ==to travel==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Y34M_1uFoVM",
+          "title": "Verbs followed by gerunds and infinitives",
+          "channel": "INGLEASY",
+          "duration": "9:44"
+        },
+        {
+          "youtube": "3QbIBHSSYdU",
+          "title": "How to differentiate the present: simple, continuous, perfect",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "11:44"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-2b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Cómo has cambiado?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How have you changed in the last five years?",
+          "es": "¿Cómo has cambiado en los últimos cinco años?"
+        },
+        {
+          "who": "B",
+          "en": "I=='ve moved== to Monterrey and I=='m more independent== now.",
+          "es": "Me mudé a Monterrey y ahora soy más independiente."
+        },
+        {
+          "who": "A",
+          "en": "What are your plans?",
+          "es": "¿Cuáles son tus planes?"
+        },
+        {
+          "who": "B",
+          "en": "I ==hope to== get a better job and I ==plan to== save money for a car.",
+          "es": "Espero conseguir un mejor trabajo y planeo ahorrar para un coche."
+        }
+      ],
+      "items": [
+        "Five years ago I ==…==, but now I ==…==.",
+        "I hope to ==…== and I plan to ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Infinitive with to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/infinitiv_to.htm"
+        },
+        {
+          "title": "Present perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf.htm"
+        },
+        {
+          "title": "Simple present vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/simple_present_simple_past_contrasted.htm"
+        }
+      ]
+    }
+  ]
+}

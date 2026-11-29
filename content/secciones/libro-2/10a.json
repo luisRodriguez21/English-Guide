@@ -1,0 +1,180 @@
+{
+  "book": 2,
+  "section": "10A",
+  "title": "Peticiones y reported speech",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Peticiones, excusas e invitaciones",
+      "words": [
+        {
+          "en": "request",
+          "es": "petición",
+          "img": "🙏"
+        },
+        {
+          "en": "excuse",
+          "es": "excusa",
+          "img": "🙊"
+        },
+        {
+          "en": "invite",
+          "es": "invitar",
+          "img": "💌"
+        },
+        {
+          "en": "accept",
+          "es": "aceptar",
+          "img": "✅"
+        },
+        {
+          "en": "turn down",
+          "es": "rechazar",
+          "img": "❌",
+          "dict": "turn-down"
+        },
+        {
+          "en": "remind",
+          "es": "recordarle a alguien",
+          "img": "🔔"
+        },
+        {
+          "en": "apologize",
+          "es": "disculparse",
+          "img": "🙇"
+        },
+        {
+          "en": "promise",
+          "es": "prometer",
+          "img": "🤞"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Reported speech: afirmaciones",
+      "explain": "Para contar lo que alguien dijo: **said (that)** o **told + persona + (that)**, y el verbo **retrocede** un tiempo.",
+      "table": {
+        "columns": [
+          "Directo",
+          "Reportado"
+        ],
+        "rows": [
+          [
+            "\"I'm busy.\"",
+            "She said (that) she ==was== busy."
+          ],
+          [
+            "\"I can't come.\"",
+            "He told me he ==couldn't== come."
+          ],
+          [
+            "\"I'll call you.\"",
+            "She said she ==would== call me."
+          ],
+          [
+            "\"I have a meeting.\"",
+            "He said he ==had== a meeting."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Reported speech: peticiones y órdenes",
+      "explain": "Para peticiones: **asked + persona + (not) to + verbo**. Para órdenes: **told + persona + (not) to + verbo**.",
+      "table": {
+        "columns": [
+          "Directo",
+          "Reportado"
+        ],
+        "rows": [
+          [
+            "\"Please call me.\"",
+            "She ==asked me to call== her."
+          ],
+          [
+            "\"Don't be late.\"",
+            "He ==told us not to be== late."
+          ],
+          [
+            "\"Can you help me?\"",
+            "She ==asked me to help== her."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "She told me ~~that I call~~ her.",
+        "right": "She told me ==to call== her."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "HLFqFIjelFg",
+          "title": "Reported speech explained simply",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "3:51"
+        },
+        {
+          "youtube": "eZmpKP6Xn3g",
+          "title": "Reported speech: órdenes, ofrecimientos, sugerencias",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "4:29"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-10a"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Qué te dijeron?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Did you talk to Marta?",
+          "es": "¿Hablaste con Marta?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. She ==said she was== sick and ==couldn't== come to the party.",
+          "es": "Sí. Dijo que estaba enferma y no podía venir."
+        },
+        {
+          "who": "A",
+          "en": "And Diego?",
+          "es": "¿Y Diego?"
+        },
+        {
+          "who": "B",
+          "en": "He ==asked me to save== him some cake. And he ==told me not to tell== anyone!",
+          "es": "Me pidió que le guardara pastel. ¡Y me dijo que no le dijera a nadie!"
+        }
+      ],
+      "items": [
+        "My boss told me to ==…==.",
+        "My friend said that ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Reported speech: statements",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported.htm"
+        },
+        {
+          "title": "say or tell",
+          "url": "https://www.englisch-hilfen.de/en/words/say_tell.htm"
+        },
+        {
+          "title": "Reported speech: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm"
+        }
+      ]
+    }
+  ]
+}

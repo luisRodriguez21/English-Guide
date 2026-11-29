@@ -1,0 +1,174 @@
+{
+  "book": 2,
+  "section": "12B",
+  "title": "Noticias y sucesos: past perfect",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Medios y noticias",
+      "words": [
+        {
+          "en": "newspaper",
+          "es": "periódico",
+          "img": "📰"
+        },
+        {
+          "en": "article",
+          "es": "artículo",
+          "img": "📄"
+        },
+        {
+          "en": "headline",
+          "es": "titular",
+          "img": "🗞️"
+        },
+        {
+          "en": "robbery",
+          "es": "robo",
+          "img": "🦹"
+        },
+        {
+          "en": "accident",
+          "es": "accidente",
+          "img": "🚑"
+        },
+        {
+          "en": "lottery",
+          "es": "lotería",
+          "img": "🎟️"
+        },
+        {
+          "en": "hero",
+          "es": "héroe",
+          "img": "🦸"
+        },
+        {
+          "en": "rescue",
+          "es": "rescatar",
+          "img": "🛟"
+        },
+        {
+          "en": "happen",
+          "es": "suceder",
+          "img": "❗"
+        },
+        {
+          "en": "survive",
+          "es": "sobrevivir",
+          "img": "💪"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso: pasado continuo vs. pasado simple",
+      "examples": [
+        {
+          "en": "The man ==was crossing== the street ==when== the car ==hit== him."
+        },
+        {
+          "en": "==While== she ==was jogging==, she ==found== a wallet."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Past perfect: lo que había pasado antes",
+      "explain": "**had + participio** = la acción **más antigua** de dos acciones en el pasado.",
+      "formula": [
+        "When / By the time + pasado simple, sujeto + had + V3",
+        "sujeto + had + V3 + before + pasado simple"
+      ],
+      "examples": [
+        {
+          "en": "When the police ==arrived==, the thief ==had escaped==.",
+          "es": "Cuando llegó la policía, el ladrón ya había escapado."
+        },
+        {
+          "en": "She ==had never won== anything before she ==won== the lottery."
+        },
+        {
+          "en": "I ==realized== I ==had left== my keys at home.",
+          "es": "Me di cuenta de que había dejado las llaves en casa."
+        }
+      ],
+      "common_error": {
+        "wrong": "When I arrived, the movie ~~already started~~.",
+        "right": "When I arrived, the movie ==had already started==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Jci-MgO5M50",
+          "title": "Pasado perfecto en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "16:20"
+        },
+        {
+          "youtube": "VLj-Dbz-CWk",
+          "title": "Past simple vs past continuous",
+          "channel": "Clases de inglés en español",
+          "duration": "6:31"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-12b"
+    },
+    {
+      "type": "speaking",
+      "title": "Narra una noticia",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Did you see the news about the lottery winner?",
+          "es": "¿Viste la noticia del ganador de la lotería?"
+        },
+        {
+          "who": "B",
+          "en": "No! What happened?",
+          "es": "¡No! ¿Qué pasó?"
+        },
+        {
+          "who": "A",
+          "en": "A man ==was cleaning== his car ==when== he ==found== an old ticket. He ==had forgotten== about it!",
+          "es": "Un señor estaba lavando su coche cuando encontró un boleto viejo. ¡Se había olvidado de él!"
+        },
+        {
+          "who": "B",
+          "en": "And it was the winner?",
+          "es": "¿Y era el ganador?"
+        },
+        {
+          "who": "A",
+          "en": "Yes! He ==had bought== it six months before.",
+          "es": "¡Sí! Lo había comprado seis meses antes."
+        }
+      ],
+      "items": [
+        "When I got home, ==…== had ==…==.",
+        "I was ==…ing== when ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Past perfect",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_perfect.htm"
+        },
+        {
+          "title": "Past perfect vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_perfect_simple_past_contrasted.htm"
+        },
+        {
+          "title": "Past tenses contrasted",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_tenses_contrasted.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2-7b",
+  "title": "Habilidades, gerundios y respuestas cortas",
+  "book": 2,
+  "section": "7B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I'm interested in ___ abroad.",
+      "options": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "answer": 2,
+      "why": "Después de *in*: **working**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ in an office all day is boring for me.",
+      "options": [
+        "Sit",
+        "Sitting",
+        "To sitting"
+      ],
+      "answer": 1,
+      "why": "Gerundio como sujeto: **Sitting**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I can play the guitar. — ___",
+      "options": [
+        "So can I.",
+        "So do I.",
+        "Neither can I."
+      ],
+      "answer": 0,
+      "why": "Con *can*: **So can I.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm not very organized. — ___",
+      "options": [
+        "Neither am I.",
+        "So am I.",
+        "Neither do I."
+      ],
+      "answer": 0,
+      "why": "Negativo con *am*: **Neither am I.**"
+    },
+    {
+      "type": "choice",
+      "prompt": "Puntual =",
+      "options": [
+        "punctual",
+        "patient",
+        "flexible"
+      ],
+      "answer": 0,
+      "why": "**punctual**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: She's good ___ solving problems.",
+      "answer": "at",
+      "why": "**good at**."
+    }
+  ]
+}

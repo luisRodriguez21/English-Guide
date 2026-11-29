@@ -1,0 +1,69 @@
+{
+  "id": "2-11b",
+  "title": "Gerundios y comparaciones",
+  "book": 2,
+  "section": "11B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ a second language helps you get a job.",
+      "options": [
+        "Speak",
+        "Speaking",
+        "To speaking"
+      ],
+      "answer": 1,
+      "why": "Gerundio sujeto: **Speaking**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Doctors work ___ hours than most people.",
+      "options": [
+        "more",
+        "most",
+        "much"
+      ],
+      "answer": 0,
+      "why": "**more** hours than."
+    },
+    {
+      "type": "choice",
+      "prompt": "A teacher has ___ vacation days than a lawyer.",
+      "options": [
+        "more",
+        "much",
+        "most"
+      ],
+      "answer": 0,
+      "why": "Comparación con sustantivo: **more**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Lawyers are ___ than teachers.",
+      "options": [
+        "better paid",
+        "more good paid",
+        "best paid"
+      ],
+      "answer": 0,
+      "why": "Participio: **better paid**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Prácticas profesionales =",
+      "options": [
+        "internship",
+        "benefits",
+        "salary"
+      ],
+      "answer": 0,
+      "why": "**internship**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I'd like to apply ___ that job.",
+      "answer": "for",
+      "why": "**apply for**."
+    }
+  ]
+}

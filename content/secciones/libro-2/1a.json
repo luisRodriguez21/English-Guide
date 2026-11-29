@@ -1,0 +1,207 @@
+{
+  "book": 2,
+  "section": "1A",
+  "title": "En el restaurante: so, too, neither, either",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Comida y restaurante",
+      "words": [
+        {
+          "en": "menu",
+          "es": "menú",
+          "img": "📋"
+        },
+        {
+          "en": "appetizer",
+          "es": "entrada",
+          "img": "🥗"
+        },
+        {
+          "en": "main course",
+          "es": "plato fuerte",
+          "img": "🍛",
+          "dict": "main-course"
+        },
+        {
+          "en": "dessert",
+          "es": "postre",
+          "img": "🍮"
+        },
+        {
+          "en": "the check",
+          "es": "la cuenta",
+          "img": "🧾",
+          "dict": "check"
+        },
+        {
+          "en": "tip",
+          "es": "propina",
+          "img": "💵"
+        },
+        {
+          "en": "waiter / server",
+          "es": "mesero/a",
+          "img": "🧑‍🍳",
+          "dict": "waiter"
+        },
+        {
+          "en": "spicy",
+          "es": "picante",
+          "img": "🌶️"
+        },
+        {
+          "en": "salty",
+          "es": "salado",
+          "img": "🧂"
+        },
+        {
+          "en": "sweet",
+          "es": "dulce",
+          "img": "🍬"
+        },
+        {
+          "en": "grilled",
+          "es": "a la parrilla",
+          "img": "🔥"
+        },
+        {
+          "en": "fried",
+          "es": "frito",
+          "img": "🍟"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Estar de acuerdo: so, too, neither, either",
+      "explain": "Para decir **“yo también”** o **“yo tampoco”** sin repetir todo. Usa el **mismo auxiliar** de la frase original (*do, am, can, did…*).",
+      "table": {
+        "columns": [
+          "Frase",
+          "Yo también / tampoco (corto)",
+          "Otra forma"
+        ],
+        "rows": [
+          [
+            "I like spicy food.",
+            "==So do I.==",
+            "I do ==too==."
+          ],
+          [
+            "I'm hungry.",
+            "==So am I.==",
+            "I am ==too==."
+          ],
+          [
+            "I don't eat meat.",
+            "==Neither do I.==",
+            "I don't ==either==."
+          ],
+          [
+            "I can't cook.",
+            "==Neither can I.==",
+            "I can't ==either==."
+          ],
+          [
+            "I didn't like the soup.",
+            "==Neither did I.==",
+            "I didn't ==either==."
+          ]
+        ]
+      },
+      "tip": "Para **no** estar de acuerdo: *I like it.* → **I don't.** / *I don't like it.* → **I do.**",
+      "common_error": {
+        "wrong": "I don't like fish. — ~~Me too.~~",
+        "right": "I don't like fish. — ==Me neither.== / ==Neither do I.=="
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Pedir comida: would y will",
+      "explain": "Para pedir y ofrecer con cortesía se usan **would like** (quisiera) y **will have** (voy a querer).",
+      "formula": [
+        "Mesero: What ==would you like==? / ==Would you like== something to drink?",
+        "Cliente: ==I'd like== the chicken, please. / ==I'll have== a lemonade.",
+        "==Could I have== the check, please?"
+      ],
+      "common_error": {
+        "wrong": "~~I want~~ a coffee. (suena brusco)",
+        "right": "==I'd like== a coffee, please."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "24O_3Onmeqg",
+          "title": "So am I / so do I instead of me too",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "9:05"
+        },
+        {
+          "youtube": "W83d_mthG8c",
+          "title": "Cómo ordenar comida en un restaurante en inglés",
+          "channel": "Fluent Julia",
+          "duration": "12:34"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-1a"
+    },
+    {
+      "type": "speaking",
+      "title": "Pide en un restaurante",
+      "dialog": [
+        {
+          "who": "Mesero",
+          "en": "Are you ready to order?",
+          "es": "¿Listos para ordenar?"
+        },
+        {
+          "who": "A",
+          "en": "Yes. ==I'd like== the grilled fish, please.",
+          "es": "Sí. Quisiera el pescado a la parrilla."
+        },
+        {
+          "who": "B",
+          "en": "==So would I==. And ==I'll have== a lemonade.",
+          "es": "Yo también. Y voy a querer una limonada."
+        },
+        {
+          "who": "Mesero",
+          "en": "==Would you like== dessert?",
+          "es": "¿Desean postre?"
+        },
+        {
+          "who": "A",
+          "en": "No, thanks. I'm not very hungry. — B: ==Neither am I.== ==Could we have the check==, please?",
+          "es": "No, gracias. No tengo mucha hambre. — Yo tampoco. ¿Nos trae la cuenta?"
+        }
+      ],
+      "items": [
+        "I love ==…==. — So do I! / Really? I don't.",
+        "I'd like ==…==, please."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Restaurant",
+          "url": "https://www.englisch-hilfen.de/en/words/restaurant.htm"
+        },
+        {
+          "title": "Menu: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/menu.htm"
+        },
+        {
+          "title": "Would like (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-like"
+        }
+      ]
+    }
+  ]
+}

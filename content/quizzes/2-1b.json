@@ -1,0 +1,80 @@
+{
+  "id": "2-1b",
+  "title": "Comparativos, superlativos y how",
+  "book": 2,
+  "section": "1B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Russia is ___ country in the world.",
+      "options": [
+        "the bigger",
+        "the biggest",
+        "the most big"
+      ],
+      "answer": 1,
+      "why": "Superlativo: **the biggest**."
+    },
+    {
+      "type": "choice",
+      "prompt": "This beach is ___ than the other one.",
+      "options": [
+        "more beautiful",
+        "beautifuller",
+        "the most beautiful"
+      ],
+      "answer": 0,
+      "why": "Adjetivo largo: **more beautiful than**."
+    },
+    {
+      "type": "choice",
+      "prompt": "That was the ___ trip of my life.",
+      "options": [
+        "baddest",
+        "worst",
+        "most bad"
+      ],
+      "answer": 1,
+      "why": "Irregular: bad → **the worst**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ is the lake? — 30 meters deep.",
+      "options": [
+        "How deep",
+        "How long",
+        "How far"
+      ],
+      "answer": 0,
+      "why": "Profundidad: **How deep**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ is the airport from the hotel? — 20 km.",
+      "options": [
+        "How long",
+        "How far",
+        "How big"
+      ],
+      "answer": 1,
+      "why": "Distancia: **How far**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Cascada =",
+      "options": [
+        "waterfall",
+        "canyon",
+        "river"
+      ],
+      "answer": 0,
+      "why": "**waterfall**."
+    },
+    {
+      "type": "input",
+      "prompt": "Superlativo: dry → the ___",
+      "answer": "driest",
+      "why": "y → **iest**: the driest."
+    }
+  ]
+}

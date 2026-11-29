@@ -1,0 +1,204 @@
+{
+  "book": 2,
+  "section": "7B",
+  "title": "Habilidades y carreras",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Habilidades y personalidad",
+      "words": [
+        {
+          "en": "organized",
+          "es": "organizado/a",
+          "img": "🗂️"
+        },
+        {
+          "en": "punctual",
+          "es": "puntual",
+          "img": "⏰"
+        },
+        {
+          "en": "patient",
+          "es": "paciente",
+          "img": "🧘"
+        },
+        {
+          "en": "creative",
+          "es": "creativo/a",
+          "img": "🎨"
+        },
+        {
+          "en": "responsible",
+          "es": "responsable",
+          "img": "📋"
+        },
+        {
+          "en": "good with numbers",
+          "es": "bueno con los números",
+          "img": "🔢",
+          "dict": false
+        },
+        {
+          "en": "good with people",
+          "es": "bueno con la gente",
+          "img": "🤝",
+          "dict": false
+        },
+        {
+          "en": "team player",
+          "es": "buen compañero de equipo",
+          "img": "👥",
+          "dict": "team-player"
+        },
+        {
+          "en": "leadership",
+          "es": "liderazgo",
+          "img": "👑"
+        },
+        {
+          "en": "flexible schedule",
+          "es": "horario flexible",
+          "img": "🕒",
+          "dict": "flexible"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Gerundios para hablar de habilidades y preferencias",
+      "explain": "Después de preposiciones (*good at, interested in, bad at*) y de verbos como *enjoy, like, hate, can't stand* va **-ing**. También como sujeto.",
+      "examples": [
+        {
+          "en": "I'm good ==at solving== problems."
+        },
+        {
+          "en": "I'm interested ==in working== with animals."
+        },
+        {
+          "en": "==Working== outdoors is my dream.",
+          "es": "Trabajar al aire libre es mi sueño."
+        },
+        {
+          "en": "I can't stand ==sitting== all day."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Respuestas cortas: so, neither, too, either",
+      "table": {
+        "columns": [
+          "Frase",
+          "Igual",
+          "Diferente"
+        ],
+        "rows": [
+          [
+            "I'm good at math.",
+            "==So am I.==",
+            "==I'm not.=="
+          ],
+          [
+            "I can speak French.",
+            "==So can I.==",
+            "==I can't.=="
+          ],
+          [
+            "I don't like sales.",
+            "==Neither do I.==",
+            "==I do.=="
+          ],
+          [
+            "I enjoy cooking.",
+            "==So do I.==",
+            "==I don't.=="
+          ]
+        ]
+      },
+      "tip": "Igual que en la 1A: usa el auxiliar de la frase original."
+    },
+    {
+      "type": "grammar",
+      "title": "Cláusulas con because",
+      "examples": [
+        {
+          "en": "I'd be a good nurse ==because== I'm patient."
+        },
+        {
+          "en": "I wouldn't like to be a pilot ==because== I'm afraid of flying."
+        },
+        {
+          "en": "==Because== I love numbers, I'd like to be an accountant."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "SDVclL-ZoN0",
+          "title": "So vs neither",
+          "channel": "BBC Learning English",
+          "duration": "1:02"
+        },
+        {
+          "youtube": "uKIT-E6ZFKo",
+          "title": "Verbs followed by gerund (-ing) in English",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "9:05"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-7b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Qué trabajo sería ideal para ti?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What are you good at?",
+          "es": "¿Para qué eres bueno?"
+        },
+        {
+          "who": "B",
+          "en": "I'm good at ==working== with people. I'd like to be a teacher ==because== I'm patient.",
+          "es": "Soy bueno para trabajar con gente. Me gustaría ser maestro porque soy paciente."
+        },
+        {
+          "who": "A",
+          "en": "==So would I==! But I can't stand ==grading== exams.",
+          "es": "¡Yo también! Pero no soporto calificar exámenes."
+        },
+        {
+          "who": "B",
+          "en": "==Neither can I==. ==Working== with kids is fun, though.",
+          "es": "Yo tampoco. Aunque trabajar con niños es divertido."
+        }
+      ],
+      "items": [
+        "I'm good at ==…ing==, but I'm bad at ==…ing==.",
+        "I'd like to be a ==…== because ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Jobs: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/jobs1.htm"
+        },
+        {
+          "title": "Work and employment",
+          "url": "https://www.englisch-hilfen.de/en/words/jobs.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2-5a",
+  "title": "Futuro y consejos de viaje",
+  "book": 2,
+  "section": "5A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The phone is ringing. — I ___ answer it.",
+      "options": [
+        "'ll",
+        "'m going to",
+        "am"
+      ],
+      "answer": 0,
+      "why": "Decisión en el momento: **will**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We've already bought the tickets. We ___ fly to Lima.",
+      "options": [
+        "will",
+        "are going to",
+        "should"
+      ],
+      "answer": 1,
+      "why": "Plan decidido: **are going to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ bring cash. They accept cards.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "had better"
+      ],
+      "answer": 1,
+      "why": "No es necesario: **don't have to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ take a jacket. It's freezing at night!",
+      "options": [
+        "'d better",
+        "don't have to",
+        "needn't"
+      ],
+      "answer": 0,
+      "why": "Consejo fuerte: **had better**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ try the local food. It's delicious.",
+      "options": [
+        "should",
+        "must not",
+        "have"
+      ],
+      "answer": 0,
+      "why": "Consejo: **should**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: You ought ___ book your hotel early.",
+      "answer": "to",
+      "why": "**ought to** + verbo."
+    }
+  ]
+}

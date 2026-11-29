@@ -1,0 +1,69 @@
+{
+  "id": "2-8a",
+  "title": "La pasiva",
+  "book": 2,
+  "section": "8A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The Statue of Liberty ___ by France.",
+      "options": [
+        "gave",
+        "was given",
+        "is give"
+      ],
+      "answer": 1,
+      "why": "Pasado pasivo: **was given**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Coffee ___ in Chiapas.",
+      "options": [
+        "grows",
+        "is grown",
+        "is grow"
+      ],
+      "answer": 1,
+      "why": "Presente pasivo: **is grown**."
+    },
+    {
+      "type": "choice",
+      "prompt": "*Coco* was made ___ Pixar.",
+      "options": [
+        "for",
+        "by",
+        "from"
+      ],
+      "answer": 1,
+      "why": "Quién lo hizo: **by**."
+    },
+    {
+      "type": "choice",
+      "prompt": "These bridges ___ in the 19th century.",
+      "options": [
+        "were built",
+        "was built",
+        "built"
+      ],
+      "answer": 0,
+      "why": "Plural en pasado: **were built**."
+    },
+    {
+      "type": "choice",
+      "prompt": "English ___ all over the world.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "is speaking"
+      ],
+      "answer": 1,
+      "why": "**is spoken**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The Taj Mahal was ___ (build) by an emperor.",
+      "answer": "built",
+      "why": "Participio: **built**."
+    }
+  ]
+}

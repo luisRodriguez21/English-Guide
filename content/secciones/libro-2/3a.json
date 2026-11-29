@@ -1,0 +1,169 @@
+{
+  "book": 2,
+  "section": "3A",
+  "title": "Infancia y recuerdos: used to",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Recuerdos de la infancia",
+      "words": [
+        {
+          "en": "childhood",
+          "es": "infancia",
+          "img": "🧸"
+        },
+        {
+          "en": "toys",
+          "es": "juguetes",
+          "img": "🪀",
+          "dict": "toy"
+        },
+        {
+          "en": "hide-and-seek",
+          "es": "escondidillas",
+          "img": "🙈"
+        },
+        {
+          "en": "marbles",
+          "es": "canicas",
+          "img": "🔵",
+          "dict": "marble"
+        },
+        {
+          "en": "neighborhood",
+          "es": "colonia, barrio",
+          "img": "🏘️"
+        },
+        {
+          "en": "elementary school",
+          "es": "primaria",
+          "img": "🏫",
+          "dict": "elementary-school"
+        },
+        {
+          "en": "summer vacation",
+          "es": "vacaciones de verano",
+          "img": "☀️",
+          "dict": false
+        },
+        {
+          "en": "cartoons",
+          "es": "caricaturas",
+          "img": "📺",
+          "dict": "cartoon"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Repaso del pasado simple",
+      "explain": "Para hechos terminados del pasado. Regulares con **-ed**; irregulares de memoria. Preguntas y negativos con **did / didn't** + verbo base.",
+      "examples": [
+        {
+          "en": "Where ==did== you ==grow up==? — I ==grew up== in Puebla."
+        },
+        {
+          "en": "I ==didn't have== a cell phone as a kid."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "used to: lo que hacías antes",
+      "explain": "**used to + verbo** = hábitos o estados del pasado que **ya no** son así.",
+      "formula": [
+        "+ I ==used to== play outside every day.",
+        "– I ==didn't use to== like vegetables.",
+        "? ==Did you use to== watch cartoons?"
+      ],
+      "examples": [
+        {
+          "en": "My family ==used to== live in a small town.",
+          "es": "Mi familia vivía en un pueblo."
+        },
+        {
+          "en": "We ==used to== play hide-and-seek after school.",
+          "es": "Jugábamos a las escondidillas después de la escuela."
+        }
+      ],
+      "tip": "En español se traduce con el **copretérito**: *jugaba, vivía, tenía*.",
+      "common_error": {
+        "wrong": "Did you ~~used to~~…? / I ~~use to~~ play soccer (pasado).",
+        "right": "Did you ==use to==…? / I ==used to== play soccer."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "kR003tewFXQ",
+          "title": "Usos de “used to” en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "8:22"
+        },
+        {
+          "youtube": "WCkRcaCukwE",
+          "title": "How to use used to in English",
+          "channel": "Enciclovia School",
+          "duration": "4:09"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-3a"
+    },
+    {
+      "type": "speaking",
+      "title": "Recuerda tu infancia",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What ==did you use to do== after school?",
+          "es": "¿Qué hacías después de la escuela?"
+        },
+        {
+          "who": "B",
+          "en": "I ==used to== play marbles with my cousins. And you?",
+          "es": "Jugaba canicas con mis primos. ¿Y tú?"
+        },
+        {
+          "who": "A",
+          "en": "I ==used to== watch cartoons all afternoon!",
+          "es": "¡Veía caricaturas toda la tarde!"
+        },
+        {
+          "who": "B",
+          "en": "==Did you use to== like school?",
+          "es": "¿Te gustaba la escuela?"
+        },
+        {
+          "who": "A",
+          "en": "No, I ==didn't==. But I loved summer vacation.",
+          "es": "No. Pero amaba las vacaciones de verano."
+        }
+      ],
+      "items": [
+        "When I was a kid, I used to ==…==.",
+        "I didn't use to ==…==, but now I ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/sim_past.htm"
+        },
+        {
+          "title": "Used to (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to"
+        },
+        {
+          "title": "Irregular verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm"
+        }
+      ]
+    }
+  ]
+}

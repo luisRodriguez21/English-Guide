@@ -1,0 +1,69 @@
+{
+  "id": "2-12b",
+  "title": "Pasados narrativos",
+  "book": 2,
+  "section": "12B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "When we arrived, the train ___.",
+      "options": [
+        "left",
+        "had left",
+        "was leaving"
+      ],
+      "answer": 1,
+      "why": "La acción más antigua: **had left**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ dinner when you called.",
+      "options": [
+        "had",
+        "was having",
+        "have had"
+      ],
+      "answer": 1,
+      "why": "En progreso: **was having**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She was happy because she ___ the exam.",
+      "options": [
+        "passed",
+        "had passed",
+        "has passed"
+      ],
+      "answer": 1,
+      "why": "Antes de estar feliz: **had passed**."
+    },
+    {
+      "type": "choice",
+      "prompt": "By the time the firefighters came, the fire ___.",
+      "options": [
+        "stopped",
+        "had stopped",
+        "has stopped"
+      ],
+      "answer": 1,
+      "why": "**had stopped**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Sobrevivir =",
+      "options": [
+        "survive",
+        "rescue",
+        "happen"
+      ],
+      "answer": 0,
+      "why": "**survive**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I realized I had ___ (forget) my phone.",
+      "answer": "forgotten",
+      "why": "Participio: **forgotten**."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2-7a",
+  "title": "Contrastes y primer condicional",
+  "book": 2,
+  "section": "7A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "If you ___ late, you'll miss the bus.",
+      "options": [
+        "will leave",
+        "leave",
+        "left"
+      ],
+      "answer": 1,
+      "why": "*If* + **presente**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If we don't recycle, the planet ___ in trouble.",
+      "options": [
+        "is",
+        "will be",
+        "would be"
+      ],
+      "answer": 1,
+      "why": "Resultado: **will be**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___, people use cell phones everywhere.",
+      "options": [
+        "Back then",
+        "Nowadays",
+        "In the past"
+      ],
+      "answer": 1,
+      "why": "Presente: **Nowadays**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Fifty years ago, people ___ TV in black and white.",
+      "options": [
+        "watch",
+        "watched",
+        "will watch"
+      ],
+      "answer": 1,
+      "why": "Pasado: **watched**."
+    },
+    {
+      "type": "choice",
+      "prompt": "If it's sunny tomorrow, we ___ go to the beach.",
+      "options": [
+        "might",
+        "would",
+        "did"
+      ],
+      "answer": 0,
+      "why": "Posibilidad: **might**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: If you heat ice, it ___. (melt)",
+      "answer": "melts",
+      "why": "Verdad general: presente → **melts**.",
+      "accept": [
+        "will melt"
+      ]
+    }
+  ]
+}

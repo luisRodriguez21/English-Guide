@@ -21,12 +21,13 @@
             @endforeach
         </section>
     @endforeach
+    @if ($soon)
     <section class="stack">
-        <h2>Próximos quizzes del Libro 3</h2>
+        <h2>Próximos quizzes</h2>
         @foreach ($soon as $s)
             <div class="list-link" style="opacity:.6"><span class="tag">Pronto</span><span class="t"><b>{{ $s['title'] }}</b><span class="muted" style="font-size:.88rem">Libro {{ $s['n'] }} · {{ $s['id'] }}</span></span></div>
         @endforeach
-        <div class="checkpoint"><span class="tag">Checkpoint</span><span><b>Quiz mixto de las lecciones 1 a 7</b><br><span style="font-size:.88rem">Llega cuando esas lecciones tengan su contenido.</span></span></div>
     </section>
+    @endif
 </div>
 @endsection

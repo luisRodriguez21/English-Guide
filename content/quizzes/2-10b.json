@@ -1,0 +1,69 @@
+{
+  "id": "2-10b",
+  "title": "Amistad y phrasal verbs",
+  "book": 2,
+  "section": "10B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I really ___ my brother. He's my role model.",
+      "options": [
+        "look up to",
+        "let down",
+        "hang out"
+      ],
+      "answer": 0,
+      "why": "Admirar = **look up to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We had a fight, but we ___ the next day.",
+      "options": [
+        "made up",
+        "lost touch",
+        "got along"
+      ],
+      "answer": 0,
+      "why": "**make up** = reconciliarse."
+    },
+    {
+      "type": "choice",
+      "prompt": "You can always ___ me.",
+      "options": [
+        "count on",
+        "count with",
+        "count"
+      ],
+      "answer": 0,
+      "why": "**count on**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I enjoy ___ with my friends.",
+      "options": [
+        "to hang out",
+        "hanging out",
+        "hang out"
+      ],
+      "answer": 1,
+      "why": "*enjoy* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "To build again =",
+      "options": [
+        "rebuild",
+        "debuild",
+        "unbuild"
+      ],
+      "answer": 0,
+      "why": "**re-** + build."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I failed the test, so I have to ___take it.",
+      "answer": "re",
+      "why": "**retake** = volver a presentar."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "book": 2,
+  "section": "4B",
+  "title": "Cocina y recetas",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Métodos de cocina",
+      "words": [
+        {
+          "en": "boil",
+          "es": "hervir",
+          "img": "🫕"
+        },
+        {
+          "en": "fry",
+          "es": "freír",
+          "img": "🍳"
+        },
+        {
+          "en": "bake",
+          "es": "hornear",
+          "img": "🧁"
+        },
+        {
+          "en": "grill",
+          "es": "asar a la parrilla",
+          "img": "🔥"
+        },
+        {
+          "en": "roast",
+          "es": "rostizar",
+          "img": "🍗"
+        },
+        {
+          "en": "steam",
+          "es": "cocer al vapor",
+          "img": "♨️"
+        },
+        {
+          "en": "chop",
+          "es": "picar",
+          "img": "🔪"
+        },
+        {
+          "en": "mix",
+          "es": "mezclar",
+          "img": "🥣"
+        },
+        {
+          "en": "add",
+          "es": "agregar",
+          "img": "➕"
+        },
+        {
+          "en": "stir",
+          "es": "revolver",
+          "img": "🥄"
+        },
+        {
+          "en": "slice",
+          "es": "rebanar",
+          "img": "🍞"
+        },
+        {
+          "en": "peel",
+          "es": "pelar",
+          "img": "🥔"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pasado simple vs. present perfect",
+      "explain": "**Present perfect**: experiencias sin fecha (*Have you ever tried…?*). **Pasado simple**: cuando dices cuándo o das detalles.",
+      "examples": [
+        {
+          "en": "==Have you ever eaten== chapulines? — Yes, I ==have==. I ==ate== them in Oaxaca last year."
+        },
+        {
+          "en": "I=='ve never baked== a cake.",
+          "es": "Nunca he horneado un pastel."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbios de secuencia",
+      "explain": "Ordenan los pasos de una receta o instrucción.",
+      "formula": [
+        "==First,== … → ==Then,== … → ==Next,== … → ==After that,== … → ==Finally,== …"
+      ],
+      "examples": [
+        {
+          "en": "==First==, boil the water. ==Then== add the pasta. ==After that==, stir it for 10 minutes. ==Finally==, add the sauce."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "MwX7KtWi8rY",
+          "title": "Conectores de secuencia en inglés",
+          "channel": "Evolugha Profe",
+          "duration": "3:58"
+        },
+        {
+          "youtube": "UQ3LRGRXH6A",
+          "title": "Difference between simple past vs. present perfect",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:56"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-4b"
+    },
+    {
+      "type": "speaking",
+      "title": "Da una receta paso a paso",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==Have you ever made== guacamole?",
+          "es": "¿Alguna vez has hecho guacamole?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, many times! ==First==, ==peel== the avocados. ==Then== ==chop== the onion and tomato.",
+          "es": "¡Sí, muchas veces! Primero pela los aguacates. Luego pica la cebolla y el jitomate."
+        },
+        {
+          "who": "A",
+          "en": "And ==after that==?",
+          "es": "¿Y luego?"
+        },
+        {
+          "who": "B",
+          "en": "==Mix== everything, ==add== salt and lime. ==Finally==, serve it with chips.",
+          "es": "Mezcla todo, agrega sal y limón. Por último, sírvelo con totopos."
+        }
+      ],
+      "items": [
+        "My favorite snack is ==…==. First, ==…==. Then ==…==.",
+        "I've never ==…==, but I've ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Kitchen: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/kitchen.htm"
+        },
+        {
+          "title": "Present perfect vs simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm"
+        },
+        {
+          "title": "Vegetables",
+          "url": "https://www.englisch-hilfen.de/en/words/vegetables.htm"
+        }
+      ]
+    }
+  ]
+}

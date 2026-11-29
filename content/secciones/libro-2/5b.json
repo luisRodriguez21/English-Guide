@@ -1,0 +1,200 @@
+{
+  "book": 2,
+  "section": "5B",
+  "title": "Quejas, quehaceres y peticiones",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Quehaceres",
+      "words": [
+        {
+          "en": "do the dishes",
+          "es": "lavar los trastes",
+          "img": "🍽️",
+          "dict": false
+        },
+        {
+          "en": "do the laundry",
+          "es": "lavar la ropa",
+          "img": "🧺",
+          "dict": "laundry"
+        },
+        {
+          "en": "take out the trash",
+          "es": "sacar la basura",
+          "img": "🗑️",
+          "dict": false
+        },
+        {
+          "en": "vacuum",
+          "es": "aspirar",
+          "img": "🧹"
+        },
+        {
+          "en": "make the bed",
+          "es": "tender la cama",
+          "img": "🛏️",
+          "dict": false
+        },
+        {
+          "en": "clean up",
+          "es": "limpiar, recoger",
+          "img": "🧽",
+          "dict": "clean-up"
+        },
+        {
+          "en": "mow the lawn",
+          "es": "cortar el pasto",
+          "img": "🌱",
+          "dict": "mow"
+        },
+        {
+          "en": "feed the dog",
+          "es": "dar de comer al perro",
+          "img": "🐕",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Phrasal verbs de dos partes (separables)",
+      "explain": "Muchos quehaceres usan *verbo + partícula*. Si el objeto es **pronombre**, va **en medio**.",
+      "table": {
+        "columns": [
+          "Verbo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "turn off / on",
+            "Turn ==off the TV== / Turn ==it off==."
+          ],
+          [
+            "put away",
+            "Put ==your clothes away== / Put ==them away==."
+          ],
+          [
+            "pick up",
+            "Pick ==up your toys== / Pick ==them up==."
+          ],
+          [
+            "take out",
+            "Take ==out the trash== / Take ==it out==."
+          ],
+          [
+            "clean up",
+            "Clean ==up the kitchen== / Clean ==it up==."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Turn ~~off it~~.",
+        "right": "Turn ==it off==."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Peticiones, respuestas con will, disculpas",
+      "examples": [
+        {
+          "en": "I=='m sorry==. I ==forgot== to do the dishes. ==I'll== do them right now.",
+          "es": "Perdón. Olvidé lavar los trastes. Los lavo ahorita."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Petición",
+          "Responder"
+        ],
+        "rows": [
+          [
+            "==Can / Could you== take out the trash?",
+            "Sure, ==I'll== do it now."
+          ],
+          [
+            "==Would you mind== turning down the music?",
+            "No problem. / Sorry, ==I'll== turn it down."
+          ],
+          [
+            "==Please== don't leave your shoes here.",
+            "Oops, sorry! ==I'll== put them away."
+          ]
+        ]
+      },
+      "tip": "*Would you mind* + verbo-**ing**. Si contestas **No** significa que **sí** lo harás (no te molesta).",
+      "common_error": {
+        "wrong": "Would you mind ~~to close~~ the door?",
+        "right": "Would you mind ==closing== the door?"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "MLxZbqEJZjk",
+          "title": "Cómo usar would you mind & do you mind if",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:05"
+        },
+        {
+          "youtube": "JjqLmEd3ryY",
+          "title": "Phrasal verbs: turn up, turn down, hand in",
+          "channel": "Easy Languages",
+          "duration": "5:38"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-5b"
+    },
+    {
+      "type": "speaking",
+      "title": "Quejas entre roomies",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==Could you== please ==do the dishes==? They've been there for two days.",
+          "es": "¿Podrías lavar los trastes? Llevan dos días ahí."
+        },
+        {
+          "who": "B",
+          "en": "Sorry! ==I'll do them== tonight.",
+          "es": "¡Perdón! Los lavo hoy en la noche."
+        },
+        {
+          "who": "A",
+          "en": "And ==would you mind turning down== the music after 11?",
+          "es": "¿Y te molestaría bajarle a la música después de las 11?"
+        },
+        {
+          "who": "B",
+          "en": "Not at all. ==I'll turn it down==.",
+          "es": "Para nada. Le bajo."
+        }
+      ],
+      "items": [
+        "Could you please ==…==?",
+        "I'm sorry, I forgot to ==…==. I'll ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrasal verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/phrasal_verbs.htm"
+        },
+        {
+          "title": "make or do",
+          "url": "https://www.englisch-hilfen.de/en/words/make_do.htm"
+        },
+        {
+          "title": "will-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/will_fut.htm"
+        }
+      ]
+    }
+  ]
+}

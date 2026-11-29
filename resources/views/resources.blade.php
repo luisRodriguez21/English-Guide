@@ -15,6 +15,9 @@
         ['Mr. Rivera', 'Gramática con ejercicios en el mismo video.'],
         ['Inglés Paso a Paso con Lucie', 'Vocabulario por temas con pronunciación.'],
         ['Ingles Fácil - ALEMA', 'Oraciones de ejemplo con traducción.'],
+        ['Inglés Para Perezosos', 'Gramática de nivel intermedio-alto (B2) explicada en español.'],
+        ['Anoder Aprende Inglés', 'Explicaciones muy cortas (2–5 min) de un tema.'],
+        ['BBC Learning English', 'Clases de 1–3 minutos en inglés, con ejemplos.'],
     ];
 @endphp
 <div class="wrap">

@@ -1,0 +1,79 @@
+{
+  "id": "2-3a",
+  "title": "Pasado y used to",
+  "book": 2,
+  "section": "3A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I ___ have long hair, but now it's short.",
+      "options": [
+        "use to",
+        "used to",
+        "was used to"
+      ],
+      "answer": 1,
+      "why": "Afirmativo: **used to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Did you ___ play video games?",
+      "options": [
+        "used to",
+        "use to",
+        "using"
+      ],
+      "answer": 1,
+      "why": "Con *did*: **use to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We ___ live in Tijuana. We've always lived here.",
+      "options": [
+        "didn't use to",
+        "didn't used to",
+        "don't use to"
+      ],
+      "answer": 0,
+      "why": "Negativo: **didn't use to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Where did you ___ up?",
+      "options": [
+        "grew",
+        "grow",
+        "grown"
+      ],
+      "answer": 1,
+      "why": "Con *did*: verbo base **grow**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Escondidillas =",
+      "options": [
+        "marbles",
+        "hide-and-seek",
+        "cartoons"
+      ],
+      "answer": 1,
+      "why": "**hide-and-seek**."
+    },
+    {
+      "type": "order",
+      "prompt": "Ordena la oración.",
+      "words": [
+        "I",
+        "used",
+        "to",
+        "walk",
+        "to",
+        "school",
+        "every",
+        "day"
+      ],
+      "answer": "I used to walk to school every day",
+      "why": "**used to** + verbo base."
+    }
+  ]
+}

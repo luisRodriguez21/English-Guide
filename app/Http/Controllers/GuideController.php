@@ -55,6 +55,7 @@ class GuideController extends Controller
             'q' => (string) $request->query('q', ''),
             'fromUrl' => $request->has('q'),
             'index' => $this->content->searchIndex(),
+            'books' => $this->content->books(),
             'synonyms' => $this->content->synonyms(),
         ]);
     }

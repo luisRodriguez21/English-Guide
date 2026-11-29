@@ -1,0 +1,200 @@
+{
+  "book": 2,
+  "section": "3B",
+  "title": "Transporte y servicios de la ciudad",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Transporte y servicios",
+      "words": [
+        {
+          "en": "subway",
+          "es": "metro",
+          "img": "🚇"
+        },
+        {
+          "en": "bus stop",
+          "es": "parada de camión",
+          "img": "🚏",
+          "dict": "bus-stop"
+        },
+        {
+          "en": "taxi stand",
+          "es": "sitio de taxis",
+          "img": "🚕",
+          "dict": false
+        },
+        {
+          "en": "bike lane",
+          "es": "ciclovía",
+          "img": "🚲",
+          "dict": "cycle-lane"
+        },
+        {
+          "en": "traffic jam",
+          "es": "embotellamiento",
+          "img": "🚗",
+          "dict": "traffic-jam"
+        },
+        {
+          "en": "parking lot",
+          "es": "estacionamiento",
+          "img": "🅿️",
+          "dict": "car-park"
+        },
+        {
+          "en": "streetlight",
+          "es": "alumbrado público",
+          "img": "💡"
+        },
+        {
+          "en": "garbage collection",
+          "es": "recolección de basura",
+          "img": "🗑️",
+          "dict": "garbage"
+        },
+        {
+          "en": "public transportation",
+          "es": "transporte público",
+          "img": "🚌",
+          "dict": "public-transport"
+        },
+        {
+          "en": "pothole",
+          "es": "bache",
+          "img": "🕳️"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Expresiones de cantidad",
+      "explain": "Para opinar sobre servicios: **too many / fewer** con contables; **too much / less** con incontables; **more** y **(not) enough** con ambos.",
+      "table": {
+        "columns": [
+          "Contables (cars, buses)",
+          "Incontables (traffic, pollution)"
+        ],
+        "rows": [
+          [
+            "There are ==too many== cars.",
+            "There is ==too much== traffic."
+          ],
+          [
+            "We need ==fewer== cars.",
+            "We need ==less== pollution."
+          ],
+          [
+            "We need ==more== buses.",
+            "We need ==more== parking."
+          ],
+          [
+            "There ==aren't enough== bike lanes.",
+            "There ==isn't enough== public transportation."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "There are ~~less~~ buses at night.",
+        "right": "There are ==fewer== buses at night."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas indirectas (más amables)",
+      "explain": "Para pedir información a desconocidos: **Can you tell me / Do you know** + palabra Wh- + **sujeto + verbo** (orden normal, sin *do/does*).",
+      "table": {
+        "columns": [
+          "Directa",
+          "Indirecta"
+        ],
+        "rows": [
+          [
+            "Where is the subway station?",
+            "Can you tell me ==where the subway station is==?"
+          ],
+          [
+            "What time does the bus leave?",
+            "Do you know ==what time the bus leaves==?"
+          ],
+          [
+            "How much is a ticket?",
+            "Could you tell me ==how much a ticket is==?"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Do you know where ~~is the bank~~?",
+        "right": "Do you know where ==the bank is==?"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "WBHKn1-C7rw",
+          "title": "Cuándo usar enough, not enough, too much, too many",
+          "channel": "Aprender inglés con Irina",
+          "duration": "5:23"
+        },
+        {
+          "youtube": "8BAhc0UbJMw",
+          "title": "Direct & indirect questions explained in Spanish",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:45"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-3b"
+    },
+    {
+      "type": "speaking",
+      "title": "Evalúa los servicios de tu ciudad",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Excuse me, ==can you tell me where the bus stop is==?",
+          "es": "Disculpe, ¿me puede decir dónde está la parada?"
+        },
+        {
+          "who": "B",
+          "en": "Sure, it's on the corner. But there ==aren't enough== buses at night.",
+          "es": "Claro, en la esquina. Pero no hay suficientes camiones en la noche."
+        },
+        {
+          "who": "A",
+          "en": "I know. And there's ==too much== traffic.",
+          "es": "Lo sé. Y hay demasiado tráfico."
+        },
+        {
+          "who": "B",
+          "en": "The city needs ==more== bike lanes and ==fewer== cars.",
+          "es": "La ciudad necesita más ciclovías y menos coches."
+        }
+      ],
+      "items": [
+        "In my city there are too many ==…== and there isn't enough ==…==.",
+        "Do you know where ==…== is?"
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "much, many",
+          "url": "https://www.englisch-hilfen.de/en/grammar/much_many.htm"
+        },
+        {
+          "title": "Word order: questions",
+          "url": "https://www.englisch-hilfen.de/en/grammar/frage.htm"
+        },
+        {
+          "title": "a lot of / lots of",
+          "url": "https://www.englisch-hilfen.de/en/grammar/lot_of.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "checkpoint-2",
+  "title": "Checkpoint Libro 2",
+  "book": 2,
+  "label": "Lecciones 1 a 7",
+  "mixed_from": [
+    {
+      "quiz": "2-1a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-1b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-2a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-2b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-3a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-3b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-4a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-4b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-5a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-5b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-6a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-6b",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-7a",
+      "questions": [
+        0,
+        2
+      ]
+    },
+    {
+      "quiz": "2-7b",
+      "questions": [
+        0,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "2-3b",
+  "title": "Cantidades y preguntas indirectas",
+  "book": 2,
+  "section": "3B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "There is ___ noise at night.",
+      "options": [
+        "too many",
+        "too much",
+        "fewer"
+      ],
+      "answer": 1,
+      "why": "Incontable: **too much**."
+    },
+    {
+      "type": "choice",
+      "prompt": "We need ___ cars on the streets.",
+      "options": [
+        "less",
+        "fewer",
+        "much"
+      ],
+      "answer": 1,
+      "why": "Contable: **fewer**."
+    },
+    {
+      "type": "choice",
+      "prompt": "There aren't ___ parks for children.",
+      "options": [
+        "enough",
+        "too",
+        "much"
+      ],
+      "answer": 0,
+      "why": "**not enough** = no suficientes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Can you tell me where ___?",
+      "options": [
+        "is the station",
+        "the station is",
+        "does the station"
+      ],
+      "answer": 1,
+      "why": "Orden normal: **the station is**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Do you know what time ___?",
+      "options": [
+        "does the store open",
+        "the store opens",
+        "opens the store"
+      ],
+      "answer": 1,
+      "why": "Sin *does* y sujeto + verbo: **the store opens**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Bache =",
+      "options": [
+        "pothole",
+        "traffic jam",
+        "streetlight"
+      ],
+      "answer": 0,
+      "why": "**pothole**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: There is ___ much pollution. (demasiada)",
+      "answer": "too",
+      "why": "**too much**."
+    }
+  ]
+}

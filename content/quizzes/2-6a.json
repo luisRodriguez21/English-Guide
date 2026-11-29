@@ -1,0 +1,69 @@
+{
+  "id": "2-6a",
+  "title": "Usos e instrucciones",
+  "book": 2,
+  "section": "6A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I use this app ___ English.",
+      "options": [
+        "practice",
+        "to practice",
+        "for practice"
+      ],
+      "answer": 1,
+      "why": "Propósito con verbo: **to practice**."
+    },
+    {
+      "type": "choice",
+      "prompt": "A mouse is ___ moving the cursor.",
+      "options": [
+        "for",
+        "to",
+        "used"
+      ],
+      "answer": 0,
+      "why": "**for** + -ing."
+    },
+    {
+      "type": "choice",
+      "prompt": "Scissors are used ___ paper.",
+      "options": [
+        "cut",
+        "for cutting",
+        "to cutting"
+      ],
+      "answer": 1,
+      "why": "*used for* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ to charge your phone before the trip.",
+      "options": [
+        "Remember",
+        "Remembering",
+        "To remember"
+      ],
+      "answer": 0,
+      "why": "Imperativo + infinitivo: **Remember to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Reiniciar =",
+      "options": [
+        "restart",
+        "refresh",
+        "reload"
+      ],
+      "answer": 0,
+      "why": "**restart**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Make ___ the cable is plugged in.",
+      "answer": "sure",
+      "why": "**Make sure** = asegúrate."
+    }
+  ]
+}

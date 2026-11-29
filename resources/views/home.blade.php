@@ -27,7 +27,7 @@
     </a>
 
     <section class="stack">
-        <div class="section-h"><h2>Tus libros</h2><span class="muted" style="font-size:.88rem">14 lecciones cada uno</span></div>
+        <div class="section-h"><h2>Tus libros</h2><span class="muted" style="font-size:.88rem">{{ count($books) }} libros</span></div>
         <div class="books">
             @foreach ($books as $n => $b)
                 <a class="book" href="{{ route('book', $n) }}" style="--bc:var(--b{{ $n }})">

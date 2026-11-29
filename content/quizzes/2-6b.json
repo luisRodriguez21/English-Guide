@@ -1,0 +1,69 @@
+{
+  "id": "2-6b",
+  "title": "Tradiciones y cláusulas de tiempo",
+  "book": 2,
+  "section": "6B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "New Year's Eve is the night ___ we watch fireworks.",
+      "options": [
+        "when",
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "why": "Tiempo: **when**."
+    },
+    {
+      "type": "choice",
+      "prompt": "After we ___, we dance.",
+      "options": [
+        "will eat",
+        "eat",
+        "eating"
+      ],
+      "answer": 1,
+      "why": "Con *after* va presente: **eat**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the guests arrive, we clean the house.",
+      "options": [
+        "Before",
+        "When that",
+        "After of"
+      ],
+      "answer": 0,
+      "why": "**Before** = antes de que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Desfile =",
+      "options": [
+        "parade",
+        "festival",
+        "costume"
+      ],
+      "answer": 0,
+      "why": "**parade**."
+    },
+    {
+      "type": "choice",
+      "prompt": "A ___ is what you wear on Halloween.",
+      "options": [
+        "custom",
+        "costume",
+        "tradition"
+      ],
+      "answer": 1,
+      "why": "Disfraz = **costume** (*custom* = costumbre)."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Christmas is a time ___ families get together.",
+      "answer": "when",
+      "why": "**when** para tiempo."
+    }
+  ]
+}

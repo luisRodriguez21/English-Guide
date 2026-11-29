@@ -1,0 +1,171 @@
+{
+  "book": 2,
+  "section": "6A",
+  "title": "Tecnología e instrucciones",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Tecnología",
+      "words": [
+        {
+          "en": "charger",
+          "es": "cargador",
+          "img": "🔌"
+        },
+        {
+          "en": "screen",
+          "es": "pantalla",
+          "img": "🖥️"
+        },
+        {
+          "en": "keyboard",
+          "es": "teclado",
+          "img": "⌨️"
+        },
+        {
+          "en": "battery",
+          "es": "batería",
+          "img": "🔋"
+        },
+        {
+          "en": "Wi-Fi",
+          "es": "wifi",
+          "img": "📶",
+          "dict": "wi-fi"
+        },
+        {
+          "en": "download",
+          "es": "descargar",
+          "img": "⬇️"
+        },
+        {
+          "en": "restart",
+          "es": "reiniciar",
+          "img": "🔁"
+        },
+        {
+          "en": "plug in",
+          "es": "conectar",
+          "img": "🔌",
+          "dict": "plug-in"
+        },
+        {
+          "en": "update",
+          "es": "actualizar",
+          "img": "🆕"
+        },
+        {
+          "en": "device",
+          "es": "dispositivo",
+          "img": "📱"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Infinitivos y gerundios para hablar de usos",
+      "explain": "Para explicar **para qué sirve** algo:",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==to== + verbo",
+            "I use my phone ==to take== pictures."
+          ],
+          [
+            "==for== + -ing",
+            "A charger is ==for charging== your phone."
+          ],
+          [
+            "==used to / used for==",
+            "This app ==is used to== translate. / It's ==used for== translating."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "A remote is for ~~change~~ channels.",
+        "right": "A remote is for ==changing== channels."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Dar sugerencias con imperativos e infinitivos",
+      "formula": [
+        "Imperativo: ==Turn it off== and on again. ==Don't forget to== save the file.",
+        "Infinitivo: ==Be sure to== charge it. ==Remember to== update the app. ==Try to== restart it.",
+        "==Make sure (that)== the cable is plugged in."
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "L81qZzPMZYk",
+          "title": "Verbos en inglés: infinitivo vs. gerundio",
+          "channel": "Inglés con el Güero",
+          "duration": "15:12"
+        },
+        {
+          "youtube": "_wwKJnIHHnc",
+          "title": "50 essential phrases (instructions and problems)",
+          "channel": "Kale Anders",
+          "duration": "12:16"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-6a"
+    },
+    {
+      "type": "speaking",
+      "title": "Da instrucciones técnicas",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "My laptop is really slow. What should I do?",
+          "es": "Mi laptop está muy lenta. ¿Qué hago?"
+        },
+        {
+          "who": "B",
+          "en": "First, ==try to restart== it. And ==make sure== it's updated.",
+          "es": "Primero intenta reiniciarla. Y asegúrate de que esté actualizada."
+        },
+        {
+          "who": "A",
+          "en": "What's this app ==used for==?",
+          "es": "¿Para qué sirve esta app?"
+        },
+        {
+          "who": "B",
+          "en": "It's ==for cleaning== old files. ==Don't forget to== save your work first!",
+          "es": "Es para limpiar archivos viejos. ¡No olvides guardar tu trabajo primero!"
+        }
+      ],
+      "items": [
+        "I use my phone to ==…== and for ==…ing==.",
+        "Remember to ==…==. Don't forget to ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Infinitive with to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/infinitiv_to.htm"
+        },
+        {
+          "title": "Imperative",
+          "url": "https://www.englisch-hilfen.de/en/grammar/imperativ.htm"
+        },
+        {
+          "title": "The Internet: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/the_internet.htm"
+        }
+      ]
+    }
+  ]
+}

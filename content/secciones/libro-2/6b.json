@@ -1,0 +1,171 @@
+{
+  "book": 2,
+  "section": "6B",
+  "title": "Fiestas, festivales y costumbres",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Celebraciones",
+      "words": [
+        {
+          "en": "festival",
+          "es": "festival",
+          "img": "🎪"
+        },
+        {
+          "en": "parade",
+          "es": "desfile",
+          "img": "🎺"
+        },
+        {
+          "en": "fireworks",
+          "es": "fuegos artificiales",
+          "img": "🎆"
+        },
+        {
+          "en": "costume",
+          "es": "disfraz",
+          "img": "🎭"
+        },
+        {
+          "en": "decorations",
+          "es": "adornos",
+          "img": "🎊",
+          "dict": "decoration"
+        },
+        {
+          "en": "altar",
+          "es": "altar",
+          "img": "🕯️"
+        },
+        {
+          "en": "celebrate",
+          "es": "celebrar",
+          "img": "🥳"
+        },
+        {
+          "en": "custom",
+          "es": "costumbre",
+          "img": "📜"
+        },
+        {
+          "en": "tradition",
+          "es": "tradición",
+          "img": "🪅"
+        },
+        {
+          "en": "get together",
+          "es": "reunirse",
+          "img": "👨‍👩‍👧",
+          "dict": "get-together"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Relative clauses de tiempo: when",
+      "explain": "Para describir un día o época: sustantivo de tiempo + **when** + oración.",
+      "examples": [
+        {
+          "en": "Día de Muertos is a day ==when== families remember their loved ones.",
+          "es": "Es un día en que las familias recuerdan a sus seres queridos."
+        },
+        {
+          "en": "December is the month ==when== we have posadas."
+        },
+        {
+          "en": "Spring is the season ==when== the jacarandas bloom."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Cláusulas de tiempo: when, before, after",
+      "explain": "Ordenan acciones. Con **when, before, after** sobre el futuro va **presente**, no *will*.",
+      "examples": [
+        {
+          "en": "==Before== the party starts, we decorate the house."
+        },
+        {
+          "en": "==After== we eat, we break the piñata."
+        },
+        {
+          "en": "==When== it's midnight, we eat twelve grapes.",
+          "es": "Cuando es medianoche, comemos doce uvas."
+        }
+      ],
+      "common_error": {
+        "wrong": "When the parade ~~will start~~, we'll go.",
+        "right": "When the parade ==starts==, we'll go."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "OtZfWV5ga5c",
+          "title": "Adverbial clauses of time: before, after, when",
+          "channel": "Yes en Inglés",
+          "duration": "7:46"
+        },
+        {
+          "youtube": "Pet4ad8JLXs",
+          "title": "Everyday grammar: time clause before/after",
+          "channel": "VOA Learning English",
+          "duration": "2:01"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-6b"
+    },
+    {
+      "type": "speaking",
+      "title": "Explica una tradición",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What's your favorite holiday?",
+          "es": "¿Cuál es tu fiesta favorita?"
+        },
+        {
+          "who": "B",
+          "en": "Día de Muertos. It's a time ==when== we remember our family members ==who== died.",
+          "es": "Día de Muertos. Es cuando recordamos a nuestros familiares que murieron."
+        },
+        {
+          "who": "A",
+          "en": "What do you do?",
+          "es": "¿Qué hacen?"
+        },
+        {
+          "who": "B",
+          "en": "==Before== November 1st, we build an ==altar==. ==After== we put the photos, we add pan de muerto and flowers.",
+          "es": "Antes del 1 de noviembre armamos un altar. Después de poner las fotos, agregamos pan de muerto y flores."
+        }
+      ],
+      "items": [
+        "==(fiesta)== is a day when ==…==.",
+        "Before ==…==, we ==…==. After ==…==, we ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Christmas: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/christmas.htm"
+        },
+        {
+          "title": "Halloween: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/halloween.htm"
+        },
+        {
+          "title": "Relative clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/relative_clauses.htm"
+        }
+      ]
+    }
+  ]
+}

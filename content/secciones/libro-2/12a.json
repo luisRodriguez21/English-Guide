@@ -1,0 +1,193 @@
+{
+  "book": 2,
+  "section": "12A",
+  "title": "Favores y peticiones formales",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Favores y mensajes",
+      "words": [
+        {
+          "en": "do someone a favor",
+          "es": "hacerle un favor a alguien",
+          "img": "🙏",
+          "dict": "favour"
+        },
+        {
+          "en": "borrow",
+          "es": "pedir prestado",
+          "img": "📥"
+        },
+        {
+          "en": "lend",
+          "es": "prestar",
+          "img": "📤"
+        },
+        {
+          "en": "give someone a ride",
+          "es": "dar aventón",
+          "img": "🚗",
+          "dict": "ride"
+        },
+        {
+          "en": "water the plants",
+          "es": "regar las plantas",
+          "img": "🪴",
+          "dict": false
+        },
+        {
+          "en": "pick someone up",
+          "es": "recoger a alguien",
+          "img": "🚙",
+          "dict": "pick-up"
+        },
+        {
+          "en": "leave a message",
+          "es": "dejar un mensaje",
+          "img": "📝",
+          "dict": false
+        },
+        {
+          "en": "owe someone",
+          "es": "deberle algo a alguien",
+          "img": "💸",
+          "dict": "owe"
+        }
+      ],
+      "intro": "**borrow** = tú recibes. **lend** = tú das: *Can I **borrow** your car? / Can you **lend** me your car?*"
+    },
+    {
+      "type": "grammar",
+      "title": "Peticiones: de informal a muy formal",
+      "table": {
+        "columns": [
+          "Nivel",
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "informal",
+            "==Can you== + verbo?",
+            "==Can you== lend me $10?"
+          ],
+          [
+            "cortés",
+            "==Could you / Would you== + verbo?",
+            "==Could you== help me move?"
+          ],
+          [
+            "muy cortés",
+            "==Would you mind== + -ing?",
+            "==Would you mind lending== me your car?"
+          ],
+          [
+            "muy cortés",
+            "==Is it OK if / Do you mind if== I + presente?",
+            "==Do you mind if== I borrow your charger?"
+          ],
+          [
+            "formal",
+            "==Would it be possible to== + verbo?",
+            "==Would it be possible to== change the date?"
+          ],
+          [
+            "formal",
+            "==I was wondering if== you could + verbo",
+            "==I was wondering if== you could help me."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Would you mind ~~to give~~ me a ride?",
+        "right": "Would you mind ==giving== me a ride?"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Peticiones indirectas",
+      "explain": "Para pasar una petición a otra persona: **ask / tell + persona + (not) to + verbo**.",
+      "examples": [
+        {
+          "en": "Can you ==ask== Paco ==to bring== the chairs?"
+        },
+        {
+          "en": "==Tell== them ==not to make== noise after 10."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "MLxZbqEJZjk",
+          "title": "Cómo usar would you mind & do you mind if",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:05"
+        },
+        {
+          "youtube": "iNNiKdskldg",
+          "title": "Polite requests: could you, would you mind…",
+          "channel": "Business English Speaking Practice",
+          "duration": "5:30"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-12a"
+    },
+    {
+      "type": "speaking",
+      "title": "Pide un favor",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi, Sam. ==I was wondering if== you could ==do me a favor==.",
+          "es": "Hola, Sam. Me preguntaba si podrías hacerme un favor."
+        },
+        {
+          "who": "B",
+          "en": "Sure. What is it?",
+          "es": "Claro. ¿Qué es?"
+        },
+        {
+          "who": "A",
+          "en": "==Would you mind watering== my plants this weekend? I'm going away.",
+          "es": "¿Te molestaría regar mis plantas este fin de semana? Voy a salir."
+        },
+        {
+          "who": "B",
+          "en": "No problem. ==Could you leave== me the key?",
+          "es": "Sin problema. ¿Me dejas la llave?"
+        },
+        {
+          "who": "A",
+          "en": "Of course. Thanks, ==I owe you one==!",
+          "es": "¡Claro! Gracias, te debo una."
+        }
+      ],
+      "items": [
+        "Would you mind ==…ing==?",
+        "I was wondering if you could ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Conversation",
+          "url": "https://www.englisch-hilfen.de/en/words/conversation.htm"
+        },
+        {
+          "title": "borrow or lend",
+          "url": "https://www.englisch-hilfen.de/en/words/borrow_lend.htm"
+        },
+        {
+          "title": "Invitations and requests (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/invitations"
+        }
+      ]
+    }
+  ]
+}

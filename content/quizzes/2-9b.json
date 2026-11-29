@@ -1,0 +1,72 @@
+{
+  "id": "2-9b",
+  "title": "Posibilidad, permiso y gestos",
+  "book": 2,
+  "section": "9B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "She is smiling a lot. She ___ be happy.",
+      "options": [
+        "must",
+        "can't",
+        "mustn't"
+      ],
+      "answer": 0,
+      "why": "Deducción segura: **must**."
+    },
+    {
+      "type": "choice",
+      "prompt": "He ___ be at home. The lights are off. (no estoy seguro)",
+      "options": [
+        "might",
+        "must",
+        "has to"
+      ],
+      "answer": 0,
+      "why": "Posibilidad: **might**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ smoke in the hospital.",
+      "options": [
+        "don't have to",
+        "can't",
+        "might not"
+      ],
+      "answer": 1,
+      "why": "Prohibición: **can't / mustn't**."
+    },
+    {
+      "type": "choice",
+      "prompt": "You ___ bring food. Lunch is included.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "can't"
+      ],
+      "answer": 0,
+      "why": "No es necesario: **don't have to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "To move your head up and down means “yes”. That's a…",
+      "options": [
+        "nod",
+        "shrug",
+        "wink"
+      ],
+      "answer": 0,
+      "why": "**nod** = asentir."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: ___ (quizá) he's nervous. (al inicio)",
+      "answer": "Maybe",
+      "why": "**Maybe** = quizá (al inicio).",
+      "accept": [
+        "Perhaps"
+      ]
+    }
+  ]
+}

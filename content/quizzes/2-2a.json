@@ -1,0 +1,69 @@
+{
+  "id": "2-2a",
+  "title": "Planes y mensajes",
+  "book": 2,
+  "section": "2A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I ___ my dentist at 4 tomorrow. I have an appointment.",
+      "options": [
+        "see",
+        "am seeing",
+        "will seeing"
+      ],
+      "answer": 1,
+      "why": "Plan arreglado: **am seeing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tell Pedro ___ me back.",
+      "options": [
+        "call",
+        "to call",
+        "calling"
+      ],
+      "answer": 1,
+      "why": "tell + persona + **to** + verbo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ask them ___ late.",
+      "options": [
+        "not be",
+        "to not being",
+        "not to be"
+      ],
+      "answer": 2,
+      "why": "Negativo: **not to be**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Would you like to come to my party? — ___",
+      "options": [
+        "Yes, I'd love to!",
+        "Yes, I like.",
+        "Yes, I would like."
+      ],
+      "answer": 0,
+      "why": "Respuesta natural: **I'd love to!**"
+    },
+    {
+      "type": "choice",
+      "prompt": "What ___ this weekend?",
+      "options": [
+        "do you do",
+        "are you doing",
+        "you are doing"
+      ],
+      "answer": 1,
+      "why": "Planes: **are you doing**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Can I take a ___? (dejar un mensaje)",
+      "answer": "message",
+      "why": "**take a message**."
+    }
+  ]
+}

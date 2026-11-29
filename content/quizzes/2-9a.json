@@ -1,0 +1,66 @@
+{
+  "id": "2-9a",
+  "title": "-ed / -ing y relativos",
+  "book": 2,
+  "section": "9A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "The movie was so ___. I fell asleep.",
+      "options": [
+        "bored",
+        "boring"
+      ],
+      "answer": 1,
+      "why": "La cosa → **boring**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'm ___ in history.",
+      "options": [
+        "interested",
+        "interesting"
+      ],
+      "answer": 0,
+      "why": "La persona → **interested**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The roller coaster was ___!",
+      "options": [
+        "excited",
+        "exciting"
+      ],
+      "answer": 1,
+      "why": "La cosa → **exciting**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Frida is a painter ___ work is famous worldwide.",
+      "options": [
+        "who",
+        "whose",
+        "which"
+      ],
+      "answer": 1,
+      "why": "Posesión: **whose**."
+    },
+    {
+      "type": "choice",
+      "prompt": "This is the book ___ I told you about.",
+      "options": [
+        "who",
+        "that",
+        "whose"
+      ],
+      "answer": 1,
+      "why": "Cosa: **that / which**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: We were ___ (surprise) by the ending.",
+      "answer": "surprised",
+      "why": "La persona: **surprised**."
+    }
+  ]
+}

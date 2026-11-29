@@ -1,0 +1,69 @@
+{
+  "id": "2-14a",
+  "title": "Preferencias y by + -ing",
+  "book": 2,
+  "section": "14A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I'd rather ___ at home tonight.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying"
+      ],
+      "answer": 0,
+      "why": "*would rather* + **verbo base**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'd prefer ___ in the morning.",
+      "options": [
+        "study",
+        "to study",
+        "studying"
+      ],
+      "answer": 1,
+      "why": "*would prefer* + **to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She improved her pronunciation ___ songs.",
+      "options": [
+        "by singing",
+        "for singing",
+        "to sing"
+      ],
+      "answer": 0,
+      "why": "**by + -ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I'd rather walk ___ take the bus.",
+      "options": [
+        "than",
+        "that",
+        "to"
+      ],
+      "answer": 0,
+      "why": "**would rather… than…**"
+    },
+    {
+      "type": "choice",
+      "prompt": "Autodidacta =",
+      "options": [
+        "self-taught",
+        "first aid",
+        "budget"
+      ],
+      "answer": 0,
+      "why": "**self-taught**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: You can save money ___ cooking at home.",
+      "answer": "by",
+      "why": "**by + -ing**."
+    }
+  ]
+}

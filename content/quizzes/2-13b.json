@@ -1,0 +1,69 @@
+{
+  "id": "2-13b",
+  "title": "Quejas y pasiva",
+  "book": 2,
+  "section": "13B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "My car ___ right now.",
+      "options": [
+        "is repairing",
+        "is being repaired",
+        "has repaired"
+      ],
+      "answer": 1,
+      "why": "Pasiva continua: **is being repaired**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My package ___ yet.",
+      "options": [
+        "hasn't delivered",
+        "hasn't been delivered",
+        "isn't delivering"
+      ],
+      "answer": 1,
+      "why": "Pasiva present perfect: **hasn't been delivered**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The window needs ___.",
+      "options": [
+        "clean",
+        "cleaning",
+        "to clean"
+      ],
+      "answer": 1,
+      "why": "**need + -ing** (sentido pasivo)."
+    },
+    {
+      "type": "choice",
+      "prompt": "The sink is ___. There's water everywhere!",
+      "options": [
+        "leaking",
+        "stained",
+        "missing"
+      ],
+      "answer": 0,
+      "why": "**leaking** = gotea."
+    },
+    {
+      "type": "choice",
+      "prompt": "My shirt is stained ___ the wine.",
+      "options": [
+        "from",
+        "for",
+        "by"
+      ],
+      "answer": 0,
+      "why": "Causa: **from**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: The TV needs to be ___ (fix).",
+      "answer": "fixed",
+      "why": "**needs to be fixed**."
+    }
+  ]
+}

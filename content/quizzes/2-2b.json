@@ -1,0 +1,69 @@
+{
+  "id": "2-2b",
+  "title": "Cambios y verbo + infinitivo",
+  "book": 2,
+  "section": "2B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I hope ___ a doctor one day.",
+      "options": [
+        "being",
+        "to be",
+        "be"
+      ],
+      "answer": 1,
+      "why": "*hope* + **to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She ___ a lot since high school.",
+      "options": [
+        "changed",
+        "has changed",
+        "change"
+      ],
+      "answer": 1,
+      "why": "Hasta hoy: **has changed**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My English is ___ than last year.",
+      "options": [
+        "gooder",
+        "better",
+        "more good"
+      ],
+      "answer": 1,
+      "why": "good → **better**."
+    },
+    {
+      "type": "choice",
+      "prompt": "They decided ___ married in June.",
+      "options": [
+        "getting",
+        "to get",
+        "get"
+      ],
+      "answer": 1,
+      "why": "*decide* + **to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Sentar cabeza =",
+      "options": [
+        "settle down",
+        "grow up",
+        "move"
+      ],
+      "answer": 0,
+      "why": "**settle down**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I plan ___ save money this year.",
+      "answer": "to",
+      "why": "*plan* + **to** + verbo."
+    }
+  ]
+}

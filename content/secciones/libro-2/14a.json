@@ -1,0 +1,175 @@
+{
+  "book": 2,
+  "section": "14A",
+  "title": "Educación y formas de aprender",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Aprendizaje y habilidades para la vida",
+      "words": [
+        {
+          "en": "take a course",
+          "es": "tomar un curso",
+          "img": "📚",
+          "dict": "course"
+        },
+        {
+          "en": "online class",
+          "es": "clase en línea",
+          "img": "💻",
+          "dict": "online"
+        },
+        {
+          "en": "learn by heart",
+          "es": "aprender de memoria",
+          "img": "🧠",
+          "dict": "by-heart"
+        },
+        {
+          "en": "practice",
+          "es": "practicar",
+          "img": "🔁"
+        },
+        {
+          "en": "first aid",
+          "es": "primeros auxilios",
+          "img": "🩹",
+          "dict": "first-aid"
+        },
+        {
+          "en": "budget",
+          "es": "presupuesto",
+          "img": "💰"
+        },
+        {
+          "en": "public speaking",
+          "es": "hablar en público",
+          "img": "🎤",
+          "dict": "public-speaking"
+        },
+        {
+          "en": "self-taught",
+          "es": "autodidacta",
+          "img": "🎓"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "would rather y would prefer",
+      "explain": "Para decir **qué preferirías** en una situación.",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==would rather== + verbo (+ than)",
+            "I=='d rather== study online ==than== go to class."
+          ],
+          [
+            "==would rather not== + verbo",
+            "I=='d rather not== take a test."
+          ],
+          [
+            "==would prefer to== + verbo (+ rather than)",
+            "I=='d prefer to== learn in groups."
+          ],
+          [
+            "==would prefer not to== + verbo",
+            "I=='d prefer not to== work alone."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I'd rather ~~to study~~.",
+        "right": "I'd rather ==study==. (*rather* sin *to*; *prefer* con *to*)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "By + -ing: cómo hacer algo",
+      "examples": [
+        {
+          "en": "You can improve your English ==by watching== series with subtitles.",
+          "es": "Puedes mejorar tu inglés viendo series con subtítulos."
+        },
+        {
+          "en": "I learned to cook ==by watching== my grandma."
+        },
+        {
+          "en": "The best way to remember words is ==by using== them."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "XlBfQXcGg9w",
+          "title": "Prefer, would prefer or would rather?",
+          "channel": "BBC Learning English",
+          "duration": "2:58"
+        },
+        {
+          "youtube": "IRsS8tgkCY8",
+          "title": "How to use rather and prefer in English",
+          "channel": "Inglés Para Perezosos",
+          "duration": "9:37"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-14a"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Cómo prefieres aprender?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Would you ==rather== take an online class or go to a school?",
+          "es": "¿Preferirías una clase en línea o ir a una escuela?"
+        },
+        {
+          "who": "B",
+          "en": "I=='d rather== go to a school. I=='d prefer to== meet people.",
+          "es": "Preferiría ir a una escuela. Prefiero conocer gente."
+        },
+        {
+          "who": "A",
+          "en": "How do you learn vocabulary?",
+          "es": "¿Cómo aprendes vocabulario?"
+        },
+        {
+          "who": "B",
+          "en": "==By writing== new words in a notebook and ==by using== them in conversations.",
+          "es": "Escribiendo palabras nuevas en un cuaderno y usándolas al conversar."
+        }
+      ],
+      "items": [
+        "I'd rather ==…== than ==…==.",
+        "The best way to learn ==…== is by ==…ing==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Classroom English",
+          "url": "https://www.englisch-hilfen.de/en/words/anweisungen.htm"
+        },
+        {
+          "title": "Sentences – At school",
+          "url": "https://www.englisch-hilfen.de/en/words/schule1.htm"
+        },
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        }
+      ]
+    }
+  ]
+}

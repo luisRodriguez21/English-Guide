@@ -1,0 +1,69 @@
+{
+  "id": "2-14b",
+  "title": "have something done y sugerencias",
+  "book": 2,
+  "section": "14B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I need to ___ my car fixed.",
+      "options": [
+        "have",
+        "do",
+        "make"
+      ],
+      "answer": 0,
+      "why": "**have / get** + cosa + participio."
+    },
+    {
+      "type": "choice",
+      "prompt": "She got her phone ___.",
+      "options": [
+        "repair",
+        "repaired",
+        "repairing"
+      ],
+      "answer": 1,
+      "why": "Participio: **repaired**."
+    },
+    {
+      "type": "choice",
+      "prompt": "What about ___ a yoga class?",
+      "options": [
+        "take",
+        "taking",
+        "to take"
+      ],
+      "answer": 1,
+      "why": "*What about* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Why don't you ___ to the doctor?",
+      "options": [
+        "go",
+        "going",
+        "to go"
+      ],
+      "answer": 0,
+      "why": "*Why don't you* + **verbo base**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tintorería =",
+      "options": [
+        "dry cleaner's",
+        "tailor",
+        "nail salon"
+      ],
+      "answer": 0,
+      "why": "**dry cleaner's**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I had my hair ___ (cut) yesterday.",
+      "answer": "cut",
+      "why": "*cut* (participio igual): **had my hair cut**."
+    }
+  ]
+}

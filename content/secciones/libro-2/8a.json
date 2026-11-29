@@ -1,0 +1,172 @@
+{
+  "book": 2,
+  "section": "8A",
+  "title": "Monumentos y lugares famosos: la pasiva",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Monumentos y conocimiento del mundo",
+      "words": [
+        {
+          "en": "pyramid",
+          "es": "pirámide",
+          "img": "🔺"
+        },
+        {
+          "en": "cathedral",
+          "es": "catedral",
+          "img": "⛪"
+        },
+        {
+          "en": "statue",
+          "es": "estatua",
+          "img": "🗽"
+        },
+        {
+          "en": "bridge",
+          "es": "puente",
+          "img": "🌉"
+        },
+        {
+          "en": "tower",
+          "es": "torre",
+          "img": "🗼"
+        },
+        {
+          "en": "palace",
+          "es": "palacio",
+          "img": "🏰"
+        },
+        {
+          "en": "ruins",
+          "es": "ruinas",
+          "img": "🏛️",
+          "dict": "ruin"
+        },
+        {
+          "en": "wall",
+          "es": "muralla",
+          "img": "🧱"
+        },
+        {
+          "en": "built",
+          "es": "construido",
+          "img": "🏗️",
+          "dict": "build"
+        },
+        {
+          "en": "designed",
+          "es": "diseñado",
+          "img": "📐",
+          "dict": "design"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pasiva en pasado con by",
+      "explain": "Para decir **quién** hizo algo famoso: **was / were + participio + by** + persona.",
+      "examples": [
+        {
+          "en": "The Eiffel Tower ==was designed by== Gustave Eiffel."
+        },
+        {
+          "en": "The pyramids of Teotihuacan ==were built by== an ancient civilization."
+        },
+        {
+          "en": "*One Hundred Years of Solitude* ==was written by== García Márquez."
+        }
+      ],
+      "common_error": {
+        "wrong": "Machu Picchu ~~built~~ by the Incas.",
+        "right": "Machu Picchu ==was built== by the Incas."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Pasiva en presente sin by",
+      "explain": "Cuando **no importa quién** lo hace (o es la gente en general): **is / are + participio**.",
+      "examples": [
+        {
+          "en": "Spanish ==is spoken== in 21 countries.",
+          "es": "El español se habla en 21 países."
+        },
+        {
+          "en": "Tequila ==is made== in Jalisco."
+        },
+        {
+          "en": "The museum ==is visited== by millions every year.",
+          "es": "(aquí *by* da un dato importante)"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "ntAL1niM794",
+          "title": "Voz pasiva en pasado simple en inglés",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "4:41"
+        },
+        {
+          "youtube": "4u0x-amIKQY",
+          "title": "Passive voice in present, past and future simple",
+          "channel": "Clases de inglés en español",
+          "duration": "5:01"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-8a"
+    },
+    {
+      "type": "speaking",
+      "title": "Concurso de cultura general",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Who ==was== the Mona Lisa ==painted by==?",
+          "es": "¿Quién pintó la Mona Lisa?"
+        },
+        {
+          "who": "B",
+          "en": "It ==was painted by== Leonardo da Vinci.",
+          "es": "Leonardo da Vinci."
+        },
+        {
+          "who": "A",
+          "en": "Where ==is== Portuguese ==spoken==?",
+          "es": "¿Dónde se habla portugués?"
+        },
+        {
+          "who": "B",
+          "en": "It=='s spoken== in Brazil and Portugal… and other countries.",
+          "es": "En Brasil y Portugal… y otros países."
+        }
+      ],
+      "items": [
+        "==(monumento)== was built in ==…== by ==…==.",
+        "In my country, ==…== is made / grown in ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Passive voice",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passive.htm"
+        },
+        {
+          "title": "by-agent",
+          "url": "https://www.englisch-hilfen.de/en/grammar/by_agent.htm"
+        },
+        {
+          "title": "London: photos and facts of sights",
+          "url": "https://www.englisch-hilfen.de/en/words/london_sights.htm"
+        }
+      ]
+    }
+  ]
+}

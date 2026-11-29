@@ -10,7 +10,7 @@
     </form>
     <div class="stack" style="gap:8px">
         <div class="chips" aria-label="Filtrar por libro">
-            @foreach (['' => 'Todos los libros', '1' => 'Libro 1', '2' => 'Libro 2', '3' => 'Libro 3'] as $v => $label)
+            @foreach (['' => 'Todos los libros'] + collect($books)->mapWithKeys(fn ($b, $n) => [(string) $n => $b['title']])->all() as $v => $label)
                 <button type="button" class="chip" :class="book === '{{ $v }}' && 'on'" :aria-pressed="(book === '{{ $v }}').toString()" @click="book = '{{ $v }}'">{{ $label }}</button>
             @endforeach
         </div>

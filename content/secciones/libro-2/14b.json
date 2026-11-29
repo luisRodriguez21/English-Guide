@@ -1,0 +1,180 @@
+{
+  "book": 2,
+  "section": "14B",
+  "title": "Servicios y superación personal",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Servicios",
+      "words": [
+        {
+          "en": "get a haircut",
+          "es": "cortarse el pelo",
+          "img": "💇",
+          "dict": "haircut"
+        },
+        {
+          "en": "get your car washed",
+          "es": "lavar el coche (en un lugar)",
+          "img": "🚗",
+          "dict": false
+        },
+        {
+          "en": "dry cleaner's",
+          "es": "tintorería",
+          "img": "👔",
+          "dict": "dry-cleaner-s"
+        },
+        {
+          "en": "tailor",
+          "es": "sastre",
+          "img": "🧵"
+        },
+        {
+          "en": "mechanic",
+          "es": "mecánico",
+          "img": "🔧"
+        },
+        {
+          "en": "personal trainer",
+          "es": "entrenador personal",
+          "img": "🏋️",
+          "dict": "personal-trainer"
+        },
+        {
+          "en": "nail salon",
+          "es": "salón de uñas",
+          "img": "💅",
+          "dict": false
+        },
+        {
+          "en": "self-improvement",
+          "es": "superación personal",
+          "img": "📈"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "have / get something done",
+      "explain": "Cuando **otra persona** te hace un servicio: **have / get + cosa + participio**.",
+      "examples": [
+        {
+          "en": "I ==had my hair cut== yesterday.",
+          "es": "Me corté el pelo (me lo cortaron)."
+        },
+        {
+          "en": "Where can I ==get my phone repaired==?",
+          "es": "¿Dónde puedo mandar arreglar mi celular?"
+        },
+        {
+          "en": "She ==gets her nails done== every two weeks."
+        }
+      ],
+      "common_error": {
+        "wrong": "I ~~cut my hair~~ at the salon. (lo hiciste tú)",
+        "right": "I ==had / got my hair cut== at the salon."
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Hacer sugerencias",
+      "table": {
+        "columns": [
+          "Forma",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "modal: ==You could / should / might want to== + verbo",
+            "You ==could== take a cooking class."
+          ],
+          [
+            "gerundio: ==What about / How about== + -ing",
+            "==What about joining== a gym?"
+          ],
+          [
+            "pregunta negativa: ==Why don't you== + verbo?",
+            "==Why don't you== try meditation?"
+          ],
+          [
+            "infinitivo: ==One thing you could do is (to)== + verbo",
+            "==One thing you could do is== read more."
+          ],
+          [
+            "==Have you thought about== + -ing?",
+            "==Have you thought about learning== a new language?"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "tY8ch2SdTw8",
+          "title": "Have something done: the causative",
+          "channel": "BBC Learning English",
+          "duration": "2:29"
+        },
+        {
+          "youtube": "n5oGIEeiLHc",
+          "title": "Using how about and why don't to make suggestions",
+          "channel": "Sam's English Class",
+          "duration": "7:38"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-14b"
+    },
+    {
+      "type": "speaking",
+      "title": "Da consejos de superación personal",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "I want to feel more confident. Any ideas?",
+          "es": "Quiero sentirme más seguro. ¿Ideas?"
+        },
+        {
+          "who": "B",
+          "en": "==Why don't you== take a public speaking class?",
+          "es": "¿Por qué no tomas una clase de hablar en público?"
+        },
+        {
+          "who": "A",
+          "en": "Good idea. And I need a new look.",
+          "es": "Buena idea. Y necesito un nuevo look."
+        },
+        {
+          "who": "B",
+          "en": "==What about getting== a new haircut? And you ==could have== your suits ==tailored==.",
+          "es": "¿Qué tal un nuevo corte? Y podrías mandar ajustar tus trajes."
+        }
+      ],
+      "items": [
+        "I need to get my ==…== ==(participio)==.",
+        "Why don't you ==…==? / What about ==…ing==?"
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "have or have got",
+          "url": "https://www.englisch-hilfen.de/en/grammar/have_have_got.htm"
+        },
+        {
+          "title": "Making suggestions (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+        },
+        {
+          "title": "Phrases for discussions",
+          "url": "https://www.englisch-hilfen.de/en/words/discussions.htm"
+        }
+      ]
+    }
+  ]
+}

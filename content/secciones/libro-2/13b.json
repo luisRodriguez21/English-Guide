@@ -1,0 +1,186 @@
+{
+  "book": 2,
+  "section": "13B",
+  "title": "Quejas del consumidor y reparaciones",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Problemas y reparaciones",
+      "words": [
+        {
+          "en": "broken",
+          "es": "roto/a",
+          "img": "💔"
+        },
+        {
+          "en": "scratched",
+          "es": "rayado/a",
+          "img": "🔪"
+        },
+        {
+          "en": "stained",
+          "es": "manchado/a",
+          "img": "🟤"
+        },
+        {
+          "en": "leaking",
+          "es": "que gotea",
+          "img": "💧",
+          "dict": "leak"
+        },
+        {
+          "en": "cracked",
+          "es": "estrellado/a",
+          "img": "🪟",
+          "dict": "crack"
+        },
+        {
+          "en": "missing",
+          "es": "que falta",
+          "img": "❓"
+        },
+        {
+          "en": "not working",
+          "es": "que no funciona",
+          "img": "⛔",
+          "dict": false
+        },
+        {
+          "en": "repair",
+          "es": "reparar",
+          "img": "🔧"
+        },
+        {
+          "en": "replace",
+          "es": "reemplazar",
+          "img": "🔄"
+        },
+        {
+          "en": "warranty",
+          "es": "garantía",
+          "img": "📃"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pasiva en presente continuo y present perfect",
+      "table": {
+        "columns": [
+          "Tiempo",
+          "Pasiva",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "presente continuo",
+            "is / are ==being== + V3",
+            "My phone ==is being repaired==."
+          ],
+          [
+            "present perfect",
+            "has / have ==been== + V3",
+            "The screen ==has been cracked==."
+          ],
+          [
+            "present perfect",
+            "",
+            "My order ==hasn't been delivered== yet."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Preposiciones de causa y need + -ing / to be + V3",
+      "explain": "Para explicar la causa: **due to, because of, from**. Para decir qué hay que arreglar: **need + -ing** o **need to be + V3**.",
+      "examples": [
+        {
+          "en": "The screen cracked ==because of== a fall."
+        },
+        {
+          "en": "The shirt is stained ==from== the coffee."
+        },
+        {
+          "en": "My car ==needs fixing==. / My car ==needs to be fixed==.",
+          "es": "Mi coche necesita arreglo."
+        },
+        {
+          "en": "This shirt ==needs to be washed== again."
+        }
+      ],
+      "common_error": {
+        "wrong": "The TV needs ~~to fix~~.",
+        "right": "The TV ==needs fixing / needs to be fixed==."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "26NhDja68T0",
+          "title": "Passive with the present perfect",
+          "channel": "Smrt English",
+          "duration": "5:20"
+        },
+        {
+          "youtube": "w_WgGWewlnU",
+          "title": "Pasar a la voz pasiva con present perfect",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "11:52"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-13b"
+    },
+    {
+      "type": "speaking",
+      "title": "Haz una queja en una tienda",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi. I bought this laptop last week, and the screen ==has been scratched==.",
+          "es": "Hola. Compré esta laptop la semana pasada y la pantalla está rayada."
+        },
+        {
+          "who": "B",
+          "en": "I'm sorry. Is it still under ==warranty==?",
+          "es": "Lo siento. ¿Todavía tiene garantía?"
+        },
+        {
+          "who": "A",
+          "en": "Yes. Also, the battery ==needs replacing==. It doesn't charge.",
+          "es": "Sí. Además la batería necesita cambio. No carga."
+        },
+        {
+          "who": "B",
+          "en": "OK. Your laptop ==will be repaired== in three days.",
+          "es": "Ok. Su laptop quedará reparada en tres días."
+        }
+      ],
+      "items": [
+        "My ==…== is ==…==. It needs ==…ing==.",
+        "My order hasn't been ==…== yet."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Business English: faults, complaints",
+          "url": "https://www.englisch-hilfen.de/en/words/commercial_maengel.htm"
+        },
+        {
+          "title": "Passive: tenses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/passiv_saetze.htm"
+        },
+        {
+          "title": "Commercial English",
+          "url": "https://www.englisch-hilfen.de/en/words/commercial_words1.htm"
+        }
+      ]
+    }
+  ]
+}

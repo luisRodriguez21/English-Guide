@@ -1,0 +1,69 @@
+{
+  "id": "2-4a",
+  "title": "Too, enough, as… as y wish",
+  "book": 2,
+  "section": "4A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "This room isn't ___ for two beds.",
+      "options": [
+        "enough big",
+        "big enough",
+        "too big"
+      ],
+      "answer": 1,
+      "why": "Adjetivo + **enough**."
+    },
+    {
+      "type": "choice",
+      "prompt": "The rent is ___ expensive. I can't pay it.",
+      "options": [
+        "too",
+        "enough",
+        "as"
+      ],
+      "answer": 0,
+      "why": "Demasiado: **too**."
+    },
+    {
+      "type": "choice",
+      "prompt": "My house is ___ big ___ yours.",
+      "options": [
+        "as / as",
+        "so / than",
+        "more / as"
+      ],
+      "answer": 0,
+      "why": "Igualdad: **as… as**."
+    },
+    {
+      "type": "choice",
+      "prompt": "There are ___ people in this small apartment.",
+      "options": [
+        "too much",
+        "too many",
+        "enough much"
+      ],
+      "answer": 1,
+      "why": "Contable: **too many**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I wish I ___ in a house with a garden.",
+      "options": [
+        "live",
+        "lived",
+        "will live"
+      ],
+      "answer": 1,
+      "why": "*wish* + **pasado**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I wish my neighbors ___ quieter. (be)",
+      "answer": "were",
+      "why": "*wish* + **were**."
+    }
+  ]
+}

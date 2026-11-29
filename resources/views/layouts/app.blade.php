@@ -17,6 +17,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Outfit:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    {{-- Libros 1–3 tienen su color en app.css; un libro nuevo toma el de content/libros.json (o el azul principal). --}}
+    @php $extraBooks = collect(app(\App\Support\Content::class)->books())->filter(fn ($b, $n) => $n > 3 || $b['color']); @endphp
+    @if ($extraBooks->isNotEmpty())
+        <style>:root{ @foreach ($extraBooks as $n => $b) --b{{ $n }}: {{ $b['color'] ?? 'var(--accent)' }}; @endforeach }</style>
+    @endif
 </head>
 <body x-data>
 <a class="skip" href="#contenido">Saltar al contenido</a>

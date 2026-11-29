@@ -1,0 +1,168 @@
+{
+  "book": 2,
+  "section": "2A",
+  "title": "Planes, invitaciones y mensajes",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Tiempo libre",
+      "words": [
+        {
+          "en": "go out",
+          "es": "salir",
+          "img": "🌃",
+          "dict": "go-out"
+        },
+        {
+          "en": "hang out",
+          "es": "pasar el rato",
+          "img": "🛋️",
+          "dict": "hang-out"
+        },
+        {
+          "en": "a barbecue",
+          "es": "carne asada",
+          "img": "🍖",
+          "dict": "barbecue"
+        },
+        {
+          "en": "a concert",
+          "es": "concierto",
+          "img": "🎤",
+          "dict": "concert"
+        },
+        {
+          "en": "a soccer game",
+          "es": "partido de fútbol",
+          "img": "⚽",
+          "dict": false
+        },
+        {
+          "en": "stay in",
+          "es": "quedarse en casa",
+          "img": "🏠",
+          "dict": "stay-in"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "El futuro con present continuous y going to",
+      "explain": "**present continuous** = planes ya **arreglados** (hay hora, boleto, cita). **going to** = intención o plan decidido.",
+      "examples": [
+        {
+          "en": "I=='m meeting== Ana at 7. We=='re seeing== a movie.",
+          "es": "Quedé con Ana a las 7. Vamos a ver una película. (ya está arreglado)"
+        },
+        {
+          "en": "I=='m going to== study more this year.",
+          "es": "Voy a estudiar más este año. (intención)"
+        },
+        {
+          "en": "What ==are you doing== this weekend?",
+          "es": "¿Qué vas a hacer este fin de semana?"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Invitar, aceptar y poner excusas",
+      "formula": [
+        "Invitar: ==Do you want to== go…? / ==Would you like to== come…?",
+        "Aceptar: I'd love to! / Sure, sounds great.",
+        "Excusa: Sorry, I can't. I=='m working== / I=='m going to== visit my parents."
+      ],
+      "tip": "Las excusas suelen ir en **present continuous**: *Sorry, I'm **having** dinner with my boss.*"
+    },
+    {
+      "type": "grammar",
+      "title": "Mensajes con tell y ask",
+      "explain": "Para pasar un mensaje: **tell** + persona + **(not) to** + verbo (instrucción), o **ask** + persona + **to** (petición). Para información: **tell** + persona + **(that)**.",
+      "examples": [
+        {
+          "en": "Please ==tell== Carlos ==to call== me.",
+          "es": "Dile a Carlos que me llame."
+        },
+        {
+          "en": "Could you ==ask== her ==not to be== late?",
+          "es": "¿Le pides que no llegue tarde?"
+        },
+        {
+          "en": "Can you ==tell== him ==(that)== the meeting is at 3?"
+        }
+      ],
+      "common_error": {
+        "wrong": "Tell her ~~that call~~ me.",
+        "right": "Tell her ==to call== me."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "2ujS85Kc74s",
+          "title": "El presente continuo como futuro en inglés",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "5:20"
+        },
+        {
+          "youtube": "w6cToRPY4Mw",
+          "title": "Cómo hablar por teléfono en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "9:33"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-2a"
+    },
+    {
+      "type": "speaking",
+      "title": "Deja un mensaje",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hello, can I speak to Laura?",
+          "es": "Hola, ¿puedo hablar con Laura?"
+        },
+        {
+          "who": "B",
+          "en": "Sorry, she's not here. Can I ==take a message==?",
+          "es": "Lo siento, no está. ¿Le dejo un mensaje?"
+        },
+        {
+          "who": "A",
+          "en": "Yes. Please ==tell her to call me==. We=='re having== a barbecue on Saturday.",
+          "es": "Sí. Dígale que me llame. Vamos a hacer una carne asada el sábado."
+        },
+        {
+          "who": "B",
+          "en": "OK. I'll ==ask her to call== you back.",
+          "es": "Ok. Le pido que te regrese la llamada."
+        }
+      ],
+      "items": [
+        "This weekend I'm ==…ing==.",
+        "Could you tell ==…== to ==…==?"
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – On the phone",
+          "url": "https://www.englisch-hilfen.de/en/words/phone.htm"
+        },
+        {
+          "title": "Future: comparison",
+          "url": "https://www.englisch-hilfen.de/en/grammar/future_contrasted.htm"
+        },
+        {
+          "title": "Invitations (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/invitations"
+        }
+      ]
+    }
+  ]
+}

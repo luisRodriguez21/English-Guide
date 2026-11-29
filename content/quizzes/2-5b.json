@@ -1,0 +1,69 @@
+{
+  "id": "2-5b",
+  "title": "Quehaceres y peticiones",
+  "book": 2,
+  "section": "5B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Your toys are on the floor. Pick ___.",
+      "options": [
+        "up them",
+        "them up",
+        "up"
+      ],
+      "answer": 1,
+      "why": "Pronombre en medio: **pick them up**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Would you mind ___ the window?",
+      "options": [
+        "open",
+        "to open",
+        "opening"
+      ],
+      "answer": 2,
+      "why": "*Would you mind* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Can you help me? — Sure, I ___ help you.",
+      "options": [
+        "will",
+        "am going",
+        "going to"
+      ],
+      "answer": 0,
+      "why": "Respuesta inmediata: **will**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Lavar los trastes =",
+      "options": [
+        "do the dishes",
+        "make the dishes",
+        "wash the plates up"
+      ],
+      "answer": 0,
+      "why": "**do the dishes**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tender la cama =",
+      "options": [
+        "do the bed",
+        "make the bed",
+        "clean the bed"
+      ],
+      "answer": 1,
+      "why": "**make the bed**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Please turn the TV ___. I'm trying to sleep.",
+      "answer": "off",
+      "why": "**turn off** = apagar."
+    }
+  ]
+}

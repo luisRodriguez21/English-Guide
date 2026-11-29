@@ -1,0 +1,218 @@
+{
+  "book": 2,
+  "section": "9B",
+  "title": "Gestos y señales: posibilidad, permiso y prohibición",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Comunicación no verbal",
+      "words": [
+        {
+          "en": "nod",
+          "es": "asentir con la cabeza",
+          "img": "🙂‍↕️"
+        },
+        {
+          "en": "shake your head",
+          "es": "negar con la cabeza",
+          "img": "🙂‍↔️",
+          "dict": "shake"
+        },
+        {
+          "en": "shrug",
+          "es": "encogerse de hombros",
+          "img": "🤷"
+        },
+        {
+          "en": "wink",
+          "es": "guiñar",
+          "img": "😉"
+        },
+        {
+          "en": "frown",
+          "es": "fruncir el ceño",
+          "img": "😠"
+        },
+        {
+          "en": "wave",
+          "es": "saludar con la mano",
+          "img": "👋"
+        },
+        {
+          "en": "point",
+          "es": "señalar",
+          "img": "👉"
+        },
+        {
+          "en": "thumbs up",
+          "es": "pulgar arriba",
+          "img": "👍",
+          "dict": "thumbs-up"
+        },
+        {
+          "en": "roll your eyes",
+          "es": "poner los ojos en blanco",
+          "img": "🙄",
+          "dict": "roll"
+        },
+        {
+          "en": "cross your arms",
+          "es": "cruzar los brazos",
+          "img": "🙅",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Modales y adverbios de posibilidad",
+      "examples": [
+        {
+          "en": "He's crossing his arms. He ==might be== angry.",
+          "es": "Tal vez está enojado."
+        },
+        {
+          "en": "She's yawning. She ==must be== tired."
+        },
+        {
+          "en": "==Maybe== he's cold. ==Perhaps== he's nervous."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Certeza",
+          "Modal",
+          "Adverbio"
+        ],
+        "rows": [
+          [
+            "100 %",
+            "==must== (deducción)",
+            "==definitely=="
+          ],
+          [
+            "~70 %",
+            "—",
+            "==probably=="
+          ],
+          [
+            "~50 %",
+            "==may / might / could==",
+            "==maybe / perhaps=="
+          ],
+          [
+            "0 %",
+            "==can't==",
+            "==definitely not=="
+          ]
+        ]
+      },
+      "tip": "**maybe** va al inicio de la oración; **might** va antes del verbo: *Maybe he's tired* = *He might be tired*."
+    },
+    {
+      "type": "grammar",
+      "title": "Permiso, obligación y prohibición (señales)",
+      "table": {
+        "columns": [
+          "Significa",
+          "Forma",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "permiso",
+            "==can / are allowed to==",
+            "You ==can== park here after 6."
+          ],
+          [
+            "obligación",
+            "==have to / must==",
+            "You ==must== wear a seatbelt."
+          ],
+          [
+            "sin obligación",
+            "==don't have to==",
+            "You ==don't have to== pay. It's free."
+          ],
+          [
+            "prohibición",
+            "==can't / mustn't / aren't allowed to==",
+            "You ==can't== smoke here. / ==No smoking.=="
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "You ~~don't have to~~ swim here. (está prohibido)",
+        "right": "You ==can't / mustn't== swim here."
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "7kQEOzo7woY",
+          "title": "Modals of possibility: may, might and could",
+          "channel": "Oxford English Now",
+          "duration": "7:26"
+        },
+        {
+          "youtube": "o1Fe4QqEkH8",
+          "title": "Permission, prohibition, obligation, no obligation",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:16"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-9b"
+    },
+    {
+      "type": "speaking",
+      "title": "Interpreta gestos y señales",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Look at that man. He's ==frowning== and ==crossing his arms==.",
+          "es": "Mira a ese señor. Frunce el ceño y cruza los brazos."
+        },
+        {
+          "who": "B",
+          "en": "He ==might be== angry. Or ==maybe== he's just cold.",
+          "es": "Tal vez está enojado. O quizá solo tiene frío."
+        },
+        {
+          "who": "A",
+          "en": "What does that sign mean?",
+          "es": "¿Qué significa ese letrero?"
+        },
+        {
+          "who": "B",
+          "en": "It means you ==aren't allowed to== take photos. But you ==can== use your phone.",
+          "es": "Que no se permite tomar fotos. Pero sí puedes usar tu celular."
+        }
+      ],
+      "items": [
+        "When someone ==…==, it might mean ==…==.",
+        "In my school / job, you have to ==…==, but you can't ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "can: to be able to / to be allowed to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/can.htm"
+        },
+        {
+          "title": "may: to be allowed to",
+          "url": "https://www.englisch-hilfen.de/en/grammar/may.htm"
+        },
+        {
+          "title": "must, have to, mustn't, needn't",
+          "url": "https://www.englisch-hilfen.de/en/grammar/must.htm"
+        }
+      ]
+    }
+  ]
+}

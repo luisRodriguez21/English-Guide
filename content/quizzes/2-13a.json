@@ -1,0 +1,69 @@
+{
+  "id": "2-13a",
+  "title": "Costumbres y expectativas",
+  "book": 2,
+  "section": "13A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In the US, you're ___ to tip the waiter.",
+      "options": [
+        "supposed",
+        "suppose",
+        "supposing"
+      ],
+      "answer": 0,
+      "why": "**be supposed to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ to arrive late to a business meeting.",
+      "options": [
+        "It's not acceptable",
+        "It's not acceptable for",
+        "Not acceptable"
+      ],
+      "answer": 0,
+      "why": "**It's not acceptable to** + verbo."
+    },
+    {
+      "type": "choice",
+      "prompt": "One thing ___ I'd miss is my dog.",
+      "options": [
+        "that",
+        "what",
+        "who"
+      ],
+      "answer": 0,
+      "why": "Relative clause: **that** (o nada)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Extrañar tu casa / país =",
+      "options": [
+        "be homesick",
+        "be embarrassed",
+        "be curious"
+      ],
+      "answer": 0,
+      "why": "**homesick**."
+    },
+    {
+      "type": "choice",
+      "prompt": "It's the custom ___ shoes off inside.",
+      "options": [
+        "taking",
+        "to take",
+        "take"
+      ],
+      "answer": 1,
+      "why": "**It's the custom to** + verbo."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: You're ___ to be on time. (se espera)",
+      "answer": "expected",
+      "why": "**be expected to**."
+    }
+  ]
+}

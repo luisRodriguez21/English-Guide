@@ -1,0 +1,188 @@
+{
+  "book": 2,
+  "section": "9A",
+  "title": "Películas y libros: -ed / -ing y pronombres relativos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Reacciones y opiniones",
+      "words": [
+        {
+          "en": "amazing",
+          "es": "increíble",
+          "img": "🤩"
+        },
+        {
+          "en": "boring",
+          "es": "aburrido/a (que aburre)",
+          "img": "🥱"
+        },
+        {
+          "en": "bored",
+          "es": "aburrido/a (que se aburre)",
+          "img": "😐"
+        },
+        {
+          "en": "exciting",
+          "es": "emocionante",
+          "img": "🎢"
+        },
+        {
+          "en": "excited",
+          "es": "emocionado/a",
+          "img": "🥳"
+        },
+        {
+          "en": "confusing",
+          "es": "confuso/a",
+          "img": "🌀"
+        },
+        {
+          "en": "confused",
+          "es": "confundido/a",
+          "img": "😕"
+        },
+        {
+          "en": "frightening",
+          "es": "que da miedo",
+          "img": "👻"
+        },
+        {
+          "en": "frightened",
+          "es": "asustado/a",
+          "img": "😨"
+        },
+        {
+          "en": "disappointing",
+          "es": "decepcionante",
+          "img": "👎"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Participios como adjetivos: -ed y -ing",
+      "explain": "**-ing** describe la **cosa** que causa el sentimiento. **-ed** describe a la **persona** que lo siente.",
+      "table": {
+        "columns": [
+          "-ing (la cosa)",
+          "-ed (la persona)"
+        ],
+        "rows": [
+          [
+            "The movie was ==boring==.",
+            "I was ==bored==."
+          ],
+          [
+            "The ending was ==surprising==.",
+            "We were ==surprised==."
+          ],
+          [
+            "The book is ==interesting==.",
+            "I'm ==interested== in it."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "I'm ~~boring~~ in this class. (= soy aburrido)",
+        "right": "I'm ==bored== in this class. (= me aburro)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Pronombres relativos para personas y cosas",
+      "table": {
+        "columns": [
+          "Pronombre",
+          "Para",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==who / that==",
+            "personas",
+            "Salma Hayek is an actress ==who== is from Veracruz."
+          ],
+          [
+            "==which / that==",
+            "cosas",
+            "*Coco* is a movie ==that== made me cry."
+          ],
+          [
+            "==whose==",
+            "posesión",
+            "He's the writer ==whose== book became a series."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "BdmPvkr6WBc",
+          "title": "Adjectives in English: bored and boring",
+          "channel": "Inglés con el Güero",
+          "duration": "5:41"
+        },
+        {
+          "youtube": "QmMGo265bWk",
+          "title": "Relative pronouns",
+          "channel": "English Animated",
+          "duration": "2:07"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-9a"
+    },
+    {
+      "type": "speaking",
+      "title": "Recomienda una película o libro",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Have you seen *Roma*?",
+          "es": "¿Has visto *Roma*?"
+        },
+        {
+          "who": "B",
+          "en": "Yes! It's a movie ==that== everyone should see. I was ==moved==.",
+          "es": "¡Sí! Es una película que todos deberían ver. Me conmovió."
+        },
+        {
+          "who": "A",
+          "en": "Really? I thought it was a bit ==boring==.",
+          "es": "¿En serio? A mí me pareció un poco aburrida."
+        },
+        {
+          "who": "B",
+          "en": "Well, the director is someone ==who== loves slow scenes. I found them ==fascinating==.",
+          "es": "Bueno, el director es alguien a quien le encantan las escenas lentas. A mí me parecieron fascinantes."
+        }
+      ],
+      "items": [
+        "==(película)== is a movie that ==…==. It was ==…ing==.",
+        "I was really ==…ed== when ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Participles",
+          "url": "https://www.englisch-hilfen.de/en/grammar/partizipien.htm"
+        },
+        {
+          "title": "Relative pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/who_which.htm"
+        },
+        {
+          "title": "Sentences – At the cinema",
+          "url": "https://www.englisch-hilfen.de/en/words/kino.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "book": 2,
+  "section": "11B",
+  "title": "Trabajos y carreras: gerundios y comparaciones",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Trabajo y beneficios",
+      "words": [
+        {
+          "en": "salary",
+          "es": "sueldo",
+          "img": "💰"
+        },
+        {
+          "en": "benefits",
+          "es": "prestaciones",
+          "img": "🩺",
+          "dict": "benefit"
+        },
+        {
+          "en": "vacation days",
+          "es": "días de vacaciones",
+          "img": "🏖️",
+          "dict": false
+        },
+        {
+          "en": "work from home",
+          "es": "trabajar desde casa",
+          "img": "🏠",
+          "dict": false
+        },
+        {
+          "en": "summer job",
+          "es": "trabajo de verano",
+          "img": "☀️",
+          "dict": false
+        },
+        {
+          "en": "internship",
+          "es": "prácticas, pasantía",
+          "img": "🧑‍🎓"
+        },
+        {
+          "en": "full-time / part-time",
+          "es": "tiempo completo / medio tiempo",
+          "img": "⏰",
+          "dict": "full-time"
+        },
+        {
+          "en": "apply for",
+          "es": "solicitar (un trabajo)",
+          "img": "📝",
+          "dict": "apply"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Gerundios como sujeto y objeto",
+      "examples": [
+        {
+          "en": "==Working== with children is rewarding.",
+          "es": "Trabajar con niños es gratificante. (sujeto)"
+        },
+        {
+          "en": "I would enjoy ==traveling== for work.",
+          "es": "(objeto)"
+        },
+        {
+          "en": "==Having== a flexible schedule is important to me."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Comparaciones con adjetivos, sustantivos, verbos y participios",
+      "table": {
+        "columns": [
+          "Con…",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "adjetivos",
+            "A pilot's job is ==more stressful than== a librarian's."
+          ],
+          [
+            "sustantivos",
+            "Doctors earn ==more money than== teachers. / Teachers have ==fewer hours than== nurses."
+          ],
+          [
+            "verbos",
+            "Salespeople ==travel more than== accountants."
+          ],
+          [
+            "participios",
+            "Nurses are ==better paid than== they used to be."
+          ],
+          [
+            "igualdad",
+            "A chef ==works as hard as== a firefighter."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "mfExMcpcocg",
+          "title": "Gerundios como sujeto y objeto",
+          "channel": "Zab Is Teaching",
+          "duration": "7:56"
+        },
+        {
+          "youtube": "x2_-XmYDH04",
+          "title": "Comparativos y superlativos en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "20:50"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-11b"
+    },
+    {
+      "type": "speaking",
+      "title": "Elige entre dos trabajos",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Which job would you choose: a bank or a startup?",
+          "es": "¿Qué trabajo elegirías: un banco o una startup?"
+        },
+        {
+          "who": "B",
+          "en": "The startup. ==Working== there is ==more exciting==.",
+          "es": "La startup. Trabajar ahí es más emocionante."
+        },
+        {
+          "who": "A",
+          "en": "But the bank offers ==better benefits== and ==more vacation days==.",
+          "es": "Pero el banco da mejores prestaciones y más días de vacaciones."
+        },
+        {
+          "who": "B",
+          "en": "True. But at the startup I could ==work from home==. That's ==more important== to me.",
+          "es": "Cierto. Pero en la startup podría trabajar desde casa. Eso es más importante para mí."
+        }
+      ],
+      "items": [
+        "Working as a ==…== would be ==…==.",
+        "A ==…== earns more / less than a ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Work and employment",
+          "url": "https://www.englisch-hilfen.de/en/words/jobs.htm"
+        },
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Comparison of adjectives",
+          "url": "https://www.englisch-hilfen.de/en/grammar/vergleich.htm"
+        }
+      ]
+    }
+  ]
+}

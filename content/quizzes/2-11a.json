@@ -1,0 +1,69 @@
+{
+  "id": "2-11a",
+  "title": "Personalidad y relativos",
+  "book": 2,
+  "section": "11A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "I like people ___ make me laugh.",
+      "options": [
+        "who",
+        "—",
+        "which"
+      ],
+      "answer": 0,
+      "why": "Sujeto de *make*: **who** (obligatorio)."
+    },
+    {
+      "type": "choice",
+      "prompt": "The book ___ I read last week was great.",
+      "options": [
+        "who",
+        "—",
+        "whose"
+      ],
+      "answer": 1,
+      "why": "Objeto: se puede quitar."
+    },
+    {
+      "type": "choice",
+      "prompt": "It ___ me when people chew loudly.",
+      "options": [
+        "bothers",
+        "bother",
+        "is bothering me"
+      ],
+      "answer": 0,
+      "why": "**It bothers me when…**"
+    },
+    {
+      "type": "choice",
+      "prompt": "He never changes his mind. He's very ___.",
+      "options": [
+        "stubborn",
+        "moody",
+        "generous"
+      ],
+      "answer": 0,
+      "why": "**stubborn** = terco."
+    },
+    {
+      "type": "choice",
+      "prompt": "She always tells people what to do. She's ___.",
+      "options": [
+        "bossy",
+        "easygoing",
+        "reliable"
+      ],
+      "answer": 0,
+      "why": "**bossy** = mandona."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: I love ___ when it rains at night.",
+      "answer": "it",
+      "why": "**I love it when…**"
+    }
+  ]
+}

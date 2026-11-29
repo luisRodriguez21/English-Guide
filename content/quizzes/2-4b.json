@@ -1,0 +1,69 @@
+{
+  "id": "2-4b",
+  "title": "Recetas y tiempos",
+  "book": 2,
+  "section": "4B",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "___ you ever tried sushi?",
+      "options": [
+        "Did",
+        "Have",
+        "Do"
+      ],
+      "answer": 1,
+      "why": "Experiencia: **Have you ever…?**"
+    },
+    {
+      "type": "choice",
+      "prompt": "I ___ pozole yesterday.",
+      "options": [
+        "have eaten",
+        "ate",
+        "have ate"
+      ],
+      "answer": 1,
+      "why": "Dice cuándo: **ate**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___, cut the bread. Then add the cheese.",
+      "options": [
+        "Finally",
+        "First",
+        "After"
+      ],
+      "answer": 1,
+      "why": "Primer paso: **First**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hornear =",
+      "options": [
+        "bake",
+        "boil",
+        "fry"
+      ],
+      "answer": 0,
+      "why": "**bake**."
+    },
+    {
+      "type": "choice",
+      "prompt": "To ___ potatoes is to remove the skin.",
+      "options": [
+        "peel",
+        "chop",
+        "stir"
+      ],
+      "answer": 0,
+      "why": "**peel** = pelar."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: ___ (por último), serve it hot.",
+      "answer": "Finally",
+      "why": "**Finally**."
+    }
+  ]
+}

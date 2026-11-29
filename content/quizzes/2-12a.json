@@ -1,0 +1,67 @@
+{
+  "id": "2-12a",
+  "title": "Peticiones y favores",
+  "book": 2,
+  "section": "12A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Would you mind ___ the window?",
+      "options": [
+        "close",
+        "closing",
+        "to close"
+      ],
+      "answer": 1,
+      "why": "*Would you mind* + **-ing**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Do you mind if I ___ your pen?",
+      "options": [
+        "borrow",
+        "borrowing",
+        "to borrow"
+      ],
+      "answer": 0,
+      "why": "*Do you mind if I* + **presente**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Can I ___ your umbrella?",
+      "options": [
+        "lend",
+        "borrow"
+      ],
+      "answer": 1,
+      "why": "Tú lo recibes: **borrow**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Could you ___ me $20?",
+      "options": [
+        "lend",
+        "borrow"
+      ],
+      "answer": 0,
+      "why": "Tú lo das: **lend**."
+    },
+    {
+      "type": "choice",
+      "prompt": "I was wondering ___ you could help me.",
+      "options": [
+        "that",
+        "if",
+        "what"
+      ],
+      "answer": 1,
+      "why": "**I was wondering if…**"
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: Please ask her ___ call me back.",
+      "answer": "to",
+      "why": "**ask + persona + to**."
+    }
+  ]
+}

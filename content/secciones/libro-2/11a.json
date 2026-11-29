@@ -1,0 +1,176 @@
+{
+  "book": 2,
+  "section": "11A",
+  "title": "Personalidades y gustos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Tipos de personalidad",
+      "words": [
+        {
+          "en": "easygoing",
+          "es": "relajado/a",
+          "img": "😌"
+        },
+        {
+          "en": "moody",
+          "es": "de humor cambiante",
+          "img": "🌦️"
+        },
+        {
+          "en": "bossy",
+          "es": "mandón/a",
+          "img": "👉"
+        },
+        {
+          "en": "generous",
+          "es": "generoso/a",
+          "img": "🎁"
+        },
+        {
+          "en": "stubborn",
+          "es": "terco/a",
+          "img": "🐂"
+        },
+        {
+          "en": "talkative",
+          "es": "platicador/a",
+          "img": "🗣️"
+        },
+        {
+          "en": "honest",
+          "es": "honesto/a",
+          "img": "🤝"
+        },
+        {
+          "en": "selfish",
+          "es": "egoísta",
+          "img": "🙅"
+        },
+        {
+          "en": "reliable",
+          "es": "confiable",
+          "img": "✅"
+        },
+        {
+          "en": "competitive",
+          "es": "competitivo/a",
+          "img": "🏆"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pronombres relativos como sujeto u objeto",
+      "explain": "Si el pronombre es el **sujeto** del verbo que sigue, es obligatorio. Si es el **objeto** (después viene otro sujeto), se puede quitar.",
+      "table": {
+        "columns": [
+          "Función",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "sujeto (obligatorio)",
+            "I like people ==who== are honest."
+          ],
+          [
+            "objeto (opcional)",
+            "She's the friend ==(who / that)== I trust most."
+          ],
+          [
+            "sujeto (obligatorio)",
+            "I want a partner ==that== makes me laugh."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con It + cláusula con when",
+      "explain": "Para decir qué te gusta o molesta: **It + verbo + persona + when** + oración.",
+      "formula": [
+        "I love it when… · I can't stand it when… · It bothers me when… · It makes me happy when… · It upsets me when…"
+      ],
+      "examples": [
+        {
+          "en": "==It bothers me when== people are late.",
+          "es": "Me molesta cuando la gente llega tarde."
+        },
+        {
+          "en": "==I love it when== my friends surprise me."
+        },
+        {
+          "en": "==It makes me angry when== someone lies."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "ezTizklj8Cg",
+          "title": "Relative clauses and pronouns",
+          "channel": "Inglés Para Perezosos",
+          "duration": "9:18"
+        },
+        {
+          "youtube": "-wJC9Pj5vCE",
+          "title": "Object vs. subject relative pronouns",
+          "channel": "EnglishDive",
+          "duration": "2:15"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-11a"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Qué tipo de persona te gusta?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "What kind of people do you like?",
+          "es": "¿Qué tipo de gente te cae bien?"
+        },
+        {
+          "who": "B",
+          "en": "I like people ==who== are ==easygoing== and ==honest==.",
+          "es": "Me cae bien la gente relajada y honesta."
+        },
+        {
+          "who": "A",
+          "en": "What bothers you?",
+          "es": "¿Qué te molesta?"
+        },
+        {
+          "who": "B",
+          "en": "==It bothers me when== people are ==bossy==. And ==I can't stand it when== someone is ==selfish==.",
+          "es": "Me molesta cuando la gente es mandona. Y no soporto que alguien sea egoísta."
+        }
+      ],
+      "items": [
+        "I like people who ==…==.",
+        "It bothers me when ==…==. I love it when ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Relative pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/who_which.htm"
+        },
+        {
+          "title": "Contact clauses",
+          "url": "https://www.englisch-hilfen.de/en/grammar/contact_clause.htm"
+        },
+        {
+          "title": "Feelings",
+          "url": "https://www.englisch-hilfen.de/en/words/gefuehle.htm"
+        }
+      ]
+    }
+  ]
+}

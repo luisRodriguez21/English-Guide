@@ -1,0 +1,263 @@
+{
+  "book": 2,
+  "section": "1B",
+  "title": "Geografía: comparativos, superlativos y preguntas con how",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Geografía",
+      "words": [
+        {
+          "en": "mountain",
+          "es": "montaña",
+          "img": "⛰️"
+        },
+        {
+          "en": "volcano",
+          "es": "volcán",
+          "img": "🌋"
+        },
+        {
+          "en": "desert",
+          "es": "desierto",
+          "img": "🏜️"
+        },
+        {
+          "en": "river",
+          "es": "río",
+          "img": "🏞️"
+        },
+        {
+          "en": "lake",
+          "es": "lago",
+          "img": "🛶"
+        },
+        {
+          "en": "ocean",
+          "es": "océano",
+          "img": "🌊"
+        },
+        {
+          "en": "island",
+          "es": "isla",
+          "img": "🏝️"
+        },
+        {
+          "en": "waterfall",
+          "es": "cascada",
+          "img": "💦"
+        },
+        {
+          "en": "forest",
+          "es": "bosque",
+          "img": "🌲"
+        },
+        {
+          "en": "canyon",
+          "es": "cañón",
+          "img": "🏔️"
+        },
+        {
+          "en": "capital city",
+          "es": "capital",
+          "img": "🏛️",
+          "dict": "capital"
+        },
+        {
+          "en": "population",
+          "es": "población",
+          "img": "👥"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Comparativos y superlativos",
+      "explain": "**Comparativo** = entre dos (*-er than / more… than*). **Superlativo** = el más de un grupo (*the -est / the most…*).",
+      "examples": [
+        {
+          "en": "The Pacific is ==the largest== ocean in the world.",
+          "es": "El Pacífico es el océano más grande del mundo."
+        },
+        {
+          "en": "Pico de Orizaba is ==higher than== Popocatépetl."
+        },
+        {
+          "en": "The Atacama is one of ==the driest== places on Earth."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Adjetivo",
+          "Comparativo",
+          "Superlativo"
+        ],
+        "rows": [
+          [
+            "high",
+            "==higher than==",
+            "==the highest=="
+          ],
+          [
+            "big",
+            "==bigger than==",
+            "==the biggest=="
+          ],
+          [
+            "dry",
+            "==drier than==",
+            "==the driest=="
+          ],
+          [
+            "beautiful",
+            "==more beautiful than==",
+            "==the most beautiful=="
+          ],
+          [
+            "good",
+            "==better than==",
+            "==the best=="
+          ],
+          [
+            "bad",
+            "==worse than==",
+            "==the worst=="
+          ],
+          [
+            "far",
+            "==farther than==",
+            "==the farthest=="
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "Mexico City is ~~the most big~~ city…",
+        "right": "Mexico City is ==the biggest== city…"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas: how far, how big, how deep, how long, how hot…",
+      "table": {
+        "columns": [
+          "Pregunta",
+          "Pide",
+          "Respuesta"
+        ],
+        "rows": [
+          [
+            "==How far== is Cancún from here?",
+            "distancia",
+            "About 1,600 km."
+          ],
+          [
+            "==How big== is Chihuahua?",
+            "tamaño",
+            "It's 247,000 km²."
+          ],
+          [
+            "==How deep== is the lake?",
+            "profundidad",
+            "50 meters deep."
+          ],
+          [
+            "==How long== is the river?",
+            "longitud",
+            "2,000 km long."
+          ],
+          [
+            "==How high== is the mountain?",
+            "altura",
+            "5,600 meters high."
+          ],
+          [
+            "==How hot / cold== does it get?",
+            "temperatura",
+            "It gets up to 45 °C."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntas de elección",
+      "explain": "Para dar opciones: *Which… or…?* Se responde con una de las opciones.",
+      "examples": [
+        {
+          "en": "==Which== is longer, the Nile ==or== the Amazon?"
+        },
+        {
+          "en": "==Is== Brazil bigger ==or== smaller than Argentina? — Bigger."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "x2_-XmYDH04",
+          "title": "¿Qué son los comparativos y superlativos en inglés?",
+          "channel": "Inglés con el Güero",
+          "duration": "20:50"
+        },
+        {
+          "youtube": "n_b9lsxnACs",
+          "title": "How often? How long? How far?",
+          "channel": "Teacher Clau",
+          "duration": "11:52"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-1b"
+    },
+    {
+      "type": "speaking",
+      "title": "Concurso de geografía",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==Which is higher==, Everest ==or== K2?",
+          "es": "¿Cuál es más alta, el Everest o el K2?"
+        },
+        {
+          "who": "B",
+          "en": "Everest. It's ==the highest== mountain in the world.",
+          "es": "El Everest. Es la montaña más alta del mundo."
+        },
+        {
+          "who": "A",
+          "en": "==How long== is the Amazon?",
+          "es": "¿Qué tan largo es el Amazonas?"
+        },
+        {
+          "who": "B",
+          "en": "It's about 6,400 kilometers ==long==.",
+          "es": "Unos 6,400 km."
+        }
+      ],
+      "items": [
+        "The most beautiful place in my country is ==…==.",
+        "==…== is bigger / smaller than ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Comparison of adjectives",
+          "url": "https://www.englisch-hilfen.de/en/grammar/adjektive_steig.htm"
+        },
+        {
+          "title": "Countries in the world – Europe",
+          "url": "https://www.englisch-hilfen.de/en/words/countries_eu.htm"
+        },
+        {
+          "title": "Comparison: adjectives (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting"
+        }
+      ]
+    }
+  ]
+}

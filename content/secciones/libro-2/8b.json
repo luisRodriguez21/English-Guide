@@ -1,0 +1,159 @@
+{
+  "book": 2,
+  "section": "8B",
+  "title": "Historias: qué estaba pasando y qué has hecho",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Contar historias",
+      "words": [
+        {
+          "en": "suddenly",
+          "es": "de repente",
+          "img": "⚡"
+        },
+        {
+          "en": "meanwhile",
+          "es": "mientras tanto",
+          "img": "⏳"
+        },
+        {
+          "en": "luckily",
+          "es": "por suerte",
+          "img": "🍀"
+        },
+        {
+          "en": "unfortunately",
+          "es": "desafortunadamente",
+          "img": "😕"
+        },
+        {
+          "en": "in the end",
+          "es": "al final",
+          "img": "🏁",
+          "dict": false
+        },
+        {
+          "en": "lately",
+          "es": "últimamente",
+          "img": "📆"
+        },
+        {
+          "en": "get stuck",
+          "es": "quedarse atorado",
+          "img": "🚧",
+          "dict": "stuck"
+        },
+        {
+          "en": "lose your keys",
+          "es": "perder las llaves",
+          "img": "🔑",
+          "dict": false
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pasado continuo vs. pasado simple",
+      "explain": "**Pasado continuo** (was/were + -ing) = acción **en progreso** (el fondo). **Pasado simple** = la acción **corta** que la interrumpe.",
+      "examples": [
+        {
+          "en": "I ==was walking== home ==when== it ==started== to rain.",
+          "es": "Iba caminando a casa cuando empezó a llover."
+        },
+        {
+          "en": "==While== we ==were having== dinner, the lights ==went== out."
+        },
+        {
+          "en": "What ==were you doing== at 8 last night?"
+        }
+      ],
+      "tip": "**when** suele ir con la acción corta (pasado simple); **while** con la larga (continuo)."
+    },
+    {
+      "type": "grammar",
+      "title": "Present perfect continuous: lo que has estado haciendo",
+      "explain": "**have / has been + -ing** = actividades recientes que siguen o acaban de terminar, y cosas que haces **últimamente**.",
+      "examples": [
+        {
+          "en": "I=='ve been working== a lot lately.",
+          "es": "He estado trabajando mucho últimamente."
+        },
+        {
+          "en": "What ==have you been doing==? You look tired!"
+        },
+        {
+          "en": "She=='s been learning== to drive since January."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "VLj-Dbz-CWk",
+          "title": "Past simple vs past continuous",
+          "channel": "Clases de inglés en español",
+          "duration": "6:31"
+        },
+        {
+          "youtube": "9Ke6xqWtojw",
+          "title": "Present perfect continuous: ejercicios y explicación",
+          "channel": "YouTalk TV",
+          "duration": "6:22"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-8b"
+    },
+    {
+      "type": "speaking",
+      "title": "Cuenta algo inesperado",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "==What have you been doing== lately?",
+          "es": "¿Qué has hecho últimamente?"
+        },
+        {
+          "who": "B",
+          "en": "I=='ve been taking== salsa classes! And guess what happened yesterday.",
+          "es": "¡He estado tomando clases de salsa! Y adivina qué pasó ayer."
+        },
+        {
+          "who": "A",
+          "en": "What?",
+          "es": "¿Qué?"
+        },
+        {
+          "who": "B",
+          "en": "I ==was dancing== ==when== my shoe ==flew== off and ==hit== the teacher! ==Luckily==, she laughed.",
+          "es": "Estaba bailando cuando se me salió el zapato y le pegó a la maestra. Por suerte se rió."
+        }
+      ],
+      "items": [
+        "I was ==…ing== when ==…==.",
+        "Lately I've been ==…ing==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Simple past vs past progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/simple_past_progressive_contrasted.htm"
+        },
+        {
+          "title": "Past progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/past_prog.htm"
+        },
+        {
+          "title": "Present perfect progressive",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf_pro.htm"
+        }
+      ]
+    }
+  ]
+}

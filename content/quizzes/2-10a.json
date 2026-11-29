@@ -1,0 +1,69 @@
+{
+  "id": "2-10a",
+  "title": "Reported speech",
+  "book": 2,
+  "section": "10A",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "\"I am tired.\" → He said he ___ tired.",
+      "options": [
+        "is",
+        "was",
+        "be"
+      ],
+      "answer": 1,
+      "why": "*am* → **was**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"Please wait.\" → She asked me ___.",
+      "options": [
+        "wait",
+        "to wait",
+        "that I wait"
+      ],
+      "answer": 1,
+      "why": "**asked + persona + to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"Don't touch it!\" → He told us ___ it.",
+      "options": [
+        "don't touch",
+        "not to touch",
+        "to not touching"
+      ],
+      "answer": 1,
+      "why": "**told + persona + not to**."
+    },
+    {
+      "type": "choice",
+      "prompt": "She ___ me she was leaving.",
+      "options": [
+        "said",
+        "told",
+        "asked"
+      ],
+      "answer": 1,
+      "why": "Con persona: **told me**."
+    },
+    {
+      "type": "choice",
+      "prompt": "\"I will help.\" → He said he ___ help.",
+      "options": [
+        "will",
+        "would",
+        "can"
+      ],
+      "answer": 1,
+      "why": "*will* → **would**."
+    },
+    {
+      "type": "input",
+      "prompt": "Completa: My mom asked me ___ buy milk.",
+      "answer": "to",
+      "why": "**asked + persona + to**."
+    }
+  ]
+}

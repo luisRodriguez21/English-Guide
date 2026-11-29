@@ -29,6 +29,11 @@ No necesita base de datos: el contenido vive en `content/` (JSON) y las sesiones
 
 ## Contenido
 
+- Libros 1, 2 y 3 completos: 84 secciones, 84 quizzes y 3 checkpoints.
+- `php artisan content:new <libro> <sección>` crea la plantilla de una sección nueva.
+- `php artisan content:check --online` valida estructura, quizzes, enlaces y videos.
+
+
 Ver [`content/README.md`](content/README.md) para el formato. Para agregar una sección con contenido propio basta crear
 `content/secciones/libro-N/<id>.json` (y su quiz en `content/quizzes/`); no hay que tocar código.
 

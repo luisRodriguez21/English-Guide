@@ -1,0 +1,209 @@
+{
+  "book": 2,
+  "section": "5A",
+  "title": "Viajes: planes y consejos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Viajes",
+      "words": [
+        {
+          "en": "passport",
+          "es": "pasaporte",
+          "img": "🛂"
+        },
+        {
+          "en": "luggage",
+          "es": "equipaje",
+          "img": "🧳"
+        },
+        {
+          "en": "backpack",
+          "es": "mochila",
+          "img": "🎒"
+        },
+        {
+          "en": "boarding pass",
+          "es": "pase de abordar",
+          "img": "🎫",
+          "dict": "boarding-pass"
+        },
+        {
+          "en": "reservation",
+          "es": "reservación",
+          "img": "📅"
+        },
+        {
+          "en": "travel insurance",
+          "es": "seguro de viaje",
+          "img": "🩺",
+          "dict": false
+        },
+        {
+          "en": "sunscreen",
+          "es": "bloqueador",
+          "img": "🧴"
+        },
+        {
+          "en": "currency",
+          "es": "moneda (de un país)",
+          "img": "💱"
+        },
+        {
+          "en": "sightseeing",
+          "es": "turismo, visitar lugares",
+          "img": "📸"
+        },
+        {
+          "en": "hostel",
+          "es": "hostal",
+          "img": "🛏️"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "El futuro: going to o will",
+      "explain": "**going to** = plan ya decidido. **will** = decisión en el momento, predicción u ofrecimiento.",
+      "table": {
+        "columns": [
+          "going to",
+          "will"
+        ],
+        "rows": [
+          [
+            "We=='re going to== visit Peru in July. (ya lo planeamos)",
+            "It's hot. I=='ll== buy some water. (lo decido ahora)"
+          ],
+          [
+            "Look at the clouds! It=='s going to== rain. (hay evidencia)",
+            "I think you=='ll== love Lima. (opinión)"
+          ],
+          [
+            "",
+            "Don't worry, I=='ll== help you with your bags. (ofrecimiento)"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Necesidad y consejo: must, need to, have to, should, ought to, had better",
+      "table": {
+        "columns": [
+          "Modal",
+          "Fuerza",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==must / have to / need to==",
+            "obligación",
+            "You ==must== have a passport. You ==need to== get a visa."
+          ],
+          [
+            "==don't have to==",
+            "no es necesario",
+            "You ==don't have to== exchange money. They take cards."
+          ],
+          [
+            "==should / ought to==",
+            "consejo",
+            "You ==should== try the ceviche. You ==ought to== book early."
+          ],
+          [
+            "==had better ('d better)==",
+            "consejo fuerte (o habrá problemas)",
+            "You=='d better== bring a jacket. It gets cold."
+          ],
+          [
+            "==shouldn't==",
+            "consejo negativo",
+            "You ==shouldn't== carry a lot of cash."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "You ~~don't have to~~ smoke on the plane. (prohibido)",
+        "right": "You ==mustn't / can't== smoke on the plane. (*don't have to* = no es necesario)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "P5NFYbzr2xI",
+          "title": "Will vs. going to: differences",
+          "channel": "Mr. Rivera",
+          "duration": "12:57"
+        },
+        {
+          "youtube": "_Rb_2Jyip50",
+          "title": "Cómo usar should, ought to, had better en inglés",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-5a"
+    },
+    {
+      "type": "speaking",
+      "title": "Planea un viaje y da consejos",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Where ==are you going to== go on vacation?",
+          "es": "¿A dónde vas a ir de vacaciones?"
+        },
+        {
+          "who": "B",
+          "en": "We=='re going to== visit Peru. Any tips?",
+          "es": "Vamos a ir a Perú. ¿Algún consejo?"
+        },
+        {
+          "who": "A",
+          "en": "You ==should== see Machu Picchu, but you ==have to== book tickets months before.",
+          "es": "Deberías ver Machu Picchu, pero tienes que reservar meses antes."
+        },
+        {
+          "who": "B",
+          "en": "Do I ==need to== get a visa?",
+          "es": "¿Necesito visa?"
+        },
+        {
+          "who": "A",
+          "en": "No, you ==don't have to==. But you=='d better== bring warm clothes.",
+          "es": "No hace falta. Pero más te vale llevar ropa abrigadora."
+        }
+      ],
+      "items": [
+        "Next vacation I'm going to ==…==.",
+        "If you visit my city, you should ==…== and you'd better ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "going to-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/going_to.htm"
+        },
+        {
+          "title": "will-future",
+          "url": "https://www.englisch-hilfen.de/en/grammar/will_fut.htm"
+        },
+        {
+          "title": "must, have to, mustn't, needn't",
+          "url": "https://www.englisch-hilfen.de/en/grammar/must.htm"
+        },
+        {
+          "title": "Sentences – At the travel agency",
+          "url": "https://www.englisch-hilfen.de/en/words/reisen.htm"
+        }
+      ]
+    }
+  ]
+}

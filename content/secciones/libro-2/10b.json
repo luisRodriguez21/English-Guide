@@ -1,0 +1,227 @@
+{
+  "book": 2,
+  "section": "10B",
+  "title": "Amistades: phrasal verbs y re-",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Amistad",
+      "words": [
+        {
+          "en": "close friend",
+          "es": "amigo/a cercano/a",
+          "img": "🫂",
+          "dict": false
+        },
+        {
+          "en": "get along with",
+          "es": "llevarse bien con",
+          "img": "😊",
+          "dict": "get-along"
+        },
+        {
+          "en": "hang out with",
+          "es": "salir / convivir con",
+          "img": "🍿",
+          "dict": "hang-out"
+        },
+        {
+          "en": "keep in touch",
+          "es": "mantenerse en contacto",
+          "img": "📱",
+          "dict": "keep-in-touch"
+        },
+        {
+          "en": "lose touch",
+          "es": "perder el contacto",
+          "img": "📵",
+          "dict": "lose-touch"
+        },
+        {
+          "en": "trust",
+          "es": "confiar",
+          "img": "🤝"
+        },
+        {
+          "en": "honest",
+          "es": "honesto/a",
+          "img": "💯"
+        },
+        {
+          "en": "supportive",
+          "es": "que apoya",
+          "img": "🙌"
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Verbos con re-",
+      "words": [
+        {
+          "en": "reappear",
+          "es": "reaparecer",
+          "img": "👀"
+        },
+        {
+          "en": "rebuild",
+          "es": "reconstruir",
+          "img": "🏗️"
+        },
+        {
+          "en": "reconnect",
+          "es": "reconectar",
+          "img": "🔌"
+        },
+        {
+          "en": "remarry",
+          "es": "volver a casarse",
+          "img": "💍"
+        },
+        {
+          "en": "retake",
+          "es": "volver a presentar (un examen)",
+          "img": "📝"
+        },
+        {
+          "en": "reunite",
+          "es": "reunir",
+          "img": "🫶"
+        }
+      ],
+      "intro": "**re-** = otra vez: *appear → reappear*, *build → rebuild*."
+    },
+    {
+      "type": "grammar",
+      "title": "Phrasal verbs",
+      "explain": "Verbo + partícula con un significado nuevo. Algunos se separan (con pronombre, **en medio**); otros no.",
+      "table": {
+        "columns": [
+          "Phrasal verb",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==get along (with)==",
+            "llevarse bien",
+            "I ==get along with== my roommate."
+          ],
+          [
+            "==hang out (with)==",
+            "pasar el rato",
+            "We ==hang out== every Friday."
+          ],
+          [
+            "==look up to==",
+            "admirar",
+            "I ==look up to== my older sister."
+          ],
+          [
+            "==let down==",
+            "decepcionar",
+            "Don't ==let me down==."
+          ],
+          [
+            "==count on==",
+            "contar con",
+            "You can ==count on== me."
+          ],
+          [
+            "==make up==",
+            "reconciliarse",
+            "They argued, but they ==made up==."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Gerundio o infinitivo",
+      "table": {
+        "columns": [
+          "+ -ing",
+          "+ to"
+        ],
+        "rows": [
+          [
+            "enjoy, avoid, mind, keep, miss",
+            "want, need, decide, hope, plan"
+          ],
+          [
+            "I enjoy ==spending== time with friends.",
+            "I want ==to meet== new people."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "wH9HrDOPT9U",
+          "title": "Separable and inseparable phrasal verbs",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:48"
+        },
+        {
+          "youtube": "L81qZzPMZYk",
+          "title": "Verbos en inglés: infinitivo vs. gerundio",
+          "channel": "Inglés con el Güero",
+          "duration": "15:12"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-10b"
+    },
+    {
+      "type": "speaking",
+      "title": "¿Cuál es la mejor forma de hacer amigos?",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How did you meet your best friend?",
+          "es": "¿Cómo conociste a tu mejor amigo?"
+        },
+        {
+          "who": "B",
+          "en": "At work. We ==got along== right away. Now we ==hang out== every weekend.",
+          "es": "En el trabajo. Nos llevamos bien de inmediato. Ahora salimos cada fin de semana."
+        },
+        {
+          "who": "A",
+          "en": "I ==lost touch== with my school friends.",
+          "es": "Perdí contacto con mis amigos de la escuela."
+        },
+        {
+          "who": "B",
+          "en": "You should ==reconnect==! I enjoy ==meeting== old friends.",
+          "es": "¡Deberías reconectar! Me encanta ver a amigos viejos."
+        }
+      ],
+      "items": [
+        "I get along with ==…== because ==…==.",
+        "I look up to ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrasal verbs",
+          "url": "https://www.englisch-hilfen.de/en/grammar/phrasal_verbs.htm"
+        },
+        {
+          "title": "Gerund",
+          "url": "https://www.englisch-hilfen.de/en/grammar/gerund.htm"
+        },
+        {
+          "title": "Opposites with prefixes",
+          "url": "https://www.englisch-hilfen.de/en/words/opposites_adjectives.htm"
+        }
+      ]
+    }
+  ]
+}

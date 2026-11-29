@@ -309,6 +309,7 @@ class Content
                 'title' => $b['title'],
                 'level' => $meta[$n]['level'] ?? '',
                 'summary' => $meta[$n]['summary'] ?? $b['description'],
+                'color' => $meta[$n]['color'] ?? null,
                 'lessons' => $lessons,
                 'sectionCount' => collect($lessons)->sum(fn ($l) => count($l['sections'])),
             ];

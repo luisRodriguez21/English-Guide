@@ -1,0 +1,205 @@
+{
+  "book": 2,
+  "section": "4A",
+  "title": "Casas, cambios de estilo de vida y deseos",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Casas y departamentos",
+      "words": [
+        {
+          "en": "spacious",
+          "es": "amplio/a",
+          "img": "📐"
+        },
+        {
+          "en": "cramped",
+          "es": "apretado/a",
+          "img": "📦"
+        },
+        {
+          "en": "bright",
+          "es": "luminoso/a",
+          "img": "☀️"
+        },
+        {
+          "en": "dark",
+          "es": "oscuro/a",
+          "img": "🌑"
+        },
+        {
+          "en": "noisy",
+          "es": "ruidoso/a",
+          "img": "🔊"
+        },
+        {
+          "en": "quiet",
+          "es": "tranquilo/a",
+          "img": "🤫"
+        },
+        {
+          "en": "convenient",
+          "es": "bien ubicado/a, práctico",
+          "img": "📍"
+        },
+        {
+          "en": "rent",
+          "es": "renta / rentar",
+          "img": "🔑"
+        },
+        {
+          "en": "neighbor",
+          "es": "vecino/a",
+          "img": "🏠"
+        },
+        {
+          "en": "view",
+          "es": "vista",
+          "img": "🌅"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Evaluar con adjetivos: too, enough, as… as",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Significa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==too== + adjetivo",
+            "demasiado (problema)",
+            "The apartment is ==too small==."
+          ],
+          [
+            "adjetivo + ==enough==",
+            "suficiente",
+            "It isn't ==big enough== for us."
+          ],
+          [
+            "==(not) as== + adjetivo + ==as==",
+            "(no) tan… como",
+            "My house is ==not as modern as== yours."
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "It's not ~~enough big~~.",
+        "right": "It's not ==big enough==. (*enough* va después del adjetivo)"
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Evaluar con sustantivos",
+      "table": {
+        "columns": [
+          "Estructura",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==too many / too much== + sustantivo",
+            "There are ==too many== stairs. / There's ==too much== noise."
+          ],
+          [
+            "==not enough== + sustantivo",
+            "There ==isn't enough== light."
+          ],
+          [
+            "==as many / as much== + sustantivo + ==as==",
+            "My house doesn't have ==as many rooms as== yours."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "wish: desear algo diferente",
+      "explain": "**I wish + pasado** = desear que **ahora** las cosas fueran distintas. *Be* → **were** para todos.",
+      "examples": [
+        {
+          "en": "I ==wish== I ==had== a bigger kitchen.",
+          "es": "Ojalá tuviera una cocina más grande."
+        },
+        {
+          "en": "I ==wish== my apartment ==were== closer to work."
+        },
+        {
+          "en": "I ==wish== I ==could== have a dog.",
+          "es": "Ojalá pudiera tener un perro."
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "LbPXinjGp_w",
+          "title": "Cómo usar too y enough en inglés correctamente",
+          "channel": "Inglés Kike Rodríguez",
+          "duration": "11:18"
+        },
+        {
+          "youtube": "KNJ5Lovejw0",
+          "title": "Comparative of equality in English: as… as",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "2:51"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "quiz": "2-4a"
+    },
+    {
+      "type": "speaking",
+      "title": "Describe tu casa ideal",
+      "dialog": [
+        {
+          "who": "A",
+          "en": "How do you like your new apartment?",
+          "es": "¿Qué tal tu nuevo departamento?"
+        },
+        {
+          "who": "B",
+          "en": "It's ==bright== but ==too small==. There isn't ==enough== space for my books.",
+          "es": "Es luminoso pero demasiado pequeño. No hay suficiente espacio para mis libros."
+        },
+        {
+          "who": "A",
+          "en": "Is it ==as noisy as== your old one?",
+          "es": "¿Es tan ruidoso como el anterior?"
+        },
+        {
+          "who": "B",
+          "en": "No, it's quieter. But ==I wish== it ==had== a balcony.",
+          "es": "No, es más tranquilo. Pero ojalá tuviera balcón."
+        }
+      ],
+      "items": [
+        "My home is too ==…== / not ==…== enough.",
+        "I wish my home ==…==."
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "House, flat, apartment",
+          "url": "https://www.englisch-hilfen.de/en/words/house.htm"
+        },
+        {
+          "title": "as… as… phrases",
+          "url": "https://www.englisch-hilfen.de/en/words/phrases_as_as.htm"
+        },
+        {
+          "title": "As… as (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-as-and-so-as"
+        }
+      ]
+    }
+  ]
+}
