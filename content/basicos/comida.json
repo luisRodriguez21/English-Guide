@@ -1,0 +1,198 @@
+{
+  "slug": "comida",
+  "order": 15,
+  "icon": "🍽️",
+  "title": "Comida y bebidas",
+  "summary": "Lo que comemos y tomamos todos los días.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Comida",
+      "words": [
+        {
+          "en": "bread",
+          "es": "pan",
+          "img": "🍞"
+        },
+        {
+          "en": "rice",
+          "es": "arroz",
+          "img": "🍚"
+        },
+        {
+          "en": "eggs",
+          "es": "huevos",
+          "img": "🥚",
+          "dict": "egg"
+        },
+        {
+          "en": "cheese",
+          "es": "queso",
+          "img": "🧀"
+        },
+        {
+          "en": "chicken",
+          "es": "pollo",
+          "img": "🍗"
+        },
+        {
+          "en": "beef",
+          "es": "carne de res",
+          "img": "🥩"
+        },
+        {
+          "en": "pork",
+          "es": "carne de cerdo",
+          "img": "🥓"
+        },
+        {
+          "en": "fish",
+          "es": "pescado",
+          "img": "🐟"
+        },
+        {
+          "en": "soup",
+          "es": "sopa",
+          "img": "🍲"
+        },
+        {
+          "en": "salad",
+          "es": "ensalada",
+          "img": "🥗"
+        },
+        {
+          "en": "pasta",
+          "es": "pasta",
+          "img": "🍝"
+        },
+        {
+          "en": "sandwich",
+          "es": "sándwich",
+          "img": "🥪"
+        },
+        {
+          "en": "pizza",
+          "es": "pizza",
+          "img": "🍕"
+        },
+        {
+          "en": "tacos",
+          "es": "tacos",
+          "img": "🌮",
+          "dict": "taco"
+        },
+        {
+          "en": "cake",
+          "es": "pastel",
+          "img": "🍰"
+        },
+        {
+          "en": "cookies",
+          "es": "galletas",
+          "img": "🍪",
+          "dict": "cookie"
+        },
+        {
+          "en": "ice cream",
+          "es": "helado",
+          "img": "🍦",
+          "dict": "ice-cream"
+        },
+        {
+          "en": "candy",
+          "es": "dulces",
+          "img": "🍬"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Bebidas",
+      "words": [
+        {
+          "en": "water",
+          "es": "agua",
+          "img": "💧"
+        },
+        {
+          "en": "coffee",
+          "es": "café",
+          "img": "☕"
+        },
+        {
+          "en": "tea",
+          "es": "té",
+          "img": "🍵"
+        },
+        {
+          "en": "milk",
+          "es": "leche",
+          "img": "🥛"
+        },
+        {
+          "en": "juice",
+          "es": "jugo",
+          "img": "🧃"
+        },
+        {
+          "en": "soda",
+          "es": "refresco",
+          "img": "🥤"
+        },
+        {
+          "en": "beer",
+          "es": "cerveza",
+          "img": "🍺"
+        },
+        {
+          "en": "wine",
+          "es": "vino",
+          "img": "🍷"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Comidas del día",
+      "words": [
+        {
+          "en": "breakfast",
+          "es": "desayuno",
+          "img": "🥞"
+        },
+        {
+          "en": "lunch",
+          "es": "comida (mediodía)",
+          "img": "🥪"
+        },
+        {
+          "en": "dinner",
+          "es": "cena",
+          "img": "🍝"
+        },
+        {
+          "en": "snack",
+          "es": "botana, refrigerio",
+          "img": "🍿"
+        }
+      ],
+      "intro": "Ojo: en México la comida fuerte es **lunch** (o *late lunch*); **dinner** es la cena.",
+      "tiles": true
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Restaurant",
+          "url": "https://www.englisch-hilfen.de/en/words/restaurant.htm"
+        },
+        {
+          "title": "Menu: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/menu.htm"
+        }
+      ]
+    }
+  ]
+}

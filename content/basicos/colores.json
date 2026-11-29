@@ -1,0 +1,139 @@
+{
+  "slug": "colores",
+  "order": 3,
+  "icon": "🎨",
+  "title": "Los colores",
+  "summary": "Colores básicos y cómo describirlos.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Colores",
+      "words": [
+        {
+          "en": "red",
+          "es": "rojo",
+          "img": "🟥"
+        },
+        {
+          "en": "orange",
+          "es": "naranja",
+          "img": "🟧"
+        },
+        {
+          "en": "yellow",
+          "es": "amarillo",
+          "img": "🟨"
+        },
+        {
+          "en": "green",
+          "es": "verde",
+          "img": "🟩"
+        },
+        {
+          "en": "blue",
+          "es": "azul",
+          "img": "🟦"
+        },
+        {
+          "en": "purple",
+          "es": "morado",
+          "img": "🟪"
+        },
+        {
+          "en": "pink",
+          "es": "rosa",
+          "img": "🩷"
+        },
+        {
+          "en": "brown",
+          "es": "café",
+          "img": "🟫"
+        },
+        {
+          "en": "black",
+          "es": "negro",
+          "img": "⬛"
+        },
+        {
+          "en": "white",
+          "es": "blanco",
+          "img": "⬜"
+        },
+        {
+          "en": "gray",
+          "es": "gris",
+          "img": "🩶"
+        },
+        {
+          "en": "beige",
+          "es": "beige",
+          "img": "🏖️"
+        },
+        {
+          "en": "gold",
+          "es": "dorado",
+          "img": "🥇"
+        },
+        {
+          "en": "silver",
+          "es": "plateado",
+          "img": "🥈"
+        },
+        {
+          "en": "light blue",
+          "es": "azul claro",
+          "img": "🩵",
+          "dict": "light-blue"
+        },
+        {
+          "en": "dark green",
+          "es": "verde oscuro",
+          "img": "🌲",
+          "dict": false
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Cómo se usan",
+      "explain": "El color va **antes** de la cosa y nunca se hace plural. Para tonos: **light** (claro) y **dark** (oscuro).",
+      "examples": [
+        {
+          "en": "a ==red== car · ==blue== eyes · ==dark brown== hair"
+        },
+        {
+          "en": "What ==color== is your car? — It's ==white==.",
+          "es": "¿De qué color es tu coche? Es blanco."
+        },
+        {
+          "en": "She's wearing a ==light blue== dress."
+        }
+      ],
+      "common_error": {
+        "wrong": "a car ~~red~~ / ~~blues~~ shoes",
+        "right": "a ==red car== / ==blue shoes=="
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "2eNk6zKidrU",
+          "title": "Aprende la ropa en inglés (con colores)",
+          "channel": "7MLS - Inglés",
+          "duration": "5:23"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Colours: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/colours.htm"
+        }
+      ]
+    }
+  ]
+}

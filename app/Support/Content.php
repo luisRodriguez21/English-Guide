@@ -136,6 +136,29 @@ class Content
         return ['book' => $book, 'after' => $cp['after'], 'lessons' => $lessons, 'quiz' => $this->quiz("checkpoint-$n")];
     }
 
+    /* ---------------- lo básico (temas generales) ---------------- */
+
+    /** @return array<string, array> temas de content/basicos, ordenados por "order" */
+    public function basics(): array
+    {
+        if (isset($this->cache['basics'])) {
+            return $this->cache['basics'];
+        }
+        $all = [];
+        foreach (glob($this->root.'/basicos/*.json') as $file) {
+            $b = $this->json('basicos/'.basename($file));
+            $all[$b['slug']] = $b;
+        }
+        uasort($all, fn ($a, $b) => ($a['order'] ?? 99) <=> ($b['order'] ?? 99));
+
+        return $this->cache['basics'] = $all;
+    }
+
+    public function basic(string $slug): ?array
+    {
+        return $this->basics()[$slug] ?? null;
+    }
+
     /* ---------------- quizzes ---------------- */
 
     /** @return array<string, array> todos los quizzes, ya resueltos (los mixtos traen sus preguntas) */
@@ -263,6 +286,16 @@ class Content
                     'grammar' => $add('Gramática', $block['title'], $r['book'], $r['section'], null, Inline::plain($block['explain'] ?? '')),
                     default => null,
                 };
+            }
+        }
+
+        foreach ($this->basics() as $slug => $basic) {
+            $href = route('basic', $slug);
+            $index[] = ['type' => 'Lo básico', 'text' => $basic['title'], 'extra' => $basic['summary'] ?? null, 'book' => 0, 'section' => 'Básico', 'href' => $href];
+            foreach ($basic['blocks'] as $block) {
+                foreach ($block['type'] === 'vocabulary' ? $block['words'] : [] as $w) {
+                    $index[] = ['type' => 'Lo básico', 'text' => Inline::plain($w['en']).' — '.$w['es'], 'extra' => $basic['title'], 'book' => 0, 'section' => 'Básico', 'href' => $href];
+                }
             }
         }
 

@@ -28,17 +28,28 @@ class CheckContent extends Command
         $videos = [];
         $sections = 0;
 
+        $pages = [];
         foreach ($content->richSections() as $r) {
-            $sections++;
             $where = "libro-{$r['book']}/".strtolower($r['section']).'.json';
-            $data = $r['data'];
-
             if (! $content->section($r['book'], $r['section'])) {
                 $this->fail_($where, "la sección {$r['section']} no existe en el temario del libro {$r['book']}");
             }
-            if (($data['book'] ?? null) !== $r['book'] || strtoupper($data['section'] ?? '') !== $r['section']) {
+            if (($r['data']['book'] ?? null) !== $r['book'] || strtoupper($r['data']['section'] ?? '') !== $r['section']) {
                 $this->fail_($where, '"book" y "section" no coinciden con la ruta del archivo');
             }
+            $pages[$where] = $r['data'];
+        }
+        foreach ($content->basics() as $slug => $b) {
+            foreach (['slug', 'icon', 'title', 'summary'] as $f) {
+                if (empty($b[$f])) {
+                    $this->fail_("basicos/$slug.json", "falta \"$f\"");
+                }
+            }
+            $pages["basicos/$slug.json"] = $b;
+        }
+
+        foreach ($pages as $where => $data) {
+            $sections++;
             if (empty($data['title'])) {
                 $this->fail_($where, 'falta "title"');
             }
@@ -54,6 +65,7 @@ class CheckContent extends Command
                     'videos' => $this->requireList($at, $b, 'items', ['youtube', 'title', 'channel']),
                     'links' => $this->requireList($at, $b, 'items', ['title', 'url']),
                     'video' => empty($b['src']) ? $this->fail_($at, 'falta "src"') : null,
+                    'diagram' => view()->exists('diagrams.'.($b['svg'] ?? '')) ? null : $this->fail_($at, "no existe el dibujo resources/views/diagrams/{$b['svg']}.blade.php"),
                     default => $this->fail_($at, "tipo de bloque desconocido \"{$b['type']}\""),
                 };
                 foreach ($b['type'] === 'links' ? $b['items'] : [] as $l) {
@@ -90,7 +102,7 @@ class CheckContent extends Command
         }
 
         $this->newLine();
-        $this->line(sprintf('%d secciones · %d quizzes · %d enlaces · %d videos', $sections, count($quizzes), count($links), count($videos)));
+        $this->line(sprintf('%d páginas · %d quizzes · %d enlaces · %d videos', $sections, count($quizzes), count($links), count($videos)));
         if ($this->errors) {
             $this->error(count($this->errors).' problema(s):');
             foreach ($this->errors as $e) {

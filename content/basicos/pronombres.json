@@ -1,0 +1,110 @@
+{
+  "slug": "pronombres",
+  "order": 21,
+  "icon": "🙋",
+  "title": "Pronombres",
+  "summary": "Yo, mi, mío… en una sola tabla.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Todos los pronombres",
+      "examples": [
+        {
+          "en": "==She== loves ==him==.",
+          "es": "Ella lo ama."
+        },
+        {
+          "en": "This is ==my== book. It's ==mine==."
+        },
+        {
+          "en": "I did it ==myself==.",
+          "es": "Lo hice yo mismo."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Sujeto",
+          "Objeto",
+          "Adjetivo posesivo",
+          "Pronombre posesivo",
+          "Reflexivo"
+        ],
+        "rows": [
+          [
+            "I",
+            "me",
+            "my",
+            "mine",
+            "myself"
+          ],
+          [
+            "you",
+            "you",
+            "your",
+            "yours",
+            "yourself"
+          ],
+          [
+            "he",
+            "him",
+            "his",
+            "his",
+            "himself"
+          ],
+          [
+            "she",
+            "her",
+            "her",
+            "hers",
+            "herself"
+          ],
+          [
+            "it",
+            "it",
+            "its",
+            "—",
+            "itself"
+          ],
+          [
+            "we",
+            "us",
+            "our",
+            "ours",
+            "ourselves"
+          ],
+          [
+            "they",
+            "them",
+            "their",
+            "theirs",
+            "themselves"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "rFZQmXjALbU",
+          "title": "All English pronouns explained easily",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "9:46"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Personal pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pronomen.htm"
+        },
+        {
+          "title": "Reflexive pronouns",
+          "url": "https://www.englisch-hilfen.de/en/grammar/self_each.htm"
+        }
+      ]
+    }
+  ]
+}

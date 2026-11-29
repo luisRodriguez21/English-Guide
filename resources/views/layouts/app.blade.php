@@ -30,6 +30,7 @@
         <a class="brand" href="{{ route('home') }}">English <span>Guide</span></a>
         @include('partials.nav', ['active' => $tab ?? null, 'rail' => true])
         <div class="rail-extra">
+            <a class="tab {{ ($tab ?? null) === 'basics' ? 'on' : '' }}" href="{{ route('basics') }}"><span class="ic" style="font-size:1.1rem">🔤</span>Lo básico</a>
             <a class="tab {{ ($tab ?? null) === 'resources' ? 'on' : '' }}" href="{{ route('resources') }}"><span class="ic">@include('partials.icon', ['name' => 'book'])</span>Recursos</a>
             <a class="tab" href="https://dictionary.cambridge.org/dictionary/english-spanish/" target="_blank" rel="noopener"><span class="ic">@include('partials.icon', ['name' => 'external'])</span>Diccionario</a>
         </div>

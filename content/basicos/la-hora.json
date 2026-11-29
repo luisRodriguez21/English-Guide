@@ -1,0 +1,126 @@
+{
+  "slug": "la-hora",
+  "order": 10,
+  "icon": "🕒",
+  "title": "La hora",
+  "summary": "Preguntar y decir la hora.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Decir la hora",
+      "explain": "La forma fácil: hora + minutos (*nine fifteen*). La clásica: **past** (y) y **to** (para).",
+      "table": {
+        "columns": [
+          "Hora",
+          "Fácil",
+          "Clásica"
+        ],
+        "rows": [
+          [
+            "3:00",
+            "three ==o'clock==",
+            "three o'clock"
+          ],
+          [
+            "3:10",
+            "three ten",
+            "ten ==past== three"
+          ],
+          [
+            "3:15",
+            "three fifteen",
+            "a ==quarter past== three"
+          ],
+          [
+            "3:30",
+            "three thirty",
+            "==half past== three"
+          ],
+          [
+            "3:45",
+            "three forty-five",
+            "a ==quarter to== four"
+          ],
+          [
+            "3:50",
+            "three fifty",
+            "ten ==to== four"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Partes del día",
+      "words": [
+        {
+          "en": "morning",
+          "es": "mañana",
+          "img": "🌅"
+        },
+        {
+          "en": "noon",
+          "es": "mediodía",
+          "img": "🕛"
+        },
+        {
+          "en": "afternoon",
+          "es": "tarde",
+          "img": "🌤️"
+        },
+        {
+          "en": "evening",
+          "es": "tarde-noche",
+          "img": "🌆"
+        },
+        {
+          "en": "night",
+          "es": "noche",
+          "img": "🌙"
+        },
+        {
+          "en": "midnight",
+          "es": "medianoche",
+          "img": "🕛"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Frases",
+      "examples": [
+        {
+          "en": "==What time is it?== — It's ==7:30==."
+        },
+        {
+          "en": "==What time== does the class start? — ==At== 6 PM."
+        },
+        {
+          "en": "I get up ==at== 6 ==in the morning==."
+        }
+      ],
+      "tip": "**AM** = antes del mediodía. **PM** = después."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "0gJV7Q-Ai2I",
+          "title": "The time: how to tell the time in English",
+          "channel": "Learn with Bel!",
+          "duration": "3:21"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Time: explicación",
+          "url": "https://www.englisch-hilfen.de/en/words/uhr.htm"
+        }
+      ]
+    }
+  ]
+}

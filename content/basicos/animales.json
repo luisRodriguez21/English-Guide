@@ -1,0 +1,182 @@
+{
+  "slug": "animales",
+  "order": 14,
+  "icon": "🐶",
+  "title": "Los animales",
+  "summary": "Mascotas, granja y animales salvajes.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Mascotas y granja",
+      "words": [
+        {
+          "en": "dog",
+          "es": "perro",
+          "img": "🐶"
+        },
+        {
+          "en": "cat",
+          "es": "gato",
+          "img": "🐱"
+        },
+        {
+          "en": "fish",
+          "es": "pez",
+          "img": "🐟"
+        },
+        {
+          "en": "bird",
+          "es": "pájaro",
+          "img": "🐦"
+        },
+        {
+          "en": "rabbit",
+          "es": "conejo",
+          "img": "🐰"
+        },
+        {
+          "en": "hamster",
+          "es": "hámster",
+          "img": "🐹"
+        },
+        {
+          "en": "turtle",
+          "es": "tortuga",
+          "img": "🐢"
+        },
+        {
+          "en": "horse",
+          "es": "caballo",
+          "img": "🐴"
+        },
+        {
+          "en": "cow",
+          "es": "vaca",
+          "img": "🐮"
+        },
+        {
+          "en": "pig",
+          "es": "cerdo",
+          "img": "🐷"
+        },
+        {
+          "en": "chicken",
+          "es": "gallina",
+          "img": "🐔"
+        },
+        {
+          "en": "sheep",
+          "es": "oveja",
+          "img": "🐑"
+        },
+        {
+          "en": "goat",
+          "es": "cabra",
+          "img": "🐐"
+        },
+        {
+          "en": "duck",
+          "es": "pato",
+          "img": "🦆"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Animales salvajes",
+      "words": [
+        {
+          "en": "lion",
+          "es": "león",
+          "img": "🦁"
+        },
+        {
+          "en": "tiger",
+          "es": "tigre",
+          "img": "🐯"
+        },
+        {
+          "en": "elephant",
+          "es": "elefante",
+          "img": "🐘"
+        },
+        {
+          "en": "monkey",
+          "es": "mono",
+          "img": "🐒"
+        },
+        {
+          "en": "bear",
+          "es": "oso",
+          "img": "🐻"
+        },
+        {
+          "en": "wolf",
+          "es": "lobo",
+          "img": "🐺"
+        },
+        {
+          "en": "snake",
+          "es": "serpiente",
+          "img": "🐍"
+        },
+        {
+          "en": "giraffe",
+          "es": "jirafa",
+          "img": "🦒"
+        },
+        {
+          "en": "zebra",
+          "es": "cebra",
+          "img": "🦓"
+        },
+        {
+          "en": "eagle",
+          "es": "águila",
+          "img": "🦅"
+        },
+        {
+          "en": "dolphin",
+          "es": "delfín",
+          "img": "🐬"
+        },
+        {
+          "en": "whale",
+          "es": "ballena",
+          "img": "🐋"
+        },
+        {
+          "en": "shark",
+          "es": "tiburón",
+          "img": "🦈"
+        },
+        {
+          "en": "butterfly",
+          "es": "mariposa",
+          "img": "🦋"
+        },
+        {
+          "en": "spider",
+          "es": "araña",
+          "img": "🕷️"
+        },
+        {
+          "en": "mosquito",
+          "es": "mosquito",
+          "img": "🦟"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Animals: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/animals.htm"
+        }
+      ]
+    }
+  ]
+}

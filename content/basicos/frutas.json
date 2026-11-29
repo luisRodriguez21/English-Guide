@@ -1,0 +1,156 @@
+{
+  "slug": "frutas",
+  "order": 4,
+  "icon": "🍎",
+  "title": "Las frutas",
+  "summary": "Las frutas más comunes.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Frutas",
+      "words": [
+        {
+          "en": "apple",
+          "es": "manzana",
+          "img": "🍎"
+        },
+        {
+          "en": "banana",
+          "es": "plátano",
+          "img": "🍌"
+        },
+        {
+          "en": "orange",
+          "es": "naranja",
+          "img": "🍊"
+        },
+        {
+          "en": "lemon",
+          "es": "limón amarillo",
+          "img": "🍋"
+        },
+        {
+          "en": "lime",
+          "es": "limón (verde)",
+          "img": "🟢"
+        },
+        {
+          "en": "strawberry",
+          "es": "fresa",
+          "img": "🍓"
+        },
+        {
+          "en": "grapes",
+          "es": "uvas",
+          "img": "🍇",
+          "dict": "grape"
+        },
+        {
+          "en": "watermelon",
+          "es": "sandía",
+          "img": "🍉"
+        },
+        {
+          "en": "melon",
+          "es": "melón",
+          "img": "🍈"
+        },
+        {
+          "en": "pineapple",
+          "es": "piña",
+          "img": "🍍"
+        },
+        {
+          "en": "mango",
+          "es": "mango",
+          "img": "🥭"
+        },
+        {
+          "en": "peach",
+          "es": "durazno",
+          "img": "🍑"
+        },
+        {
+          "en": "pear",
+          "es": "pera",
+          "img": "🍐"
+        },
+        {
+          "en": "cherry",
+          "es": "cereza",
+          "img": "🍒"
+        },
+        {
+          "en": "coconut",
+          "es": "coco",
+          "img": "🥥"
+        },
+        {
+          "en": "kiwi",
+          "es": "kiwi",
+          "img": "🥝"
+        },
+        {
+          "en": "blueberries",
+          "es": "moras azules",
+          "img": "🫐",
+          "dict": "blueberry"
+        },
+        {
+          "en": "avocado",
+          "es": "aguacate",
+          "img": "🥑"
+        },
+        {
+          "en": "papaya",
+          "es": "papaya",
+          "img": "🧡"
+        },
+        {
+          "en": "guava",
+          "es": "guayaba",
+          "img": "🍐"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Frases útiles",
+      "examples": [
+        {
+          "en": "I'd like ==a kilo of== apples, please."
+        },
+        {
+          "en": "==Is== the mango ==ripe==?",
+          "es": "¿Ya está madura?"
+        },
+        {
+          "en": "These grapes are ==sweet== / ==sour==.",
+          "es": "dulces / agrias"
+        }
+      ],
+      "tip": "En México *limón* es **lime** (verde). **Lemon** es el amarillo."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "SxvNhjPpjS8",
+          "title": "Frutas en inglés",
+          "channel": "Videos Aprende",
+          "duration": "1:43"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Fruit: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/fruit.htm"
+        }
+      ]
+    }
+  ]
+}

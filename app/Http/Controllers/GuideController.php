@@ -13,6 +13,7 @@ class GuideController extends Controller
     {
         return view('home', [
             'books' => $this->content->books(),
+            'basics' => $this->content->basics(),
             'quizzes' => array_filter([$this->content->quiz('1-1a'), $this->content->quiz('checkpoint-1')]),
             'decks' => $this->content->decks(),
             'start' => ['n' => 1, 'id' => '1A', 'title' => $this->content->rich(1, '1A')['title'] ?? 'Libro 1 · 1A'],
@@ -42,6 +43,24 @@ class GuideController extends Controller
         $cp = $this->content->checkpoint($book) ?? abort(404);
 
         return view('checkpoint', $cp + ['content' => $this->content]);
+    }
+
+    public function basics()
+    {
+        return view('basics', ['basics' => $this->content->basics()]);
+    }
+
+    public function basic(string $slug)
+    {
+        $basic = $this->content->basic($slug) ?? abort(404);
+        $all = array_values($this->content->basics());
+        $i = array_search($slug, array_column($all, 'slug'));
+
+        return view('basic', [
+            'basic' => $basic,
+            'prev' => $all[$i - 1] ?? null,
+            'next' => $all[$i + 1] ?? null,
+        ]);
     }
 
     public function resources()

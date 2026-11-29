@@ -1,0 +1,143 @@
+{
+  "slug": "verduras",
+  "order": 5,
+  "icon": "🥕",
+  "title": "Las verduras",
+  "summary": "Verduras y legumbres de todos los días.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Verduras",
+      "words": [
+        {
+          "en": "tomato",
+          "es": "jitomate",
+          "img": "🍅"
+        },
+        {
+          "en": "potato",
+          "es": "papa",
+          "img": "🥔"
+        },
+        {
+          "en": "onion",
+          "es": "cebolla",
+          "img": "🧅"
+        },
+        {
+          "en": "garlic",
+          "es": "ajo",
+          "img": "🧄"
+        },
+        {
+          "en": "carrot",
+          "es": "zanahoria",
+          "img": "🥕"
+        },
+        {
+          "en": "lettuce",
+          "es": "lechuga",
+          "img": "🥬"
+        },
+        {
+          "en": "cucumber",
+          "es": "pepino",
+          "img": "🥒"
+        },
+        {
+          "en": "corn",
+          "es": "maíz, elote",
+          "img": "🌽"
+        },
+        {
+          "en": "chili pepper",
+          "es": "chile",
+          "img": "🌶️",
+          "dict": "chili"
+        },
+        {
+          "en": "bell pepper",
+          "es": "pimiento morrón",
+          "img": "🫑",
+          "dict": "bell-pepper"
+        },
+        {
+          "en": "broccoli",
+          "es": "brócoli",
+          "img": "🥦"
+        },
+        {
+          "en": "mushroom",
+          "es": "champiñón, hongo",
+          "img": "🍄"
+        },
+        {
+          "en": "pumpkin",
+          "es": "calabaza",
+          "img": "🎃"
+        },
+        {
+          "en": "zucchini",
+          "es": "calabacita",
+          "img": "🥒"
+        },
+        {
+          "en": "spinach",
+          "es": "espinaca",
+          "img": "🥬"
+        },
+        {
+          "en": "beans",
+          "es": "frijoles",
+          "img": "🫘",
+          "dict": "bean"
+        },
+        {
+          "en": "peas",
+          "es": "chícharos",
+          "img": "🟢",
+          "dict": "pea"
+        },
+        {
+          "en": "cabbage",
+          "es": "col, repollo",
+          "img": "🥬"
+        },
+        {
+          "en": "celery",
+          "es": "apio",
+          "img": "🌿"
+        },
+        {
+          "en": "eggplant",
+          "es": "berenjena",
+          "img": "🍆"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Contables o no",
+      "explain": "Algunas se cuentan (*two tomatoes*) y otras no (*some lettuce, some spinach*).",
+      "examples": [
+        {
+          "en": "one tomato → two ==tomatoes== · one potato → two ==potatoes==",
+          "es": "Las que terminan en *o* agregan **-es**."
+        },
+        {
+          "en": "Can you buy ==some== garlic and ==a head of== lettuce?"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Vegetables: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/vegetables.htm"
+        }
+      ]
+    }
+  ]
+}

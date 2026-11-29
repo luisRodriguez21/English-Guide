@@ -1,0 +1,497 @@
+{
+  "slug": "numeros",
+  "order": 1,
+  "icon": "🔢",
+  "title": "Los números",
+  "summary": "Del 0 al millón, cómo se leen y los ordinales.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Del 0 al 10",
+      "words": [
+        {
+          "en": "zero",
+          "es": "cero",
+          "img": "0",
+          "say": "zero",
+          "dict": false
+        },
+        {
+          "en": "one",
+          "es": "uno",
+          "img": "1",
+          "say": "one",
+          "dict": false
+        },
+        {
+          "en": "two",
+          "es": "dos",
+          "img": "2",
+          "say": "two",
+          "dict": false
+        },
+        {
+          "en": "three",
+          "es": "tres",
+          "img": "3",
+          "say": "three",
+          "dict": false
+        },
+        {
+          "en": "four",
+          "es": "cuatro",
+          "img": "4",
+          "say": "four",
+          "dict": false
+        },
+        {
+          "en": "five",
+          "es": "cinco",
+          "img": "5",
+          "say": "five",
+          "dict": false
+        },
+        {
+          "en": "six",
+          "es": "seis",
+          "img": "6",
+          "say": "six",
+          "dict": false
+        },
+        {
+          "en": "seven",
+          "es": "siete",
+          "img": "7",
+          "say": "seven",
+          "dict": false
+        },
+        {
+          "en": "eight",
+          "es": "ocho",
+          "img": "8",
+          "say": "eight",
+          "dict": false
+        },
+        {
+          "en": "nine",
+          "es": "nueve",
+          "img": "9",
+          "say": "nine",
+          "dict": false
+        },
+        {
+          "en": "ten",
+          "es": "diez",
+          "img": "10",
+          "say": "ten",
+          "dict": false
+        }
+      ],
+      "dictionary": false,
+      "tiles": true,
+      "size": "big"
+    },
+    {
+      "type": "vocabulary",
+      "title": "Del 11 al 20",
+      "words": [
+        {
+          "en": "eleven",
+          "es": "once",
+          "img": "11",
+          "say": "eleven",
+          "dict": false
+        },
+        {
+          "en": "twelve",
+          "es": "doce",
+          "img": "12",
+          "say": "twelve",
+          "dict": false
+        },
+        {
+          "en": "thirteen",
+          "es": "trece",
+          "img": "13",
+          "say": "thirteen",
+          "dict": false
+        },
+        {
+          "en": "fourteen",
+          "es": "catorce",
+          "img": "14",
+          "say": "fourteen",
+          "dict": false
+        },
+        {
+          "en": "fifteen",
+          "es": "quince",
+          "img": "15",
+          "say": "fifteen",
+          "dict": false
+        },
+        {
+          "en": "sixteen",
+          "es": "dieciséis",
+          "img": "16",
+          "say": "sixteen",
+          "dict": false
+        },
+        {
+          "en": "seventeen",
+          "es": "diecisiete",
+          "img": "17",
+          "say": "seventeen",
+          "dict": false
+        },
+        {
+          "en": "eighteen",
+          "es": "dieciocho",
+          "img": "18",
+          "say": "eighteen",
+          "dict": false
+        },
+        {
+          "en": "nineteen",
+          "es": "diecinueve",
+          "img": "19",
+          "say": "nineteen",
+          "dict": false
+        },
+        {
+          "en": "twenty",
+          "es": "veinte",
+          "img": "20",
+          "say": "twenty",
+          "dict": false
+        }
+      ],
+      "intro": "Del 13 al 19 terminan en **-teen** y el acento va al final: thir**TEEN**.",
+      "dictionary": false,
+      "tiles": true,
+      "size": "big"
+    },
+    {
+      "type": "vocabulary",
+      "title": "Las decenas",
+      "words": [
+        {
+          "en": "twenty",
+          "es": "veinte",
+          "img": "20",
+          "say": "twenty",
+          "dict": false
+        },
+        {
+          "en": "thirty",
+          "es": "treinta",
+          "img": "30",
+          "say": "thirty",
+          "dict": false
+        },
+        {
+          "en": "forty",
+          "es": "cuarenta",
+          "img": "40",
+          "say": "forty",
+          "dict": false
+        },
+        {
+          "en": "fifty",
+          "es": "cincuenta",
+          "img": "50",
+          "say": "fifty",
+          "dict": false
+        },
+        {
+          "en": "sixty",
+          "es": "sesenta",
+          "img": "60",
+          "say": "sixty",
+          "dict": false
+        },
+        {
+          "en": "seventy",
+          "es": "setenta",
+          "img": "70",
+          "say": "seventy",
+          "dict": false
+        },
+        {
+          "en": "eighty",
+          "es": "ochenta",
+          "img": "80",
+          "say": "eighty",
+          "dict": false
+        },
+        {
+          "en": "ninety",
+          "es": "noventa",
+          "img": "90",
+          "say": "ninety",
+          "dict": false
+        },
+        {
+          "en": "one hundred",
+          "es": "cien",
+          "img": "100",
+          "say": "one hundred",
+          "dict": false
+        }
+      ],
+      "intro": "Las decenas terminan en **-ty** y el acento va al principio: **THIR**ty. Ojo: **forty** se escribe sin *u*.",
+      "dictionary": false,
+      "tiles": true,
+      "size": "big"
+    },
+    {
+      "type": "vocabulary",
+      "title": "Centenas, miles y millones",
+      "words": [
+        {
+          "en": "one hundred",
+          "es": "cien",
+          "img": "100",
+          "say": "one hundred",
+          "dict": false
+        },
+        {
+          "en": "two hundred",
+          "es": "doscientos",
+          "img": "200",
+          "say": "two hundred",
+          "dict": false
+        },
+        {
+          "en": "five hundred",
+          "es": "quinientos",
+          "img": "500",
+          "say": "five hundred",
+          "dict": false
+        },
+        {
+          "en": "one thousand",
+          "es": "mil",
+          "img": "1,000",
+          "say": "one thousand",
+          "dict": false
+        },
+        {
+          "en": "two thousand",
+          "es": "dos mil",
+          "img": "2,000",
+          "say": "two thousand",
+          "dict": false
+        },
+        {
+          "en": "ten thousand",
+          "es": "diez mil",
+          "img": "10,000",
+          "say": "ten thousand",
+          "dict": false
+        },
+        {
+          "en": "one hundred thousand",
+          "es": "cien mil",
+          "img": "100,000",
+          "say": "one hundred thousand",
+          "dict": false
+        },
+        {
+          "en": "one million",
+          "es": "un millón",
+          "img": "1,000,000",
+          "say": "one million",
+          "dict": false
+        },
+        {
+          "en": "one billion",
+          "es": "mil millones",
+          "img": "1,000,000,000",
+          "say": "one billion",
+          "dict": false
+        }
+      ],
+      "intro": "Cuidado: **billion** en inglés es **mil millones**, no “billón”.",
+      "dictionary": false,
+      "tiles": true,
+      "size": "big wide"
+    },
+    {
+      "type": "grammar",
+      "title": "Cómo se arman los números grandes",
+      "explain": "Se leen por bloques, de izquierda a derecha. **hundred, thousand, million** no llevan *s* después de un número. En inglés la **coma** separa miles y el **punto** los decimales.",
+      "table": {
+        "columns": [
+          "Número",
+          "Se dice"
+        ],
+        "rows": [
+          [
+            "21",
+            "twenty==-==one (con guion)"
+          ],
+          [
+            "99",
+            "ninety-nine"
+          ],
+          [
+            "105",
+            "one hundred (and) five"
+          ],
+          [
+            "250",
+            "two hundred (and) fifty"
+          ],
+          [
+            "1,250",
+            "one thousand two hundred (and) fifty"
+          ],
+          [
+            "15,700",
+            "fifteen thousand seven hundred"
+          ],
+          [
+            "3.5",
+            "three ==point== five"
+          ],
+          [
+            "$2.50",
+            "two dollars and fifty cents / two fifty"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "two ~~hundreds~~ / three ~~thousands~~",
+        "right": "two ==hundred== / three ==thousand=="
+      }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Ordinales (primero, segundo…)",
+      "words": [
+        {
+          "en": "first",
+          "es": "primero",
+          "img": "1st",
+          "say": "first",
+          "dict": false
+        },
+        {
+          "en": "second",
+          "es": "segundo",
+          "img": "2nd",
+          "say": "second",
+          "dict": false
+        },
+        {
+          "en": "third",
+          "es": "tercero",
+          "img": "3rd",
+          "say": "third",
+          "dict": false
+        },
+        {
+          "en": "fourth",
+          "es": "cuarto",
+          "img": "4th",
+          "say": "fourth",
+          "dict": false
+        },
+        {
+          "en": "fifth",
+          "es": "quinto",
+          "img": "5th",
+          "say": "fifth",
+          "dict": false
+        },
+        {
+          "en": "sixth",
+          "es": "sexto",
+          "img": "6th",
+          "say": "sixth",
+          "dict": false
+        },
+        {
+          "en": "seventh",
+          "es": "séptimo",
+          "img": "7th",
+          "say": "seventh",
+          "dict": false
+        },
+        {
+          "en": "eighth",
+          "es": "octavo",
+          "img": "8th",
+          "say": "eighth",
+          "dict": false
+        },
+        {
+          "en": "ninth",
+          "es": "noveno",
+          "img": "9th",
+          "say": "ninth",
+          "dict": false
+        },
+        {
+          "en": "tenth",
+          "es": "décimo",
+          "img": "10th",
+          "say": "tenth",
+          "dict": false
+        },
+        {
+          "en": "twentieth",
+          "es": "vigésimo",
+          "img": "20th",
+          "say": "twentieth",
+          "dict": false
+        },
+        {
+          "en": "twenty-first",
+          "es": "vigésimo primero",
+          "img": "21st",
+          "say": "twenty-first",
+          "dict": false
+        },
+        {
+          "en": "hundredth",
+          "es": "centésimo",
+          "img": "100th",
+          "say": "hundredth",
+          "dict": false
+        }
+      ],
+      "intro": "Se usan para fechas (*May 5th*) y pisos (*the 3rd floor*). Casi todos terminan en **-th**.",
+      "dictionary": false,
+      "tiles": true,
+      "size": "big"
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "z-bZ25j0J7U",
+          "title": "English numbers from 1 to 100",
+          "channel": "Inglés - Apréndelo paso a paso",
+          "duration": "15:29"
+        },
+        {
+          "youtube": "vsk6Khgglxs",
+          "title": "Cómo decir números grandes en inglés",
+          "channel": "Inglés Fácil con Monica Cely",
+          "duration": "9:27"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Numbers (cardinal, ordinal)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/zahlen.htm"
+        }
+      ]
+    }
+  ]
+}

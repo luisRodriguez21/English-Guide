@@ -1,0 +1,119 @@
+{
+  "slug": "preposiciones",
+  "order": 22,
+  "icon": "📦",
+  "title": "Preposiciones de lugar",
+  "summary": "Dónde está algo: in, on, under, next to…",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "¿Dónde está?",
+      "words": [
+        {
+          "en": "in",
+          "es": "dentro de",
+          "img": "📦"
+        },
+        {
+          "en": "on",
+          "es": "sobre, encima de",
+          "img": "🔝"
+        },
+        {
+          "en": "under",
+          "es": "debajo de",
+          "img": "⬇️"
+        },
+        {
+          "en": "next to",
+          "es": "al lado de",
+          "img": "↔️",
+          "dict": "next-to"
+        },
+        {
+          "en": "between",
+          "es": "entre",
+          "img": "↕️"
+        },
+        {
+          "en": "behind",
+          "es": "detrás de",
+          "img": "🔙"
+        },
+        {
+          "en": "in front of",
+          "es": "delante de",
+          "img": "🔜",
+          "dict": "in-front-of"
+        },
+        {
+          "en": "across from",
+          "es": "enfrente de (cruzando)",
+          "img": "🚸",
+          "dict": false
+        },
+        {
+          "en": "near",
+          "es": "cerca de",
+          "img": "📍"
+        },
+        {
+          "en": "far from",
+          "es": "lejos de",
+          "img": "🗺️",
+          "dict": "far"
+        },
+        {
+          "en": "above",
+          "es": "arriba de (sin tocar)",
+          "img": "☁️"
+        },
+        {
+          "en": "below",
+          "es": "abajo de",
+          "img": "🕳️"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Ejemplos",
+      "examples": [
+        {
+          "en": "The keys are ==in== the bag."
+        },
+        {
+          "en": "The phone is ==on== the table."
+        },
+        {
+          "en": "The cat is ==under== the bed."
+        },
+        {
+          "en": "The bank is ==between== the café and the gym."
+        }
+      ],
+      "tip": "**on** = tocando la superficie. **above** = arriba sin tocar: *The lamp is **above** the table*."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "_Lh9hIG8-AM",
+          "title": "Prepositions of place: explicación fácil",
+          "channel": "Mr. Rivera",
+          "duration": "15:22"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Prepositions of place and direction",
+          "url": "https://www.englisch-hilfen.de/en/grammar/prepositions_place.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -69,6 +69,30 @@ darkQuery.addEventListener('change', (e) => {
     Alpine.store('prefs').apply();
 });
 
+/* ---------- pronunciación con la voz del dispositivo (Web Speech API, sin audios propios) ---------- */
+Alpine.store('speech', {
+    ok: 'speechSynthesis' in window,
+    speaking: null,
+    voice: null,
+    pickVoice() {
+        const voices = window.speechSynthesis.getVoices().filter((v) => /^en[-_]/i.test(v.lang));
+        this.voice = voices.find((v) => /en[-_]US/i.test(v.lang) && /samantha|google|natural/i.test(v.name)) || voices.find((v) => /en[-_]US/i.test(v.lang)) || voices[0] || null;
+    },
+    say(text) {
+        if (!this.ok || !text) return;
+        if (!this.voice) this.pickVoice();
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = this.voice?.lang || 'en-US';
+        if (this.voice) u.voice = this.voice;
+        u.rate = 0.85;
+        u.onend = u.onerror = () => (this.speaking = null);
+        this.speaking = text;
+        window.speechSynthesis.speak(u);
+    },
+});
+if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = () => Alpine.store('speech').pickVoice();
+
 /* ---------- avance: secciones vistas y "sigue donde te quedaste" ---------- */
 Alpine.store('progress', {
     visited: store.get('visited', []),

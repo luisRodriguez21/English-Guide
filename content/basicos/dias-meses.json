@@ -1,0 +1,227 @@
+{
+  "slug": "dias-meses",
+  "order": 9,
+  "icon": "📅",
+  "title": "Días, meses y estaciones",
+  "summary": "El calendario en inglés y cómo decir fechas.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Días de la semana",
+      "words": [
+        {
+          "en": "Monday",
+          "es": "lunes",
+          "img": "1️⃣",
+          "dict": "monday"
+        },
+        {
+          "en": "Tuesday",
+          "es": "martes",
+          "img": "2️⃣",
+          "dict": "tuesday"
+        },
+        {
+          "en": "Wednesday",
+          "es": "miércoles",
+          "img": "3️⃣",
+          "dict": "wednesday"
+        },
+        {
+          "en": "Thursday",
+          "es": "jueves",
+          "img": "4️⃣",
+          "dict": "thursday"
+        },
+        {
+          "en": "Friday",
+          "es": "viernes",
+          "img": "5️⃣",
+          "dict": "friday"
+        },
+        {
+          "en": "Saturday",
+          "es": "sábado",
+          "img": "6️⃣",
+          "dict": "saturday"
+        },
+        {
+          "en": "Sunday",
+          "es": "domingo",
+          "img": "7️⃣",
+          "dict": "sunday"
+        }
+      ],
+      "intro": "Van **con mayúscula**. *Wednesday* se pronuncia “uéns-dei”.",
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Meses",
+      "words": [
+        {
+          "en": "January",
+          "es": "enero",
+          "img": "❄️",
+          "dict": "january"
+        },
+        {
+          "en": "February",
+          "es": "febrero",
+          "img": "💘",
+          "dict": "february"
+        },
+        {
+          "en": "March",
+          "es": "marzo",
+          "img": "🌱",
+          "dict": "march"
+        },
+        {
+          "en": "April",
+          "es": "abril",
+          "img": "🌧️",
+          "dict": "april"
+        },
+        {
+          "en": "May",
+          "es": "mayo",
+          "img": "🌸",
+          "dict": "may"
+        },
+        {
+          "en": "June",
+          "es": "junio",
+          "img": "☀️",
+          "dict": "june"
+        },
+        {
+          "en": "July",
+          "es": "julio",
+          "img": "🏖️",
+          "dict": "july"
+        },
+        {
+          "en": "August",
+          "es": "agosto",
+          "img": "🌻",
+          "dict": "august"
+        },
+        {
+          "en": "September",
+          "es": "septiembre",
+          "img": "🇲🇽",
+          "dict": "september"
+        },
+        {
+          "en": "October",
+          "es": "octubre",
+          "img": "🎃",
+          "dict": "october"
+        },
+        {
+          "en": "November",
+          "es": "noviembre",
+          "img": "🍂",
+          "dict": "november"
+        },
+        {
+          "en": "December",
+          "es": "diciembre",
+          "img": "🎄",
+          "dict": "december"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Estaciones",
+      "words": [
+        {
+          "en": "spring",
+          "es": "primavera",
+          "img": "🌷"
+        },
+        {
+          "en": "summer",
+          "es": "verano",
+          "img": "☀️"
+        },
+        {
+          "en": "fall / autumn",
+          "es": "otoño",
+          "img": "🍁",
+          "dict": "autumn"
+        },
+        {
+          "en": "winter",
+          "es": "invierno",
+          "img": "⛄"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Fechas y preposiciones",
+      "examples": [
+        {
+          "en": "Today is ==Tuesday, March 3rd==."
+        },
+        {
+          "en": "My birthday is ==on== July 21st."
+        }
+      ],
+      "table": {
+        "columns": [
+          "Preposición",
+          "Con…",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "==on==",
+            "días y fechas",
+            "on Monday, on May 5th"
+          ],
+          [
+            "==in==",
+            "meses, años, estaciones",
+            "in June, in 2027, in winter"
+          ],
+          [
+            "==at==",
+            "horas y fiestas",
+            "at 7:00, at Christmas"
+          ]
+        ]
+      },
+      "tip": "En EE. UU. se escribe **mes/día/año**: 03/05/2027 = 5 de marzo."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "C9LkECn3lls",
+          "title": "Los días de la semana y los meses del año en inglés",
+          "channel": "Aprendiendo Con Liliana",
+          "duration": "9:03"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Months, days of the week",
+          "url": "https://www.englisch-hilfen.de/en/words/calendar1.htm"
+        },
+        {
+          "title": "Date: British and American English",
+          "url": "https://www.englisch-hilfen.de/en/words/date.htm"
+        }
+      ]
+    }
+  ]
+}

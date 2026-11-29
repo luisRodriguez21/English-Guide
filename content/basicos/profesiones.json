@@ -1,0 +1,178 @@
+{
+  "slug": "profesiones",
+  "order": 8,
+  "icon": "👩‍⚕️",
+  "title": "Profesiones",
+  "summary": "Los trabajos más comunes y cómo decir a qué te dedicas.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Profesiones",
+      "words": [
+        {
+          "en": "teacher",
+          "es": "maestro/a",
+          "img": "👩‍🏫"
+        },
+        {
+          "en": "doctor",
+          "es": "doctor/a",
+          "img": "🧑‍⚕️"
+        },
+        {
+          "en": "nurse",
+          "es": "enfermero/a",
+          "img": "👩‍⚕️"
+        },
+        {
+          "en": "dentist",
+          "es": "dentista",
+          "img": "🦷"
+        },
+        {
+          "en": "engineer",
+          "es": "ingeniero/a",
+          "img": "👷"
+        },
+        {
+          "en": "lawyer",
+          "es": "abogado/a",
+          "img": "⚖️"
+        },
+        {
+          "en": "accountant",
+          "es": "contador/a",
+          "img": "📊"
+        },
+        {
+          "en": "programmer",
+          "es": "programador/a",
+          "img": "💻"
+        },
+        {
+          "en": "architect",
+          "es": "arquitecto/a",
+          "img": "📐"
+        },
+        {
+          "en": "chef",
+          "es": "chef",
+          "img": "🧑‍🍳"
+        },
+        {
+          "en": "waiter",
+          "es": "mesero",
+          "img": "🍽️"
+        },
+        {
+          "en": "cashier",
+          "es": "cajero/a",
+          "img": "🏪"
+        },
+        {
+          "en": "police officer",
+          "es": "policía",
+          "img": "👮"
+        },
+        {
+          "en": "firefighter",
+          "es": "bombero/a",
+          "img": "🧑‍🚒"
+        },
+        {
+          "en": "mechanic",
+          "es": "mecánico/a",
+          "img": "🧑‍🔧"
+        },
+        {
+          "en": "driver",
+          "es": "chofer",
+          "img": "🚗"
+        },
+        {
+          "en": "farmer",
+          "es": "agricultor/a",
+          "img": "🧑‍🌾"
+        },
+        {
+          "en": "pilot",
+          "es": "piloto",
+          "img": "🧑‍✈️"
+        },
+        {
+          "en": "salesperson",
+          "es": "vendedor/a",
+          "img": "🛍️"
+        },
+        {
+          "en": "student",
+          "es": "estudiante",
+          "img": "🧑‍🎓"
+        },
+        {
+          "en": "artist",
+          "es": "artista",
+          "img": "🧑‍🎨"
+        },
+        {
+          "en": "singer",
+          "es": "cantante",
+          "img": "🎤"
+        },
+        {
+          "en": "housewife / homemaker",
+          "es": "ama de casa",
+          "img": "🏠",
+          "dict": "homemaker"
+        },
+        {
+          "en": "business owner",
+          "es": "dueño/a de negocio",
+          "img": "🏢",
+          "dict": "business-owner"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "¿A qué te dedicas?",
+      "examples": [
+        {
+          "en": "==What do you do?== — I'm ==a== nurse.",
+          "es": "¿A qué te dedicas? Soy enfermera."
+        },
+        {
+          "en": "I work ==at== a hospital / ==for== a bank / ==from== home."
+        },
+        {
+          "en": "I'm ==an== engineer. (vocal → *an*)"
+        }
+      ],
+      "common_error": {
+        "wrong": "I am ~~nurse~~.",
+        "right": "I am ==a== nurse. (con profesiones siempre *a / an*)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "Xb-4r2I_e2M",
+          "title": "Las profesiones en inglés",
+          "channel": "Inglés Paso a Paso con Lucie",
+          "duration": "22:31"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Jobs: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/jobs1.htm"
+        }
+      ]
+    }
+  ]
+}

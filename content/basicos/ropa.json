@@ -1,0 +1,198 @@
+{
+  "slug": "ropa",
+  "order": 12,
+  "icon": "👕",
+  "title": "La ropa",
+  "summary": "Ropa, calzado y accesorios.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Ropa",
+      "words": [
+        {
+          "en": "T-shirt",
+          "es": "playera",
+          "img": "👕"
+        },
+        {
+          "en": "shirt",
+          "es": "camisa",
+          "img": "👔"
+        },
+        {
+          "en": "pants",
+          "es": "pantalones",
+          "img": "👖"
+        },
+        {
+          "en": "jeans",
+          "es": "jeans",
+          "img": "👖"
+        },
+        {
+          "en": "shorts",
+          "es": "shorts",
+          "img": "🩳"
+        },
+        {
+          "en": "dress",
+          "es": "vestido",
+          "img": "👗"
+        },
+        {
+          "en": "skirt",
+          "es": "falda",
+          "img": "👗"
+        },
+        {
+          "en": "jacket",
+          "es": "chamarra",
+          "img": "🧥"
+        },
+        {
+          "en": "sweater",
+          "es": "suéter",
+          "img": "🧶"
+        },
+        {
+          "en": "suit",
+          "es": "traje",
+          "img": "🤵"
+        },
+        {
+          "en": "pajamas",
+          "es": "pijama",
+          "img": "🛌"
+        },
+        {
+          "en": "underwear",
+          "es": "ropa interior",
+          "img": "🩲"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Zapatos y accesorios",
+      "words": [
+        {
+          "en": "shoes",
+          "es": "zapatos",
+          "img": "👞",
+          "dict": "shoe"
+        },
+        {
+          "en": "sneakers",
+          "es": "tenis",
+          "img": "👟",
+          "dict": "sneaker"
+        },
+        {
+          "en": "boots",
+          "es": "botas",
+          "img": "👢",
+          "dict": "boot"
+        },
+        {
+          "en": "sandals",
+          "es": "sandalias",
+          "img": "🩴",
+          "dict": "sandal"
+        },
+        {
+          "en": "socks",
+          "es": "calcetines",
+          "img": "🧦",
+          "dict": "sock"
+        },
+        {
+          "en": "hat",
+          "es": "sombrero",
+          "img": "👒"
+        },
+        {
+          "en": "cap",
+          "es": "gorra",
+          "img": "🧢"
+        },
+        {
+          "en": "scarf",
+          "es": "bufanda",
+          "img": "🧣"
+        },
+        {
+          "en": "gloves",
+          "es": "guantes",
+          "img": "🧤",
+          "dict": "glove"
+        },
+        {
+          "en": "belt",
+          "es": "cinturón",
+          "img": "🪢"
+        },
+        {
+          "en": "glasses",
+          "es": "lentes",
+          "img": "👓"
+        },
+        {
+          "en": "watch",
+          "es": "reloj",
+          "img": "⌚"
+        },
+        {
+          "en": "bag",
+          "es": "bolsa",
+          "img": "👜"
+        },
+        {
+          "en": "backpack",
+          "es": "mochila",
+          "img": "🎒"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Verbos con ropa",
+      "examples": [
+        {
+          "en": "I ==wear== a uniform at work.",
+          "es": "Uso / llevo"
+        },
+        {
+          "en": "Can I ==try on== these jeans?",
+          "es": "¿Me puedo probar…?"
+        },
+        {
+          "en": "==Put on== your jacket. / ==Take off== your shoes.",
+          "es": "Ponte / quítate"
+        }
+      ],
+      "tip": "*pants, jeans, shorts, glasses* siempre son plurales: *My jeans **are** new*."
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "2eNk6zKidrU",
+          "title": "Aprende la ropa en inglés",
+          "channel": "7MLS - Inglés",
+          "duration": "5:23"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Clothes and accessories: vocabulario",
+          "url": "https://dictionary.cambridge.org/dictionary/english-spanish/clothes"
+        }
+      ]
+    }
+  ]
+}

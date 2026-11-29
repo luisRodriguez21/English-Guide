@@ -1,0 +1,123 @@
+{
+  "slug": "emociones",
+  "order": 18,
+  "icon": "😊",
+  "title": "Emociones",
+  "summary": "Cómo te sientes.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Emociones",
+      "words": [
+        {
+          "en": "happy",
+          "es": "feliz",
+          "img": "😄"
+        },
+        {
+          "en": "sad",
+          "es": "triste",
+          "img": "😢"
+        },
+        {
+          "en": "angry",
+          "es": "enojado/a",
+          "img": "😠"
+        },
+        {
+          "en": "tired",
+          "es": "cansado/a",
+          "img": "🥱"
+        },
+        {
+          "en": "bored",
+          "es": "aburrido/a",
+          "img": "😑"
+        },
+        {
+          "en": "excited",
+          "es": "emocionado/a",
+          "img": "🤩"
+        },
+        {
+          "en": "nervous",
+          "es": "nervioso/a",
+          "img": "😬"
+        },
+        {
+          "en": "scared",
+          "es": "asustado/a",
+          "img": "😨"
+        },
+        {
+          "en": "surprised",
+          "es": "sorprendido/a",
+          "img": "😮"
+        },
+        {
+          "en": "worried",
+          "es": "preocupado/a",
+          "img": "😟"
+        },
+        {
+          "en": "calm",
+          "es": "tranquilo/a",
+          "img": "😌"
+        },
+        {
+          "en": "hungry",
+          "es": "con hambre",
+          "img": "😋"
+        },
+        {
+          "en": "thirsty",
+          "es": "con sed",
+          "img": "🥵"
+        },
+        {
+          "en": "sick",
+          "es": "enfermo/a",
+          "img": "🤒"
+        },
+        {
+          "en": "in love",
+          "es": "enamorado/a",
+          "img": "😍",
+          "dict": "in-love"
+        },
+        {
+          "en": "embarrassed",
+          "es": "avergonzado/a",
+          "img": "😳"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "¿Cómo estás?",
+      "examples": [
+        {
+          "en": "How are you? — I'm ==fine==, thanks. / I'm ==a little tired==."
+        },
+        {
+          "en": "I ==am== hungry. (no *I have hungry*)",
+          "es": "En inglés el hambre, la sed y el miedo van con **be**."
+        }
+      ],
+      "common_error": {
+        "wrong": "I ~~have~~ hungry / cold / 20 years.",
+        "right": "I ==am== hungry / cold / 20 years old."
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Feelings",
+          "url": "https://www.englisch-hilfen.de/en/words/gefuehle.htm"
+        }
+      ]
+    }
+  ]
+}

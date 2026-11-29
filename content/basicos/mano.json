@@ -1,0 +1,98 @@
+{
+  "slug": "mano",
+  "order": 7,
+  "icon": "✋",
+  "title": "La mano y los dedos",
+  "summary": "Cómo se llama cada dedo en inglés.",
+  "blocks": [
+    {
+      "type": "diagram",
+      "title": "La mano",
+      "svg": "mano",
+      "caption": "En inglés el pulgar (*thumb*) casi nunca se cuenta como *finger*."
+    },
+    {
+      "type": "vocabulary",
+      "title": "Los dedos",
+      "words": [
+        {
+          "en": "thumb",
+          "es": "pulgar",
+          "img": "👍"
+        },
+        {
+          "en": "index finger",
+          "es": "índice",
+          "img": "☝️",
+          "dict": "index-finger"
+        },
+        {
+          "en": "middle finger",
+          "es": "dedo medio",
+          "img": "🖕",
+          "dict": "middle-finger"
+        },
+        {
+          "en": "ring finger",
+          "es": "anular",
+          "img": "💍",
+          "dict": "ring-finger"
+        },
+        {
+          "en": "little finger / pinky",
+          "es": "meñique",
+          "img": "🤙",
+          "dict": "little-finger"
+        },
+        {
+          "en": "palm",
+          "es": "palma",
+          "img": "🤲"
+        },
+        {
+          "en": "wrist",
+          "es": "muñeca",
+          "img": "⌚"
+        },
+        {
+          "en": "nail",
+          "es": "uña",
+          "img": "💅"
+        },
+        {
+          "en": "knuckle",
+          "es": "nudillo",
+          "img": "👊"
+        },
+        {
+          "en": "fist",
+          "es": "puño",
+          "img": "✊"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Frases con la mano",
+      "examples": [
+        {
+          "en": "Give me a ==high five==!",
+          "es": "¡Choca esos cinco!"
+        },
+        {
+          "en": "Raise your ==hand== if you have a question.",
+          "es": "Levanta la mano si tienes una pregunta."
+        },
+        {
+          "en": "==Thumbs up==! 👍",
+          "es": "¡Bien! / ¡De acuerdo!"
+        },
+        {
+          "en": "Keep your ==fingers crossed==. 🤞",
+          "es": "Cruza los dedos (para la suerte)."
+        }
+      ]
+    }
+  ]
+}

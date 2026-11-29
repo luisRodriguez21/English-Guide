@@ -1,0 +1,136 @@
+{
+  "slug": "clima",
+  "order": 13,
+  "icon": "☀️",
+  "title": "El clima",
+  "summary": "Cómo está el tiempo hoy.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "El clima",
+      "words": [
+        {
+          "en": "sunny",
+          "es": "soleado",
+          "img": "☀️"
+        },
+        {
+          "en": "cloudy",
+          "es": "nublado",
+          "img": "☁️"
+        },
+        {
+          "en": "rainy",
+          "es": "lluvioso",
+          "img": "🌧️"
+        },
+        {
+          "en": "windy",
+          "es": "con viento",
+          "img": "💨"
+        },
+        {
+          "en": "snowy",
+          "es": "nevado",
+          "img": "❄️"
+        },
+        {
+          "en": "stormy",
+          "es": "tormentoso",
+          "img": "⛈️"
+        },
+        {
+          "en": "foggy",
+          "es": "con neblina",
+          "img": "🌫️"
+        },
+        {
+          "en": "hot",
+          "es": "caluroso",
+          "img": "🥵"
+        },
+        {
+          "en": "warm",
+          "es": "templado, cálido",
+          "img": "🌤️"
+        },
+        {
+          "en": "cool",
+          "es": "fresco",
+          "img": "🍃"
+        },
+        {
+          "en": "cold",
+          "es": "frío",
+          "img": "🥶"
+        },
+        {
+          "en": "humid",
+          "es": "húmedo",
+          "img": "💧"
+        },
+        {
+          "en": "rainbow",
+          "es": "arcoíris",
+          "img": "🌈"
+        },
+        {
+          "en": "lightning",
+          "es": "relámpago",
+          "img": "⚡"
+        },
+        {
+          "en": "hurricane",
+          "es": "huracán",
+          "img": "🌀"
+        },
+        {
+          "en": "temperature",
+          "es": "temperatura",
+          "img": "🌡️"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Preguntar y decir el clima",
+      "examples": [
+        {
+          "en": "==What's the weather like== today?",
+          "es": "¿Cómo está el clima hoy?"
+        },
+        {
+          "en": "==It's== sunny and hot. / ==It's raining==."
+        },
+        {
+          "en": "It's 25 ==degrees==."
+        }
+      ],
+      "common_error": {
+        "wrong": "~~Is~~ cold. / ~~Makes~~ cold.",
+        "right": "==It's== cold. (siempre con *it*)"
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "QPdZ38r8lGU",
+          "title": "El clima en inglés: vocabulario",
+          "channel": "Inglés Paso a Paso con Lucie",
+          "duration": "17:07"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Weather: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/weather.htm"
+        }
+      ]
+    }
+  ]
+}

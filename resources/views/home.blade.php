@@ -27,6 +27,15 @@
     </a>
 
     <section class="stack">
+        <div class="section-h"><h2>Lo básico</h2><a class="muted" style="font-size:.88rem" href="{{ route('basics') }}">Ver todo</a></div>
+        <div class="chips basics-chips">
+            @foreach ($basics as $slug => $b)
+                <a class="chip" href="{{ route('basic', $slug) }}"><span aria-hidden="true">{{ $b['icon'] }}</span>{{ $b['title'] }}</a>
+            @endforeach
+        </div>
+    </section>
+
+    <section class="stack">
         <div class="section-h"><h2>Tus libros</h2><span class="muted" style="font-size:.88rem">{{ count($books) }} libros</span></div>
         <div class="books">
             @foreach ($books as $n => $b)

@@ -1,0 +1,146 @@
+{
+  "slug": "ciudad",
+  "order": 17,
+  "icon": "🏙️",
+  "title": "La ciudad",
+  "summary": "Lugares de la ciudad y cómo pedir direcciones.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Lugares",
+      "words": [
+        {
+          "en": "bank",
+          "es": "banco",
+          "img": "🏦"
+        },
+        {
+          "en": "hospital",
+          "es": "hospital",
+          "img": "🏥"
+        },
+        {
+          "en": "pharmacy / drugstore",
+          "es": "farmacia",
+          "img": "💊",
+          "dict": "pharmacy"
+        },
+        {
+          "en": "supermarket",
+          "es": "supermercado",
+          "img": "🛒"
+        },
+        {
+          "en": "market",
+          "es": "mercado",
+          "img": "🧺"
+        },
+        {
+          "en": "restaurant",
+          "es": "restaurante",
+          "img": "🍽️"
+        },
+        {
+          "en": "school",
+          "es": "escuela",
+          "img": "🏫"
+        },
+        {
+          "en": "church",
+          "es": "iglesia",
+          "img": "⛪"
+        },
+        {
+          "en": "park",
+          "es": "parque",
+          "img": "🌳"
+        },
+        {
+          "en": "museum",
+          "es": "museo",
+          "img": "🏛️"
+        },
+        {
+          "en": "movie theater",
+          "es": "cine",
+          "img": "🎬",
+          "dict": "movie-theater"
+        },
+        {
+          "en": "library",
+          "es": "biblioteca",
+          "img": "📚"
+        },
+        {
+          "en": "post office",
+          "es": "correos",
+          "img": "🏤",
+          "dict": "post-office"
+        },
+        {
+          "en": "gas station",
+          "es": "gasolinera",
+          "img": "⛽",
+          "dict": "gas-station"
+        },
+        {
+          "en": "bus stop",
+          "es": "parada de camión",
+          "img": "🚏",
+          "dict": "bus-stop"
+        },
+        {
+          "en": "airport",
+          "es": "aeropuerto",
+          "img": "✈️"
+        },
+        {
+          "en": "hotel",
+          "es": "hotel",
+          "img": "🏨"
+        },
+        {
+          "en": "gym",
+          "es": "gimnasio",
+          "img": "🏋️"
+        },
+        {
+          "en": "mall",
+          "es": "centro comercial",
+          "img": "🛍️"
+        },
+        {
+          "en": "police station",
+          "es": "estación de policía",
+          "img": "🚓",
+          "dict": "police-station"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Pedir direcciones",
+      "examples": [
+        {
+          "en": "Excuse me, ==where is== the bank?"
+        },
+        {
+          "en": "==How do I get to== the museum?"
+        },
+        {
+          "en": "Go ==straight==. Turn ==left / right==. It's ==next to / across from== the park."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Asking the way",
+          "url": "https://www.englisch-hilfen.de/en/words/asking_the_way_questions.htm"
+        }
+      ]
+    }
+  ]
+}

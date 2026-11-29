@@ -1,0 +1,343 @@
+{
+  "slug": "verbos",
+  "order": 20,
+  "icon": "🏃",
+  "title": "Verbos más usados",
+  "summary": "Los verbos irregulares que más se usan, en sus tres formas.",
+  "blocks": [
+    {
+      "type": "grammar",
+      "title": "Verbos irregulares más comunes",
+      "explain": "Las tres formas: **base** (presente), **pasado** y **participio** (para *have + V3* y la pasiva).",
+      "table": {
+        "columns": [
+          "Base",
+          "Pasado",
+          "Participio",
+          "Español"
+        ],
+        "rows": [
+          [
+            "==be==",
+            "was / were",
+            "been",
+            "ser / estar"
+          ],
+          [
+            "==have==",
+            "had",
+            "had",
+            "tener"
+          ],
+          [
+            "==do==",
+            "did",
+            "done",
+            "hacer"
+          ],
+          [
+            "==go==",
+            "went",
+            "gone",
+            "ir"
+          ],
+          [
+            "==get==",
+            "got",
+            "gotten",
+            "obtener, llegar"
+          ],
+          [
+            "==make==",
+            "made",
+            "made",
+            "hacer, fabricar"
+          ],
+          [
+            "==say==",
+            "said",
+            "said",
+            "decir"
+          ],
+          [
+            "==see==",
+            "saw",
+            "seen",
+            "ver"
+          ],
+          [
+            "==come==",
+            "came",
+            "come",
+            "venir"
+          ],
+          [
+            "==take==",
+            "took",
+            "taken",
+            "tomar, llevar"
+          ],
+          [
+            "==know==",
+            "knew",
+            "known",
+            "saber, conocer"
+          ],
+          [
+            "==think==",
+            "thought",
+            "thought",
+            "pensar"
+          ],
+          [
+            "==give==",
+            "gave",
+            "given",
+            "dar"
+          ],
+          [
+            "==find==",
+            "found",
+            "found",
+            "encontrar"
+          ],
+          [
+            "==tell==",
+            "told",
+            "told",
+            "decir, contar"
+          ],
+          [
+            "==eat==",
+            "ate",
+            "eaten",
+            "comer"
+          ],
+          [
+            "==drink==",
+            "drank",
+            "drunk",
+            "beber"
+          ],
+          [
+            "==write==",
+            "wrote",
+            "written",
+            "escribir"
+          ],
+          [
+            "==read==",
+            "read",
+            "read",
+            "leer (pasado suena “red”)"
+          ],
+          [
+            "==buy==",
+            "bought",
+            "bought",
+            "comprar"
+          ],
+          [
+            "==pay==",
+            "paid",
+            "paid",
+            "pagar"
+          ],
+          [
+            "==sleep==",
+            "slept",
+            "slept",
+            "dormir"
+          ],
+          [
+            "==speak==",
+            "spoke",
+            "spoken",
+            "hablar"
+          ],
+          [
+            "==begin==",
+            "began",
+            "begun",
+            "empezar"
+          ],
+          [
+            "==leave==",
+            "left",
+            "left",
+            "irse, dejar"
+          ],
+          [
+            "==feel==",
+            "felt",
+            "felt",
+            "sentir"
+          ],
+          [
+            "==put==",
+            "put",
+            "put",
+            "poner"
+          ],
+          [
+            "==bring==",
+            "brought",
+            "brought",
+            "traer"
+          ],
+          [
+            "==meet==",
+            "met",
+            "met",
+            "conocer, reunirse"
+          ],
+          [
+            "==sell==",
+            "sold",
+            "sold",
+            "vender"
+          ],
+          [
+            "==send==",
+            "sent",
+            "sent",
+            "enviar"
+          ],
+          [
+            "==lose==",
+            "lost",
+            "lost",
+            "perder"
+          ],
+          [
+            "==win==",
+            "won",
+            "won",
+            "ganar"
+          ],
+          [
+            "==run==",
+            "ran",
+            "run",
+            "correr"
+          ],
+          [
+            "==drive==",
+            "drove",
+            "driven",
+            "manejar"
+          ],
+          [
+            "==fly==",
+            "flew",
+            "flown",
+            "volar"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "vocabulary",
+      "title": "Verbos regulares muy usados",
+      "words": [
+        {
+          "en": "work → worked",
+          "es": "trabajar",
+          "img": "💼",
+          "dict": "work"
+        },
+        {
+          "en": "play → played",
+          "es": "jugar, tocar",
+          "img": "⚽",
+          "dict": "play"
+        },
+        {
+          "en": "watch → watched",
+          "es": "ver (TV)",
+          "img": "📺",
+          "dict": "watch"
+        },
+        {
+          "en": "study → studied",
+          "es": "estudiar",
+          "img": "📚",
+          "dict": "study"
+        },
+        {
+          "en": "live → lived",
+          "es": "vivir",
+          "img": "🏠",
+          "dict": "live"
+        },
+        {
+          "en": "like → liked",
+          "es": "gustar",
+          "img": "👍",
+          "dict": "like"
+        },
+        {
+          "en": "want → wanted",
+          "es": "querer",
+          "img": "🙏",
+          "dict": "want"
+        },
+        {
+          "en": "need → needed",
+          "es": "necesitar",
+          "img": "❗",
+          "dict": "need"
+        },
+        {
+          "en": "call → called",
+          "es": "llamar",
+          "img": "📞",
+          "dict": "call"
+        },
+        {
+          "en": "help → helped",
+          "es": "ayudar",
+          "img": "🤝",
+          "dict": "help"
+        },
+        {
+          "en": "cook → cooked",
+          "es": "cocinar",
+          "img": "🍳",
+          "dict": "cook"
+        },
+        {
+          "en": "travel → traveled",
+          "es": "viajar",
+          "img": "✈️",
+          "dict": "travel"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "n6ScysagzoE",
+          "title": "Regular and irregular verbs in simple past",
+          "channel": "LearnFree en Español",
+          "duration": "3:47"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Irregular verbs (most common)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm"
+        },
+        {
+          "title": "Irregular verbs (full list)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben1.htm"
+        }
+      ]
+    }
+  ]
+}

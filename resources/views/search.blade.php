@@ -15,7 +15,7 @@
             @endforeach
         </div>
         <div class="chips" aria-label="Filtrar por tipo">
-            @foreach (['' => 'Todo', 'Gramática' => 'Gramática', 'Vocabulario' => 'Vocabulario', 'Phrasal verb' => 'Phrasal verbs', 'Speaking' => 'Speaking', 'Quiz' => 'Quizzes'] as $v => $label)
+            @foreach (['' => 'Todo', 'Lo básico' => 'Lo básico', 'Gramática' => 'Gramática', 'Vocabulario' => 'Vocabulario', 'Phrasal verb' => 'Phrasal verbs', 'Speaking' => 'Speaking', 'Quiz' => 'Quizzes'] as $v => $label)
                 <button type="button" class="chip" :class="type === '{{ $v }}' && 'on'" :aria-pressed="(type === '{{ $v }}').toString()" @click="type = '{{ $v }}'">{{ $label }}</button>
             @endforeach
         </div>
@@ -42,7 +42,7 @@
                 <div class="res">
                     <template x-for="(r, idx) in results" :key="idx + r.href + r.text">
                         <a :href="r.href">
-                            <span class="where"><span class="dot" :style="`background:var(--b${r.book})`"></span><span x-text="`Libro ${r.book} · ${r.section}`"></span><span class="tag" x-text="r.type"></span></span>
+                            <span class="where"><span class="dot" :style="r.book ? `background:var(--b${r.book})` : 'background:var(--sun)'"></span><span x-text="r.book ? `Libro ${r.book} · ${r.section}` : 'Lo básico'"></span><span class="tag" x-text="r.type"></span></span>
                             <span x-html="hl(r.text)"></span>
                             <template x-if="r.extra"><span class="muted" style="font-size:.88rem" x-html="hl(r.extra)"></span></template>
                         </a>

@@ -1,0 +1,206 @@
+{
+  "slug": "cuerpo",
+  "order": 6,
+  "icon": "🧍",
+  "title": "El cuerpo",
+  "summary": "Las partes del cuerpo y de la cara, con dibujo.",
+  "blocks": [
+    {
+      "type": "diagram",
+      "title": "El cuerpo",
+      "svg": "cuerpo",
+      "caption": "Toca una etiqueta para escuchar la palabra."
+    },
+    {
+      "type": "diagram",
+      "title": "La cara",
+      "svg": "cara"
+    },
+    {
+      "type": "vocabulary",
+      "title": "Más partes del cuerpo",
+      "words": [
+        {
+          "en": "head",
+          "es": "cabeza",
+          "img": "🗣️"
+        },
+        {
+          "en": "hair",
+          "es": "pelo",
+          "img": "💇"
+        },
+        {
+          "en": "face",
+          "es": "cara",
+          "img": "🙂"
+        },
+        {
+          "en": "eye(s)",
+          "es": "ojo(s)",
+          "img": "👁️",
+          "dict": "eye"
+        },
+        {
+          "en": "ear(s)",
+          "es": "oreja(s)",
+          "img": "👂",
+          "dict": "ear"
+        },
+        {
+          "en": "nose",
+          "es": "nariz",
+          "img": "👃"
+        },
+        {
+          "en": "mouth",
+          "es": "boca",
+          "img": "👄"
+        },
+        {
+          "en": "tooth / teeth",
+          "es": "diente / dientes",
+          "img": "🦷",
+          "dict": "tooth"
+        },
+        {
+          "en": "tongue",
+          "es": "lengua",
+          "img": "👅"
+        },
+        {
+          "en": "neck",
+          "es": "cuello",
+          "img": "🧣"
+        },
+        {
+          "en": "shoulder",
+          "es": "hombro",
+          "img": "🤷"
+        },
+        {
+          "en": "arm",
+          "es": "brazo",
+          "img": "💪"
+        },
+        {
+          "en": "elbow",
+          "es": "codo",
+          "img": "💪"
+        },
+        {
+          "en": "hand",
+          "es": "mano",
+          "img": "✋"
+        },
+        {
+          "en": "finger",
+          "es": "dedo (de la mano)",
+          "img": "☝️"
+        },
+        {
+          "en": "back",
+          "es": "espalda",
+          "img": "🧍"
+        },
+        {
+          "en": "chest",
+          "es": "pecho",
+          "img": "🫁"
+        },
+        {
+          "en": "stomach",
+          "es": "estómago",
+          "img": "🫃"
+        },
+        {
+          "en": "leg",
+          "es": "pierna",
+          "img": "🦵"
+        },
+        {
+          "en": "knee",
+          "es": "rodilla",
+          "img": "🦵"
+        },
+        {
+          "en": "foot / feet",
+          "es": "pie / pies",
+          "img": "🦶",
+          "dict": "foot"
+        },
+        {
+          "en": "toe",
+          "es": "dedo del pie",
+          "img": "🦶"
+        },
+        {
+          "en": "heart",
+          "es": "corazón",
+          "img": "❤️"
+        },
+        {
+          "en": "brain",
+          "es": "cerebro",
+          "img": "🧠"
+        },
+        {
+          "en": "bone",
+          "es": "hueso",
+          "img": "🦴"
+        },
+        {
+          "en": "skin",
+          "es": "piel",
+          "img": "🖐️"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Plurales irregulares del cuerpo",
+      "table": {
+        "columns": [
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "foot",
+            "==feet=="
+          ],
+          [
+            "tooth",
+            "==teeth=="
+          ],
+          [
+            "(no tiene singular común)",
+            "==hair== (incontable: *my hair **is** long*)"
+          ]
+        ]
+      },
+      "common_error": {
+        "wrong": "My ~~foots~~ hurt. / My ~~hairs are~~ long.",
+        "right": "My ==feet== hurt. / My ==hair is== long."
+      }
+    },
+    {
+      "type": "speaking",
+      "title": "Frases útiles",
+      "items": [
+        "My ==head== hurts. / I have a ==headache==.",
+        "I broke my ==arm==.",
+        "Wash your ==hands==!"
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Parts of the body (Cambridge Dictionary)",
+          "url": "https://dictionary.cambridge.org/dictionary/english-spanish/body"
+        }
+      ]
+    }
+  ]
+}

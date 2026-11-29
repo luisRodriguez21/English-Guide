@@ -1,0 +1,294 @@
+{
+  "slug": "abecedario",
+  "order": 2,
+  "icon": "🔤",
+  "title": "El abecedario",
+  "summary": "Las 26 letras, cómo suenan y cómo deletrear.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Las letras",
+      "words": [
+        {
+          "en": "/ei/",
+          "es": "como en day",
+          "img": "A",
+          "say": "A",
+          "dict": false
+        },
+        {
+          "en": "/bi/",
+          "es": "como bee",
+          "img": "B",
+          "say": "B",
+          "dict": false
+        },
+        {
+          "en": "/si/",
+          "es": "como see",
+          "img": "C",
+          "say": "C",
+          "dict": false
+        },
+        {
+          "en": "/di/",
+          "es": " ",
+          "img": "D",
+          "say": "D",
+          "dict": false
+        },
+        {
+          "en": "/i/",
+          "es": "como me",
+          "img": "E",
+          "say": "E",
+          "dict": false
+        },
+        {
+          "en": "/ef/",
+          "es": " ",
+          "img": "F",
+          "say": "F",
+          "dict": false
+        },
+        {
+          "en": "/yi/",
+          "es": "como en jeans",
+          "img": "G",
+          "say": "G",
+          "dict": false
+        },
+        {
+          "en": "/eich/",
+          "es": " ",
+          "img": "H",
+          "say": "H",
+          "dict": false
+        },
+        {
+          "en": "/ai/",
+          "es": "como eye",
+          "img": "I",
+          "say": "I",
+          "dict": false
+        },
+        {
+          "en": "/yei/",
+          "es": "como jay",
+          "img": "J",
+          "say": "J",
+          "dict": false
+        },
+        {
+          "en": "/kei/",
+          "es": " ",
+          "img": "K",
+          "say": "K",
+          "dict": false
+        },
+        {
+          "en": "/el/",
+          "es": " ",
+          "img": "L",
+          "say": "L",
+          "dict": false
+        },
+        {
+          "en": "/em/",
+          "es": " ",
+          "img": "M",
+          "say": "M",
+          "dict": false
+        },
+        {
+          "en": "/en/",
+          "es": " ",
+          "img": "N",
+          "say": "N",
+          "dict": false
+        },
+        {
+          "en": "/ou/",
+          "es": "como oh",
+          "img": "O",
+          "say": "O",
+          "dict": false
+        },
+        {
+          "en": "/pi/",
+          "es": " ",
+          "img": "P",
+          "say": "P",
+          "dict": false
+        },
+        {
+          "en": "/kiu/",
+          "es": " ",
+          "img": "Q",
+          "say": "Q",
+          "dict": false
+        },
+        {
+          "en": "/ar/",
+          "es": "como are",
+          "img": "R",
+          "say": "R",
+          "dict": false
+        },
+        {
+          "en": "/es/",
+          "es": " ",
+          "img": "S",
+          "say": "S",
+          "dict": false
+        },
+        {
+          "en": "/ti/",
+          "es": "como tea",
+          "img": "T",
+          "say": "T",
+          "dict": false
+        },
+        {
+          "en": "/iu/",
+          "es": "como you",
+          "img": "U",
+          "say": "U",
+          "dict": false
+        },
+        {
+          "en": "/vi/",
+          "es": " ",
+          "img": "V",
+          "say": "V",
+          "dict": false
+        },
+        {
+          "en": "/dábel-iu/",
+          "es": "“doble u”",
+          "img": "W",
+          "say": "W",
+          "dict": false
+        },
+        {
+          "en": "/eks/",
+          "es": " ",
+          "img": "X",
+          "say": "X",
+          "dict": false
+        },
+        {
+          "en": "/uai/",
+          "es": "como why",
+          "img": "Y",
+          "say": "Y",
+          "dict": false
+        },
+        {
+          "en": "/zi / zed/",
+          "es": "EE. UU. / Reino Unido",
+          "img": "Z",
+          "say": "Z",
+          "dict": false
+        }
+      ],
+      "intro": "Toca una letra para escucharla. Abajo de cada una va cómo suena, escrito “a la española”.",
+      "dictionary": false,
+      "tiles": true,
+      "size": "big"
+    },
+    {
+      "type": "grammar",
+      "title": "Las que más se confunden",
+      "table": {
+        "columns": [
+          "Letra",
+          "Suena",
+          "No confundir con"
+        ],
+        "rows": [
+          [
+            "==A==",
+            "ei",
+            "la **E** (i)"
+          ],
+          [
+            "==E==",
+            "i",
+            "la **I** (ai)"
+          ],
+          [
+            "==I==",
+            "ai",
+            "la **E** (i)"
+          ],
+          [
+            "==G==",
+            "yi",
+            "la **J** (yei)"
+          ],
+          [
+            "==J==",
+            "yei",
+            "la **G** (yi)"
+          ],
+          [
+            "==H==",
+            "eich",
+            "—"
+          ],
+          [
+            "==Y==",
+            "uai",
+            "—"
+          ],
+          [
+            "==W==",
+            "dábel-iu",
+            "—"
+          ]
+        ]
+      },
+      "tip": "Para no fallar, aprende tu nombre y tu correo deletreados de memoria."
+    },
+    {
+      "type": "grammar",
+      "title": "Deletrear: frases útiles",
+      "examples": [
+        {
+          "en": "How do you ==spell== that?",
+          "es": "¿Cómo se escribe?"
+        },
+        {
+          "en": "Can you spell your last name, please?",
+          "es": "¿Me deletrea su apellido?"
+        },
+        {
+          "en": "It's ==double L==.",
+          "es": "Es con doble L (ll)."
+        },
+        {
+          "en": "My email is ana.lopez==@==gmail==dot==com.",
+          "es": "@ = **at**, . = **dot**, _ = **underscore**, - = **dash**"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "I2SaZnEjmZw",
+          "title": "Aprende el abecedario en inglés con un experto en pronunciación",
+          "channel": "Marcus Carter",
+          "duration": "14:14"
+        },
+        {
+          "youtube": "buRzyrkivEU",
+          "title": "The English alphabet and its pronunciation",
+          "channel": "HORSE CABALLITO",
+          "duration": "0:42"
+        }
+      ]
+    }
+  ]
+}

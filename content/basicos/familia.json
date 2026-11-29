@@ -1,0 +1,170 @@
+{
+  "slug": "familia",
+  "order": 11,
+  "icon": "👨‍👩‍👧",
+  "title": "La familia",
+  "summary": "Los miembros de la familia.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Familia",
+      "words": [
+        {
+          "en": "mother / mom",
+          "es": "madre / mamá",
+          "img": "👩",
+          "dict": "mother"
+        },
+        {
+          "en": "father / dad",
+          "es": "padre / papá",
+          "img": "👨",
+          "dict": "father"
+        },
+        {
+          "en": "parents",
+          "es": "papás",
+          "img": "👫",
+          "dict": "parent"
+        },
+        {
+          "en": "son",
+          "es": "hijo",
+          "img": "👦"
+        },
+        {
+          "en": "daughter",
+          "es": "hija",
+          "img": "👧"
+        },
+        {
+          "en": "brother",
+          "es": "hermano",
+          "img": "🧑"
+        },
+        {
+          "en": "sister",
+          "es": "hermana",
+          "img": "👩"
+        },
+        {
+          "en": "grandfather",
+          "es": "abuelo",
+          "img": "👴"
+        },
+        {
+          "en": "grandmother",
+          "es": "abuela",
+          "img": "👵"
+        },
+        {
+          "en": "grandson / granddaughter",
+          "es": "nieto / nieta",
+          "img": "🧒",
+          "dict": "grandson"
+        },
+        {
+          "en": "uncle",
+          "es": "tío",
+          "img": "🧔"
+        },
+        {
+          "en": "aunt",
+          "es": "tía",
+          "img": "👩‍🦱"
+        },
+        {
+          "en": "cousin",
+          "es": "primo/a",
+          "img": "🧑"
+        },
+        {
+          "en": "nephew",
+          "es": "sobrino",
+          "img": "👦"
+        },
+        {
+          "en": "niece",
+          "es": "sobrina",
+          "img": "👧"
+        },
+        {
+          "en": "husband",
+          "es": "esposo",
+          "img": "🤵"
+        },
+        {
+          "en": "wife",
+          "es": "esposa",
+          "img": "👰"
+        },
+        {
+          "en": "boyfriend / girlfriend",
+          "es": "novio / novia",
+          "img": "💑",
+          "dict": "boyfriend"
+        },
+        {
+          "en": "baby",
+          "es": "bebé",
+          "img": "👶"
+        },
+        {
+          "en": "twins",
+          "es": "gemelos",
+          "img": "👯",
+          "dict": "twin"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "grammar",
+      "title": "Ojo con estas",
+      "table": {
+        "columns": [
+          "Inglés",
+          "Español"
+        ],
+        "rows": [
+          [
+            "==parents==",
+            "papás (no *parientes*)"
+          ],
+          [
+            "==relatives==",
+            "parientes, familiares"
+          ],
+          [
+            "==siblings==",
+            "hermanos (en general)"
+          ],
+          [
+            "==in-laws==",
+            "familia política (suegros, cuñados)"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "videos",
+      "items": [
+        {
+          "youtube": "RPgrB2CVi3U",
+          "title": "Los miembros de la familia en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "13:42"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Family, relatives",
+          "url": "https://www.englisch-hilfen.de/en/words/family1.htm"
+        }
+      ]
+    }
+  ]
+}

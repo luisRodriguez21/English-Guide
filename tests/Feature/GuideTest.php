@@ -26,6 +26,15 @@ class GuideTest extends TestCase
         }
     }
 
+    public function test_basics_pages_load(): void
+    {
+        $this->get('/basicos')->assertOk()->assertSee('Lo básico');
+        foreach (array_keys(app(Content::class)->basics()) as $slug) {
+            $this->get(route('basic', $slug))->assertOk();
+        }
+        $this->get('/basicos/no-existe')->assertNotFound();
+    }
+
     public function test_every_quiz_loads_and_answers_are_valid(): void
     {
         foreach (app(Content::class)->quizzes() as $id => $quiz) {

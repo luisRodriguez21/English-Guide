@@ -1,0 +1,185 @@
+{
+  "slug": "saludos-frases",
+  "order": 19,
+  "icon": "👋",
+  "title": "Saludos y frases útiles",
+  "summary": "Lo mínimo para sobrevivir en una conversación.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Saludos y despedidas",
+      "words": [
+        {
+          "en": "Hello! / Hi!",
+          "es": "¡Hola!",
+          "img": "👋",
+          "dict": "hello"
+        },
+        {
+          "en": "Good morning",
+          "es": "Buenos días",
+          "img": "🌅",
+          "dict": false
+        },
+        {
+          "en": "Good afternoon",
+          "es": "Buenas tardes",
+          "img": "🌤️",
+          "dict": false
+        },
+        {
+          "en": "Good evening",
+          "es": "Buenas noches (al llegar)",
+          "img": "🌆",
+          "dict": false
+        },
+        {
+          "en": "Good night",
+          "es": "Buenas noches (al irte)",
+          "img": "🌙",
+          "dict": false
+        },
+        {
+          "en": "How are you?",
+          "es": "¿Cómo estás?",
+          "img": "🙂",
+          "dict": false
+        },
+        {
+          "en": "Nice to meet you",
+          "es": "Mucho gusto",
+          "img": "🤝",
+          "dict": false
+        },
+        {
+          "en": "See you later",
+          "es": "Nos vemos",
+          "img": "⏰",
+          "dict": false
+        },
+        {
+          "en": "Goodbye / Bye",
+          "es": "Adiós",
+          "img": "🚶",
+          "dict": "goodbye"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Frases de cortesía",
+      "words": [
+        {
+          "en": "Please",
+          "es": "Por favor",
+          "img": "🙏",
+          "dict": "please"
+        },
+        {
+          "en": "Thank you / Thanks",
+          "es": "Gracias",
+          "img": "💐",
+          "dict": "thank-you"
+        },
+        {
+          "en": "You're welcome",
+          "es": "De nada",
+          "img": "😊",
+          "dict": false
+        },
+        {
+          "en": "Excuse me",
+          "es": "Disculpe (para pedir algo)",
+          "img": "🙋",
+          "dict": "excuse-me"
+        },
+        {
+          "en": "Sorry",
+          "es": "Perdón (cuando te equivocas)",
+          "img": "😔",
+          "dict": "sorry"
+        },
+        {
+          "en": "No problem",
+          "es": "No hay problema",
+          "img": "👌",
+          "dict": false
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "En clase / cuando no entiendes",
+      "words": [
+        {
+          "en": "I don't understand.",
+          "es": "No entiendo.",
+          "img": "🤔",
+          "dict": false
+        },
+        {
+          "en": "Can you repeat that, please?",
+          "es": "¿Puede repetir, por favor?",
+          "img": "🔁",
+          "dict": false
+        },
+        {
+          "en": "Can you speak more slowly?",
+          "es": "¿Puede hablar más despacio?",
+          "img": "🐢",
+          "dict": false
+        },
+        {
+          "en": "How do you say … in English?",
+          "es": "¿Cómo se dice … en inglés?",
+          "img": "💬",
+          "dict": false
+        },
+        {
+          "en": "What does … mean?",
+          "es": "¿Qué significa …?",
+          "img": "📖",
+          "dict": false
+        },
+        {
+          "en": "How do you spell it?",
+          "es": "¿Cómo se escribe?",
+          "img": "🔤",
+          "dict": false
+        },
+        {
+          "en": "I have a question.",
+          "es": "Tengo una pregunta.",
+          "img": "✋",
+          "dict": false
+        },
+        {
+          "en": "Can I go to the bathroom?",
+          "es": "¿Puedo ir al baño?",
+          "img": "🚻",
+          "dict": false
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "Phrases – Meeting people",
+          "url": "https://www.englisch-hilfen.de/en/words/meeting.htm"
+        },
+        {
+          "title": "Classroom English",
+          "url": "https://www.englisch-hilfen.de/en/words/anweisungen.htm"
+        },
+        {
+          "title": "Phrases – Conversation",
+          "url": "https://www.englisch-hilfen.de/en/words/conversation.htm"
+        }
+      ]
+    }
+  ]
+}

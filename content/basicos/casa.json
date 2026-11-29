@@ -1,0 +1,163 @@
+{
+  "slug": "casa",
+  "order": 16,
+  "icon": "🏠",
+  "title": "La casa",
+  "summary": "Cuartos, muebles y objetos de la casa.",
+  "blocks": [
+    {
+      "type": "vocabulary",
+      "title": "Cuartos",
+      "words": [
+        {
+          "en": "living room",
+          "es": "sala",
+          "img": "🛋️",
+          "dict": "living-room"
+        },
+        {
+          "en": "kitchen",
+          "es": "cocina",
+          "img": "🍳"
+        },
+        {
+          "en": "bedroom",
+          "es": "recámara",
+          "img": "🛏️"
+        },
+        {
+          "en": "bathroom",
+          "es": "baño",
+          "img": "🛁"
+        },
+        {
+          "en": "dining room",
+          "es": "comedor",
+          "img": "🍽️",
+          "dict": "dining-room"
+        },
+        {
+          "en": "garage",
+          "es": "cochera",
+          "img": "🚗"
+        },
+        {
+          "en": "yard",
+          "es": "patio",
+          "img": "🌿"
+        },
+        {
+          "en": "stairs",
+          "es": "escaleras",
+          "img": "🪜",
+          "dict": "stair"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "vocabulary",
+      "title": "Muebles y objetos",
+      "words": [
+        {
+          "en": "bed",
+          "es": "cama",
+          "img": "🛏️"
+        },
+        {
+          "en": "sofa / couch",
+          "es": "sillón",
+          "img": "🛋️",
+          "dict": "sofa"
+        },
+        {
+          "en": "table",
+          "es": "mesa",
+          "img": "🪑"
+        },
+        {
+          "en": "chair",
+          "es": "silla",
+          "img": "🪑"
+        },
+        {
+          "en": "door",
+          "es": "puerta",
+          "img": "🚪"
+        },
+        {
+          "en": "window",
+          "es": "ventana",
+          "img": "🪟"
+        },
+        {
+          "en": "lamp",
+          "es": "lámpara",
+          "img": "💡"
+        },
+        {
+          "en": "mirror",
+          "es": "espejo",
+          "img": "🪞"
+        },
+        {
+          "en": "refrigerator / fridge",
+          "es": "refrigerador",
+          "img": "🧊",
+          "dict": "fridge"
+        },
+        {
+          "en": "stove",
+          "es": "estufa",
+          "img": "🔥"
+        },
+        {
+          "en": "microwave",
+          "es": "microondas",
+          "img": "📦"
+        },
+        {
+          "en": "washing machine",
+          "es": "lavadora",
+          "img": "🧺",
+          "dict": "washing-machine"
+        },
+        {
+          "en": "toilet",
+          "es": "escusado",
+          "img": "🚽"
+        },
+        {
+          "en": "shower",
+          "es": "regadera",
+          "img": "🚿"
+        },
+        {
+          "en": "TV",
+          "es": "tele",
+          "img": "📺",
+          "dict": "tv"
+        },
+        {
+          "en": "closet",
+          "es": "clóset",
+          "img": "🚪"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "title": "House, flat, apartment",
+          "url": "https://www.englisch-hilfen.de/en/words/house.htm"
+        },
+        {
+          "title": "Kitchen: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/kitchen.htm"
+        }
+      ]
+    }
+  ]
+}
