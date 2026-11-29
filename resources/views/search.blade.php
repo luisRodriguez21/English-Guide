@@ -1,11 +1,11 @@
 @extends('layouts.app', ['tab' => 'search', 'title' => 'Buscar'])
 
 @section('content')
-<div class="wrap" x-data="search(@js($index), @js($synonyms), @js($q))">
+<div class="wrap" x-data="search(@js($index), @js($synonyms), @js($q), @js($fromUrl))">
     <h1>Buscar</h1>
     <form class="search" role="search" action="{{ route('search') }}" @submit.prevent="$refs.q.blur()">
         @include('partials.icon', ['name' => 'search', 'size' => 22])
-        <input x-ref="q" name="q" type="search" x-model="q" value="{{ $q }}" placeholder="Tema, palabra o expresión, en inglés o español" aria-label="Buscar en los 3 libros" autocomplete="off"
+        <input x-ref="q" name="q" type="search" x-model="q" @search="q = $event.target.value" value="{{ $q }}" placeholder="Tema, palabra o expresión, en inglés o español" aria-label="Buscar en los 3 libros" autocomplete="off"
                x-init="if (matchMedia('(min-width:960px)').matches) $el.focus()">
     </form>
     <div class="stack" style="gap:8px">
@@ -22,7 +22,7 @@
     </div>
 
     <div aria-live="polite">
-        <template x-if="!q.trim()">
+        <template x-if="idle">
             <div class="empty">
                 <b style="color:var(--ink)">Busca en los 3 libros a la vez</b>
                 <span>Escribe en inglés o en español. Prueba con:</span>
@@ -33,9 +33,12 @@
                 </div>
             </div>
         </template>
-        <template x-if="q.trim() && results.length">
+        <template x-if="!idle && results.length">
             <div>
-                <p class="muted" style="margin-bottom:10px" x-text="(results.length === 60 ? 'Más de 60' : results.length) + (results.length === 1 ? ' resultado' : ' resultados')"></p>
+                <div class="section-h" style="margin-bottom:10px">
+                    <p class="muted" x-text="browsing ? `${results.length} temas` : (results.length === 60 ? 'Más de 60 resultados' : results.length + (results.length === 1 ? ' resultado' : ' resultados'))"></p>
+                    <button type="button" class="chip" @click="clear()">Limpiar</button>
+                </div>
                 <div class="res">
                     <template x-for="(r, idx) in results" :key="idx + r.href + r.text">
                         <a :href="r.href">
@@ -47,8 +50,12 @@
                 </div>
             </div>
         </template>
-        <template x-if="q.trim() && !results.length">
-            <div class="empty"><b style="color:var(--ink)" x-text="`No encontramos “${q}”`"></b><span>Prueba con otra palabra o quita los filtros de libro y tipo.</span></div>
+        <template x-if="!idle && !results.length">
+            <div class="empty">
+                <b style="color:var(--ink)" x-text="q.trim() ? `No encontramos “${q}”` : 'No hay temas con estos filtros'"></b>
+                <span>Prueba con otra palabra o quita los filtros de libro y tipo.</span>
+                <button type="button" class="btn ghost" @click="clear()">Empezar de nuevo</button>
+            </div>
         </template>
     </div>
 </div>

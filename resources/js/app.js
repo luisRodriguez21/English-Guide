@@ -92,8 +92,9 @@ Alpine.store('progress', {
 });
 
 /* ---------- buscador bilingüe ---------- */
-Alpine.data('search', (index, synonyms, initial) => ({
-    q: initial || store.get('q', ''),
+Alpine.data('search', (index, synonyms, initial, fromUrl) => ({
+    // Si la URL trae ?q= se respeta (aunque venga vacío); si no, se recupera la última búsqueda.
+    q: fromUrl ? initial : store.get('q', ''),
     book: '',
     type: '',
     items: index.map((r) => ({ ...r, k: norm(r.text + ' ' + (r.extra || '')) })),
@@ -115,14 +116,26 @@ Alpine.data('search', (index, synonyms, initial) => ({
         }
         return [...s.split(/\s+/).filter(Boolean).map((t) => [t, this.syn[t] ? norm(this.syn[t]) : null]), ...extra.map((t) => [t, null])];
     },
+    get browsing() {
+        return !this.q.trim() && (this.book || this.type);
+    },
+    get idle() {
+        return !this.q.trim() && !this.book && !this.type;
+    },
     get results() {
         const toks = this.tokens();
-        if (!toks.length) return [];
+        if (!toks.length && !this.browsing) return [];
         return this.items
             .filter((r) => (!this.book || String(r.book) === this.book) && (!this.type || r.type === this.type))
             .filter((r) => toks.every(([t, en]) => r.k.includes(t) || (en && r.k.includes(en))))
-            .sort((a, b) => (b.type === 'Quiz') - (a.type === 'Quiz') || (b.type === 'Phrasal verb') - (a.type === 'Phrasal verb') || b.book - a.book)
-            .slice(0, 60);
+            .sort((a, b) => (this.browsing ? 0 : (b.type === 'Quiz') - (a.type === 'Quiz') || (b.type === 'Phrasal verb') - (a.type === 'Phrasal verb') || b.book - a.book))
+            .slice(0, this.browsing ? 1000 : 60);
+    },
+    clear() {
+        this.q = '';
+        this.book = '';
+        this.type = '';
+        this.$refs.q.focus();
     },
     hl(text) {
         text = String(text ?? '');

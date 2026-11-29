@@ -53,6 +53,7 @@ class GuideController extends Controller
     {
         return view('search', [
             'q' => (string) $request->query('q', ''),
+            'fromUrl' => $request->has('q'),
             'index' => $this->content->searchIndex(),
             'synonyms' => $this->content->synonyms(),
         ]);
