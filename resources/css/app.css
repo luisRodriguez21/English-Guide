@@ -345,3 +345,27 @@ a.checkpoint{ text-decoration:none }
 .diagram{ align-items:stretch; padding:8px 4px }
 .diagram svg{ margin:0 auto }
 .diagram .en{ font-size:19px } .diagram .es{ font-size:14px }
+
+/* ---------- inicio: libros compactos y consulta rápida ---------- */
+.quick-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:12px }
+.quick-card{ display:flex; flex-direction:column; gap:4px; padding:16px; border-radius:var(--r); background:var(--surface); border:1px solid var(--line); color:var(--ink); text-decoration:none }
+.quick-card:hover{ border-color:var(--accent) }
+.quick-card .icons{ font-size:1.4rem; letter-spacing:.15em }
+.quick-card b{ font-family:var(--display); font-size:1.15rem }
+.quick-card .muted{ font-size:.85rem }
+@media (max-width:600px){
+  .books.compact{ grid-template-columns:1fr; gap:10px }
+  .books.compact .book{ display:grid; grid-template-columns:auto 1fr; grid-template-areas:"num title" "num bar" "num count"; column-gap:14px; row-gap:4px; padding:12px 14px 12px 18px; align-items:center }
+  .books.compact .big{ grid-area:num; font-size:2.2rem }
+  .books.compact b{ grid-area:title }
+  .books.compact .book > .muted:not(:last-child){ display:none }
+  .books.compact .bar{ grid-area:bar }
+  .books.compact .book > .muted:last-child{ grid-area:count }
+}
+/* practicar: pestañas por libro */
+.practice-tabs .chip .dot{ width:8px; height:8px }
+.practice-tabs .chip .count{ font-size:.75rem; opacity:.7; font-weight:600 }
+.practice-tabs .chips{ display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); overflow:visible }
+.practice-tabs .chip{ justify-content:center; min-height:44px; padding:0 8px }
+.quiz-row{ min-height:56px; padding:10px 14px }
+.quiz-row .sid{ flex:none; min-width:44px; height:36px; padding:0 6px; border-radius:10px; display:grid; place-items:center; font-family:var(--display); font-weight:800; background:color-mix(in srgb, var(--bc) 18%, transparent); color:var(--bc) }

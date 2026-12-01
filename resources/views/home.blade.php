@@ -26,20 +26,9 @@
         @include('partials.icon', ['name' => 'chev', 'size' => 20])
     </a>
 
-    @foreach (['vocabulario' => 'Lo básico', 'gramatica' => 'Gramática rápida'] as $group => $label)
-        <section class="stack">
-            <div class="section-h"><h2>{{ $label }}</h2><a class="muted" style="font-size:.88rem" href="{{ route('basics') }}#{{ $group }}">Ver todo</a></div>
-            <div class="chips basics-chips">
-                @foreach (collect($basics)->where('group', $group) as $slug => $b)
-                    <a class="chip" href="{{ route('basic', $slug) }}"><span aria-hidden="true">{{ $b['icon'] }}</span>{{ $b['title'] }}</a>
-                @endforeach
-            </div>
-        </section>
-    @endforeach
-
     <section class="stack">
         <div class="section-h"><h2>Tus libros</h2><span class="muted" style="font-size:.88rem">{{ count($books) }} libros</span></div>
-        <div class="books">
+        <div class="books compact">
             @foreach ($books as $n => $b)
                 <a class="book" href="{{ route('book', $n) }}" style="--bc:var(--b{{ $n }})">
                     <span class="spine"></span>
@@ -48,6 +37,20 @@
                     <span class="muted" style="font-size:.88rem">{{ $b['summary'] }}</span>
                     <span class="bar"><i :style="`width:${Math.max(2, $store.progress.countFor({{ $n }}) / {{ $b['sectionCount'] }} * 100)}%`" style="width:2%"></i></span>
                     <span class="muted" style="font-size:.8rem"><span x-text="$store.progress.countFor({{ $n }})">0</span> de {{ $b['sectionCount'] }} secciones vistas</span>
+                </a>
+            @endforeach
+        </div>
+    </section>
+
+    <section class="stack">
+        <div class="section-h"><h2>Consulta rápida</h2><a class="muted" style="font-size:.88rem" href="{{ route('basics') }}">Ver todo</a></div>
+        <div class="quick-grid">
+            @foreach (['vocabulario' => ['Lo básico', 'Números, abecedario, colores, el cuerpo…'], 'gramatica' => ['Gramática rápida', 'Cada tiempo y tema en pocas líneas']] as $group => [$label, $desc])
+                @php $items = collect($basics)->where('group', $group); @endphp
+                <a class="quick-card" href="{{ route('basics') }}#{{ $group }}">
+                    <span class="icons" aria-hidden="true">{{ $items->take(5)->pluck('icon')->implode(' ') }}</span>
+                    <b>{{ $label }}</b>
+                    <span class="muted">{{ $desc }} · {{ $items->count() }} temas</span>
                 </a>
             @endforeach
         </div>
