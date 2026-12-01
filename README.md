@@ -46,3 +46,20 @@ Ver [`content/README.md`](content/README.md) para el formato. Para agregar una s
 - `resources/css/app.css`: tokens de diseño de `diseno/decisiones-diseno.md`.
 
 El tema sigue al sistema; el botón de luna/sol fija claro u oscuro. Si eliges el mismo tema que el sistema, vuelve a seguirlo.
+
+## Publicar en Vercel
+
+Vercel no trae PHP, así que el sitio corre en un **contenedor** (`Dockerfile` con FrankenPHP), como en la
+[guía oficial de Vercel para Laravel](https://vercel.com/kb/guide/laravel-php-with-docker). El contenedor compila el CSS/JS
+con Vite, instala Composer y deja listas las cachés de rutas y vistas.
+
+1. En Vercel: **Add New → Project** e importa este repositorio de GitHub (sin cambiar el preset; `vercel.json` ya lo configura).
+2. Agrega la variable de entorno `APP_KEY` (genera una con `php artisan key:generate --show`).
+3. Deploy. Cada `git push` a `main` vuelve a publicar.
+
+Para probar el contenedor en tu compu:
+
+```bash
+docker build -t english-guide .
+docker run --rm -p 8090:80 -e APP_KEY="$(php artisan key:generate --show)" english-guide
+```
