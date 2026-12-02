@@ -5,7 +5,7 @@
     <div class="stack">
         <p class="eyebrow" style="color:var(--accent)">Para todos los niveles</p>
         <h1>Lo básico</h1>
-        <p class="muted">Lo que más se usa y se consulta en inglés, en un solo lugar. Toca una palabra para escucharla.</p>
+        <p class="muted">Lo que más se usa y se consulta en inglés, en un solo lugar. Dentro de cada tema, toca una palabra para escucharla.</p>
     </div>
     @foreach (['vocabulario' => ['Vocabulario', 'Palabras de todos los días, con dibujo y pronunciación.'], 'gramatica' => ['Gramática rápida', 'Cada tema en pocas líneas: qué es, cómo se forma y ejemplos.']] as $group => [$label, $desc])
         @php $items = collect($basics)->where('group', $group); @endphp

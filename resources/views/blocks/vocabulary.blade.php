@@ -20,7 +20,7 @@
                 </div>
             @endforeach
         </div>
-        <p class="muted" style="font-size:.85rem" x-show="$store.speech.ok">🔊 Toca una tarjeta para escucharla{{ $linkDict ? ' · 📖 abre el diccionario Cambridge' : '' }}.</p>
+        <p class="muted" style="font-size:.85rem" x-show="$store.speech.ok">🔊 Toca una tarjeta para escucharla{{ $linkDict ? ' · 📖 abre el diccionario Cambridge' : '' }}.<span x-show="$store.speech.ios"> En iPhone, quita el modo silencio 🔕 para oírla.</span></p>
     @else
         <div class="words">
             @foreach ($block['words'] as $w)

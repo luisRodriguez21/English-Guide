@@ -50,6 +50,7 @@
             @yield('content')
         </main>
     </div>
+    <div class="toast" role="status" x-show="$store.speech.hint" x-cloak x-transition.opacity @click="$store.speech.hint = null"><span x-text="$store.speech.hint"></span></div>
     <nav class="tabbar" aria-label="Principal">
         @include('partials.nav', ['active' => $tab ?? null, 'rail' => false])
     </nav>

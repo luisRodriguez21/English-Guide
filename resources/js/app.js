@@ -72,23 +72,54 @@ darkQuery.addEventListener('change', (e) => {
 /* ---------- pronunciación con la voz del dispositivo (Web Speech API, sin audios propios) ---------- */
 Alpine.store('speech', {
     ok: 'speechSynthesis' in window,
+    ios: /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1),
     speaking: null,
     voice: null,
+    hint: null, // aviso cuando no suena (modo silencio en iPhone, navegador sin voces…)
+    _u: null,
+    _timer: null,
     pickVoice() {
         const voices = window.speechSynthesis.getVoices().filter((v) => /^en[-_]/i.test(v.lang));
         this.voice = voices.find((v) => /en[-_]US/i.test(v.lang) && /samantha|google|natural/i.test(v.name)) || voices.find((v) => /en[-_]US/i.test(v.lang)) || voices[0] || null;
     },
+    clean(text) {
+        // "foot / feet" → "foot, feet"; "(pinky)" se lee; "…" y símbolos se quitan.
+        return String(text).replace(/\s*\/\s*/g, ', ').replace(/[…=*~]/g, '').replace(/\s+/g, ' ').trim();
+    },
     say(text) {
-        if (!this.ok || !text) return;
+        if (!text) return;
+        if (!this.ok) return this.warn('Tu navegador no puede leer en voz alta. Prueba con Chrome o Safari.');
+        const synth = window.speechSynthesis;
         if (!this.voice) this.pickVoice();
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(text);
+        if (synth.speaking || synth.pending) synth.cancel();
+        if (synth.paused) synth.resume();
+        const u = new SpeechSynthesisUtterance(this.clean(text));
         u.lang = this.voice?.lang || 'en-US';
         if (this.voice) u.voice = this.voice;
         u.rate = 0.85;
-        u.onend = u.onerror = () => (this.speaking = null);
+        let started = false;
+        const id = (this._n = (this._n || 0) + 1);
+        const mine = () => id === this._n; // ignora eventos de una frase anterior que se canceló
+        u.onstart = () => { started = true; this.hint = null; };
+        u.onend = () => { if (mine()) this.speaking = null; };
+        u.onerror = (e) => {
+            if (!mine()) return;
+            this.speaking = null;
+            if (e.error !== 'interrupted' && e.error !== 'canceled') this.warn();
+        };
+        this._u = u; // evita que el navegador descarte la frase antes de leerla
         this.speaking = text;
-        window.speechSynthesis.speak(u);
+        synth.speak(u);
+        clearTimeout(this._timer);
+        this._timer = setTimeout(() => { if (!started && mine()) { this.speaking = null; this.warn(); } }, 2500);
+    },
+    warn(msg) {
+        const noVoices = this.ok && window.speechSynthesis.getVoices().length === 0;
+        this.hint = msg || (noVoices
+            ? 'Tu navegador no tiene voces instaladas (pasa en Brave con protección estricta). Prueba en Chrome o Safari.'
+            : 'No se escuchó. En iPhone quita el modo silencio 🔕 y sube el volumen; en compu revisa el sonido.');
+        clearTimeout(this._hintTimer);
+        this._hintTimer = setTimeout(() => (this.hint = null), 7000);
     },
 });
 if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = () => Alpine.store('speech').pickVoice();
