@@ -6,7 +6,7 @@
     $jumps = collect($basic['blocks'])->pluck('type')->unique()->filter(fn ($t) => isset($jumpLabels[$t]))->map(fn ($t) => [$t, $jumpLabels[$t]])->values();
 @endphp
 <div class="wrap">
-    <div class="sec-hero">
+    <div class="sec-hero test">
         <nav class="crumbs" aria-label="Ruta"><a href="{{ route('basics') }}">Lo básico</a><span>›</span><span>{{ $basic['title'] }}</span></nav>
         <div class="row" style="gap:14px;align-items:center">
             <span class="basic-icon" aria-hidden="true">{{ $basic['icon'] }}</span>
