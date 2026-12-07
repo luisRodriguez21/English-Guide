@@ -49,6 +49,24 @@
       }
     },
     {
+      "type": "animation",
+      "title": "De activa a pasiva",
+      "steps": [
+        {
+          "text": "Someone stole my phone.",
+          "note": "Activa."
+        },
+        {
+          "text": "==My phone== …",
+          "note": "El objeto pasa al inicio."
+        },
+        {
+          "text": "My phone ==was stolen==.",
+          "note": "**be** en pasado + **V3**. No importa quién."
+        }
+      ]
+    },
+    {
       "type": "videos",
       "items": [
         {

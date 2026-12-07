@@ -33,6 +33,32 @@
       }
     },
     {
+      "type": "animation",
+      "title": "Cómo se arma el present continuous",
+      "steps": [
+        {
+          "text": "I ==am== …",
+          "note": "**am / is / are** según el sujeto."
+        },
+        {
+          "text": "I am ==working==.",
+          "note": "+ verbo con **-ing**."
+        },
+        {
+          "text": "She ==is watching== TV.",
+          "note": "*she* → **is**."
+        },
+        {
+          "text": "==Are== they ==playing== soccer?",
+          "note": "Pregunta: *be* al inicio."
+        },
+        {
+          "text": "It ==isn't raining== now.",
+          "note": "Negativo: + **not**."
+        }
+      ]
+    },
+    {
       "type": "videos",
       "items": [
         {

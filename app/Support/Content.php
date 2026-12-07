@@ -252,6 +252,95 @@ class Content
         return collect($decks)->sortBy(fn ($d) => sprintf('%d-%s-%03d', $d['book'], $d['kind'], (int) preg_replace('/\D/', '', $d['label'])))->values()->all();
     }
 
+    /* ---------------- práctica: escucha, pronunciación y dictado ---------------- */
+
+    /**
+     * Mazos de palabras para "Quiz de escucha" y "Pronunciación": cada tema de Lo básico (vocabulario)
+     * y cada sección de los libros. Cada tarjeta: en (lo que se ve), say (lo que se oye), es, img.
+     */
+    public function wordDecks(): array
+    {
+        if (isset($this->cache['wordDecks'])) {
+            return $this->cache['wordDecks'];
+        }
+        $decks = [];
+        $card = function (array $w) {
+            $en = Inline::plain($w['en']);
+            $say = $w['say'] ?? trim(preg_replace('/\s*\(.*?\)|\s*→.*$/u', '', $en));
+
+            return ['en' => $en, 'say' => $say, 'es' => $w['es'], 'img' => $w['img'] ?? null];
+        };
+        foreach ($this->basics() as $slug => $b) {
+            if (($b['group'] ?? '') !== 'vocabulario') {
+                continue;
+            }
+            $cards = [];
+            foreach ($b['blocks'] as $block) {
+                foreach ($block['type'] === 'vocabulary' ? $block['words'] : [] as $w) {
+                    $cards[] = $card($w);
+                }
+            }
+            if (count($cards) >= 4) {
+                $decks[] = ['id' => 'b-'.$slug, 'group' => 'Lo básico', 'label' => $b['icon'].' '.$b['title'], 'cards' => $cards];
+            }
+        }
+        foreach ($this->richSections() as $r) {
+            $cards = [];
+            foreach ($r['data']['blocks'] as $block) {
+                foreach ($block['type'] === 'vocabulary' ? $block['words'] : [] as $w) {
+                    $cards[] = $card($w);
+                }
+                foreach ($block['type'] === 'phrasal_verbs' ? $block['items'] : [] as $p) {
+                    $cards[] = ['en' => $p['verb'], 'say' => $p['verb'], 'es' => $p['es'], 'img' => null];
+                }
+            }
+            if (count($cards) >= 4) {
+                $decks[] = ['id' => $r['book'].'-'.strtolower($r['section']), 'group' => 'Libro '.$r['book'], 'label' => $r['section'].' · '.$r['data']['title'], 'cards' => $cards];
+            }
+        }
+
+        return $this->cache['wordDecks'] = $decks;
+    }
+
+    /** Frases cortas para el dictado, tomadas de los ejemplos y diálogos de cada sección. */
+    public function dictationSentences(): array
+    {
+        if (isset($this->cache['dictation'])) {
+            return $this->cache['dictation'];
+        }
+        $out = [];
+        $add = function (string $en, ?string $es, int $book, string $section) use (&$out) {
+            $text = trim(preg_replace('/\s+/', ' ', Inline::plain($en)));
+            $words = str_word_count(preg_replace("/[^A-Za-z' ]/", ' ', $text));
+            if ($words < 3 || $words > 12 || preg_match('/___|…|\.\.\.|\/|\(|=|—|\d{3,}|\b\w+-\w+-\w+|\b[A-Z]-[A-Z]\b/u', $text) || preg_match('/~~/', $en)) {
+                return;
+            }
+            $out[] = ['text' => $text, 'es' => $es ? Inline::plain($es) : null, 'book' => $book, 'where' => "Libro $book · $section", 'href' => self::sectionUrl($book, $section)];
+        };
+        foreach ($this->richSections() as $r) {
+            foreach ($r['data']['blocks'] as $block) {
+                foreach ($block['examples'] ?? [] as $ex) {
+                    $add($ex['en'], $ex['es'] ?? null, $r['book'], $r['section']);
+                }
+                foreach ($block['dialog'] ?? [] as $line) {
+                    $add($line['en'], $line['es'] ?? null, $r['book'], $r['section']);
+                }
+            }
+        }
+        // Sin repetidas
+        $seen = [];
+        $out = array_values(array_filter($out, function ($s) use (&$seen) {
+            $k = strtolower($s['text']);
+            if (isset($seen[$k])) {
+                return false;
+            }
+
+            return $seen[$k] = true;
+        }));
+
+        return $this->cache['dictation'] = $out;
+    }
+
     /* ---------------- buscador ---------------- */
 
     /** Índice plano para el buscador del navegador. Se genera desde el JSON en cada despliegue. */

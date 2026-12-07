@@ -8,18 +8,66 @@
       "title": "Actividades de fin de semana y vacaciones (en pasado)",
       "dictionary": false,
       "words": [
-        { "en": "visited my family", "es": "visité a mi familia", "img": "👨‍👩‍👧" },
-        { "en": "watched a movie", "es": "vi una película", "img": "🎬" },
-        { "en": "played video games", "es": "jugué videojuegos", "img": "🎮" },
-        { "en": "cleaned the house", "es": "limpié la casa", "img": "🧹" },
-        { "en": "went to the beach", "es": "fui a la playa", "img": "🏖️" },
-        { "en": "had a barbecue", "es": "hice una carne asada", "img": "🍖" },
-        { "en": "took photos", "es": "tomé fotos", "img": "📸" },
-        { "en": "slept late", "es": "dormí hasta tarde", "img": "😴" },
-        { "en": "bought souvenirs", "es": "compré recuerdos", "img": "🛍️" },
-        { "en": "swam in the ocean", "es": "nadé en el mar", "img": "🌊" },
-        { "en": "ate tacos", "es": "comí tacos", "img": "🌮" },
-        { "en": "stayed home", "es": "me quedé en casa", "img": "🏠" }
+        {
+          "en": "visited my family",
+          "es": "visité a mi familia",
+          "img": "👨‍👩‍👧"
+        },
+        {
+          "en": "watched a movie",
+          "es": "vi una película",
+          "img": "🎬"
+        },
+        {
+          "en": "played video games",
+          "es": "jugué videojuegos",
+          "img": "🎮"
+        },
+        {
+          "en": "cleaned the house",
+          "es": "limpié la casa",
+          "img": "🧹"
+        },
+        {
+          "en": "went to the beach",
+          "es": "fui a la playa",
+          "img": "🏖️"
+        },
+        {
+          "en": "had a barbecue",
+          "es": "hice una carne asada",
+          "img": "🍖"
+        },
+        {
+          "en": "took photos",
+          "es": "tomé fotos",
+          "img": "📸"
+        },
+        {
+          "en": "slept late",
+          "es": "dormí hasta tarde",
+          "img": "😴"
+        },
+        {
+          "en": "bought souvenirs",
+          "es": "compré recuerdos",
+          "img": "🛍️"
+        },
+        {
+          "en": "swam in the ocean",
+          "es": "nadé en el mar",
+          "img": "🌊"
+        },
+        {
+          "en": "ate tacos",
+          "es": "comí tacos",
+          "img": "🌮"
+        },
+        {
+          "en": "stayed home",
+          "es": "me quedé en casa",
+          "img": "🏠"
+        }
       ]
     },
     {
@@ -27,18 +75,65 @@
       "title": "Pasado simple: verbos regulares",
       "explain": "Para cosas que **empezaron y terminaron** en el pasado (*yesterday, last weekend, in 2020*). Los verbos regulares agregan **-ed** y es **igual para todas las personas**.",
       "table": {
-        "columns": ["Regla", "Ejemplo"],
+        "columns": [
+          "Regla",
+          "Ejemplo"
+        ],
         "rows": [
-          ["+ ed", "work → ==worked==, play → ==played=="],
-          ["termina en e: + d", "live → ==lived==, dance → ==danced=="],
-          ["consonante + y → ied", "study → ==studied==, cry → ==cried=="],
-          ["consonante-vocal-consonante: se dobla", "stop → ==stopped==, plan → ==planned=="]
+          [
+            "+ ed",
+            "work → ==worked==, play → ==played=="
+          ],
+          [
+            "termina en e: + d",
+            "live → ==lived==, dance → ==danced=="
+          ],
+          [
+            "consonante + y → ied",
+            "study → ==studied==, cry → ==cried=="
+          ],
+          [
+            "consonante-vocal-consonante: se dobla",
+            "stop → ==stopped==, plan → ==planned=="
+          ]
         ]
       },
       "tip": "La **-ed** suena de 3 formas: /t/ en *worked, watched*; /d/ en *played, cleaned*; /id/ solo después de t o d: *visited, needed*.",
       "examples": [
-        { "en": "Last weekend I ==cleaned== the house and ==watched== a movie.", "es": "El fin de semana pasado limpié la casa y vi una película." },
-        { "en": "We ==visited== Oaxaca ==in 2024==.", "es": "Visitamos Oaxaca en 2024." }
+        {
+          "en": "Last weekend I ==cleaned== the house and ==watched== a movie.",
+          "es": "El fin de semana pasado limpié la casa y vi una película."
+        },
+        {
+          "en": "We ==visited== Oaxaca ==in 2024==.",
+          "es": "Visitamos Oaxaca en 2024."
+        }
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Past simple: del afirmativo a la pregunta",
+      "steps": [
+        {
+          "text": "I ==visited== my grandma yesterday.",
+          "note": "Regular: **-ed**."
+        },
+        {
+          "text": "We ==went== to the beach.",
+          "note": "Irregular: *go* → **went**."
+        },
+        {
+          "text": "==Did== you ==go== to the beach?",
+          "note": "Pregunta: **did** + verbo en base."
+        },
+        {
+          "text": "Did you ~~went~~ ==go==?",
+          "note": "Con *did* nunca va el pasado: ya está en *did*."
+        },
+        {
+          "text": "I ==didn't go==. It rained.",
+          "note": "Negativo: **didn't** + base."
+        }
       ]
     },
     {
@@ -46,58 +141,157 @@
       "title": "Verbos irregulares más comunes",
       "explain": "No siguen la regla del -ed; hay que memorizarlos. Estos son los que más vas a usar:",
       "table": {
-        "columns": ["Base", "Pasado", "Base", "Pasado"],
+        "columns": [
+          "Base",
+          "Pasado",
+          "Base",
+          "Pasado"
+        ],
         "rows": [
-          ["go", "==went==", "eat", "==ate=="],
-          ["have", "==had==", "drink", "==drank=="],
-          ["do", "==did==", "see", "==saw=="],
-          ["get", "==got==", "buy", "==bought=="],
-          ["make", "==made==", "take", "==took=="],
-          ["come", "==came==", "sleep", "==slept=="],
-          ["swim", "==swam==", "write", "==wrote=="]
+          [
+            "go",
+            "==went==",
+            "eat",
+            "==ate=="
+          ],
+          [
+            "have",
+            "==had==",
+            "drink",
+            "==drank=="
+          ],
+          [
+            "do",
+            "==did==",
+            "see",
+            "==saw=="
+          ],
+          [
+            "get",
+            "==got==",
+            "buy",
+            "==bought=="
+          ],
+          [
+            "make",
+            "==made==",
+            "take",
+            "==took=="
+          ],
+          [
+            "come",
+            "==came==",
+            "sleep",
+            "==slept=="
+          ],
+          [
+            "swim",
+            "==swam==",
+            "write",
+            "==wrote=="
+          ]
         ]
       },
       "examples": [
-        { "en": "In 2022, Messi ==won== the World Cup with Argentina.", "es": "En 2022, Messi ganó el Mundial con Argentina. (win → won)" }
+        {
+          "en": "In 2022, Messi ==won== the World Cup with Argentina.",
+          "es": "En 2022, Messi ganó el Mundial con Argentina. (win → won)"
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "Preguntas y negativos: did / didn't",
       "explain": "Igual que con *do/does*, pero en pasado: **did** para preguntar y **didn't** para negar, para **todas** las personas. Con *did* el verbo vuelve a su forma **base**.",
-      "formula": ["Did + sujeto + verbo base? → ==Did you go== out? Yes, I ==did==. / No, I ==didn't==.", "sujeto + didn't + verbo base → She ==didn't call== me."],
-      "examples": [
-        { "en": "==Did== you ==have== a good weekend? Yes, I ==did==!", "es": "¿Tuviste buen fin de semana? ¡Sí!" },
-        { "en": "We ==didn't go== to the beach. It ==rained==.", "es": "No fuimos a la playa. Llovió." }
+      "formula": [
+        "Did + sujeto + verbo base? → ==Did you go== out? Yes, I ==did==. / No, I ==didn't==.",
+        "sujeto + didn't + verbo base → She ==didn't call== me."
       ],
-      "common_error": { "wrong": "Did you ~~went~~? / I didn't ~~saw~~ it.", "right": "Did you ==go==? / I didn't ==see== it." }
+      "examples": [
+        {
+          "en": "==Did== you ==have== a good weekend? Yes, I ==did==!",
+          "es": "¿Tuviste buen fin de semana? ¡Sí!"
+        },
+        {
+          "en": "We ==didn't go== to the beach. It ==rained==.",
+          "es": "No fuimos a la playa. Llovió."
+        }
+      ],
+      "common_error": {
+        "wrong": "Did you ~~went~~? / I didn't ~~saw~~ it.",
+        "right": "Did you ==go==? / I didn't ==see== it."
+      }
     },
     {
       "type": "videos",
       "items": [
-        { "youtube": "3jWLMZrTzyQ", "title": "Simple past tense: regular and irregular verbs", "channel": "Ingles Fácil - ALEMA", "duration": "18:55" },
-        { "youtube": "17QRP6qGAWI", "title": "Pronunciación de verbos regulares en pasado: las 3 claves", "channel": "Anoder Aprende Inglés", "duration": "4:28" }
+        {
+          "youtube": "3jWLMZrTzyQ",
+          "title": "Simple past tense: regular and irregular verbs",
+          "channel": "Ingles Fácil - ALEMA",
+          "duration": "18:55"
+        },
+        {
+          "youtube": "17QRP6qGAWI",
+          "title": "Pronunciación de verbos regulares en pasado: las 3 claves",
+          "channel": "Anoder Aprende Inglés",
+          "duration": "4:28"
+        }
       ]
     },
-    { "type": "quiz", "quiz": "1-9a" },
+    {
+      "type": "quiz",
+      "quiz": "1-9a"
+    },
     {
       "type": "speaking",
       "title": "¿Qué hiciste el fin de semana?",
       "dialog": [
-        { "who": "A", "en": "==Did you have== a good weekend?", "es": "¿Tuviste buen fin de semana?" },
-        { "who": "B", "en": "Yes, ==I did==! I ==went== to Puerto Vallarta with my friends.", "es": "¡Sí! Fui a Puerto Vallarta con mis amigos." },
-        { "who": "A", "en": "Cool! ==Did you swim== in the ocean?", "es": "¡Qué bien! ¿Nadaste en el mar?" },
-        { "who": "B", "en": "Yes, and we ==ate== a lot of seafood. But I ==didn't buy== any souvenirs.", "es": "Sí, y comimos muchos mariscos. Pero no compré recuerdos." }
+        {
+          "who": "A",
+          "en": "==Did you have== a good weekend?",
+          "es": "¿Tuviste buen fin de semana?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, ==I did==! I ==went== to Puerto Vallarta with my friends.",
+          "es": "¡Sí! Fui a Puerto Vallarta con mis amigos."
+        },
+        {
+          "who": "A",
+          "en": "Cool! ==Did you swim== in the ocean?",
+          "es": "¡Qué bien! ¿Nadaste en el mar?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, and we ==ate== a lot of seafood. But I ==didn't buy== any souvenirs.",
+          "es": "Sí, y comimos muchos mariscos. Pero no compré recuerdos."
+        }
       ],
-      "items": ["Last weekend I ==…== and ==…==.", "I didn't ==…== because ==…==."]
+      "items": [
+        "Last weekend I ==…== and ==…==.",
+        "I didn't ==…== because ==…==."
+      ]
     },
     {
       "type": "links",
       "items": [
-        { "title": "Simple past: resumen", "url": "https://www.englisch-hilfen.de/en/grammar/sim_past.htm" },
-        { "title": "Irregular verbs (most common)", "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm" },
-        { "title": "Questions in the simple past", "url": "https://www.englisch-hilfen.de/en/grammar/frage5.htm" },
-        { "title": "Past simple (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple" }
+        {
+          "title": "Simple past: resumen",
+          "url": "https://www.englisch-hilfen.de/en/grammar/sim_past.htm"
+        },
+        {
+          "title": "Irregular verbs (most common)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm"
+        },
+        {
+          "title": "Questions in the simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/frage5.htm"
+        },
+        {
+          "title": "Past simple (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple"
+        }
       ]
     }
   ]

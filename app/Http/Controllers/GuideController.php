@@ -63,6 +63,41 @@ class GuideController extends Controller
         ]);
     }
 
+    public function offline()
+    {
+        return view('offline');
+    }
+
+    /** Todas las páginas que se guardan con "Descargar todo para usar sin internet". */
+    public function offlineUrls()
+    {
+        $urls = [route('home', [], false), route('basics', [], false), route('practice', [], false), route('review', [], false), route('search', [], false), route('resources', [], false)];
+        foreach ($this->content->books() as $n => $book) {
+            $urls[] = route('book', $n, false);
+            if ($this->content->checkpoint($n)) {
+                $urls[] = route('checkpoint', $n, false);
+            }
+            foreach ($book['lessons'] as $lesson) {
+                foreach ($lesson['sections'] as $s) {
+                    $urls[] = route('section', ['book' => $n, 'section' => strtolower($s['id'])], false);
+                }
+            }
+        }
+        foreach (array_keys($this->content->basics()) as $slug) {
+            $urls[] = route('basic', $slug, false);
+        }
+        foreach (array_keys($this->content->quizzes()) as $id) {
+            $urls[] = route('quiz', $id, false);
+        }
+        foreach (['practice.errors', 'practice.dictation', 'practice.listening', 'practice.speaking'] as $name) {
+            if (\Illuminate\Support\Facades\Route::has($name)) {
+                $urls[] = route($name, [], false);
+            }
+        }
+
+        return response()->json(array_values(array_unique($urls)));
+    }
+
     public function resources()
     {
         return view('resources');
@@ -91,6 +126,26 @@ class GuideController extends Controller
         }
 
         return view('practice', ['quizzes' => $this->content->quizzes(), 'soon' => $soon]);
+    }
+
+    public function practiceErrors()
+    {
+        return view('practice.errors');
+    }
+
+    public function practiceDictation()
+    {
+        return view('practice.dictation', ['sentences' => $this->content->dictationSentences(), 'books' => $this->content->books()]);
+    }
+
+    public function practiceListening()
+    {
+        return view('practice.listening', ['decks' => $this->content->wordDecks()]);
+    }
+
+    public function practiceSpeaking()
+    {
+        return view('practice.speaking', ['decks' => $this->content->wordDecks()]);
     }
 
     public function quiz(string $quiz)

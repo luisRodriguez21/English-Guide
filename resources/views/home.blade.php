@@ -26,6 +26,17 @@
         @include('partials.icon', ['name' => 'chev', 'size' => 20])
     </a>
 
+    <div class="install-card" x-show="$store.app.showInstall" x-cloak>
+        <img src="/icons/icon-192.png" alt="" width="52" height="52">
+        <div class="t">
+            <b>Instala English Guide</b>
+            <span class="muted" x-show="$store.app.canPrompt">Tenla como app en tu celular, con su ícono y sin internet.</span>
+            <span class="muted" x-show="!$store.app.canPrompt && $store.app.ios">En Safari toca <b>Compartir</b> <span aria-hidden="true">⬆️</span> y luego <b>“Agregar a inicio”</b>.</span>
+        </div>
+        <button type="button" class="btn" x-show="$store.app.canPrompt" @click="$store.app.install()">Instalar</button>
+        <button type="button" class="close" @click="$store.app.dismiss()" aria-label="Ocultar">✕</button>
+    </div>
+
     <section class="stack">
         <div class="section-h"><h2>Tus libros</h2><span class="muted" style="font-size:.88rem">{{ count($books) }} libros</span></div>
         <div class="books compact">

@@ -2,7 +2,7 @@
 
 @section('content')
 @php
-    $jumpLabels = ['vocabulary' => 'Vocabulario', 'grammar' => 'Reglas', 'diagram' => 'Dibujo', 'videos' => 'Video', 'speaking' => 'Frases', 'related' => 'En los libros', 'links' => 'Más práctica'];
+    $jumpLabels = ['vocabulary' => 'Vocabulario', 'grammar' => 'Reglas', 'animation' => 'Paso a paso', 'diagram' => 'Dibujo', 'videos' => 'Video', 'speaking' => 'Frases', 'related' => 'En los libros', 'links' => 'Más práctica'];
     $jumps = collect($basic['blocks'])->pluck('type')->unique()->filter(fn ($t) => isset($jumpLabels[$t]))->map(fn ($t) => [$t, $jumpLabels[$t]])->values();
 @endphp
 <div class="wrap">
@@ -25,6 +25,16 @@
         @includeIf('blocks.'.$block['type'], ['block' => $block, 'anchor' => $anchor, 'quizzes' => []])
     @endforeach
 
+    @php $deckId = 'b-'.$basic['slug']; $deckIds = collect(app(\App\Support\Content::class)->wordDecks())->pluck('id')->all(); @endphp
+    @if (in_array($deckId, $deckIds))
+        <section class="block">
+            <div class="block-h"><span class="k">Practica estas palabras</span></div>
+            <div class="modes">
+                <a class="mode" href="{{ route('practice.listening', ['mazo' => $deckId]) }}"><span class="pic" aria-hidden="true">🎧</span><b>Escucha</b><span class="muted">Oye y elige</span></a>
+                <a class="mode" href="{{ route('practice.speaking', ['mazo' => $deckId]) }}"><span class="pic" aria-hidden="true">🎤</span><b>Pronunciación</b><span class="muted">Dila en voz alta</span></a>
+            </div>
+        </section>
+    @endif
     <div class="grid2">
         @if ($prev)
             <a class="list-link" href="{{ route('basic', $prev['slug']) }}"><span class="t"><span class="muted" style="font-size:.82rem">Anterior</span><b>{{ $prev['icon'] }} {{ $prev['title'] }}</b></span></a>

@@ -86,7 +86,7 @@ Alpine.store('speech', {
         // "foot / feet" → "foot, feet"; "(pinky)" se lee; "…" y símbolos se quitan.
         return String(text).replace(/\s*\/\s*/g, ', ').replace(/[…=*~]/g, '').replace(/\s+/g, ' ').trim();
     },
-    say(text) {
+    say(text, rate = 0.85) {
         if (!text) return;
         if (!this.ok) return this.warn('Tu navegador no puede leer en voz alta. Prueba con Chrome o Safari.');
         const synth = window.speechSynthesis;
@@ -96,7 +96,7 @@ Alpine.store('speech', {
         const u = new SpeechSynthesisUtterance(this.clean(text));
         u.lang = this.voice?.lang || 'en-US';
         if (this.voice) u.voice = this.voice;
-        u.rate = 0.85;
+        u.rate = rate;
         let started = false;
         const id = (this._n = (this._n || 0) + 1);
         const mine = () => id === this._n; // ignora eventos de una frase anterior que se canceló
@@ -285,14 +285,21 @@ Alpine.data('quiz', (quiz) => ({
     finish(ok) {
         this.answered = true;
         this.ok = ok;
+        // De dónde viene la pregunta (en "Repasar mis errores" cada una trae su quiz original).
+        const src = this.q.src || { quiz: this.quiz.id, where: this.quiz.where };
+        const key = (e) => e.quiz === src.quiz && e.q === this.q.plain;
         if (ok) {
             this.right++;
+            if (this.quiz.review) store.set('errors', store.get('errors', []).filter((e) => !key(e)));
             return;
         }
-        const miss = { q: this.q.plain, ans: this.correctText, why: this.q.why, where: this.quiz.where, quiz: this.quiz.id };
+        const miss = { q: this.q.plain, ans: this.correctText, why: this.q.why, where: src.where, quiz: src.quiz, item: { ...this.q, src } };
         this.misses.push(miss);
-        const errors = store.get('errors', []).filter((e) => !(e.quiz === miss.quiz && e.q === miss.q));
-        store.set('errors', [{ ...miss, at: Date.now() }, ...errors].slice(0, 40));
+        const errors = store.get('errors', []).filter((e) => !key(e));
+        store.set('errors', [{ ...miss, at: Date.now() }, ...errors].slice(0, 60));
+    },
+    remaining() {
+        return store.get('errors', []).filter((e) => e.item).length;
     },
     next() {
         if (this.i + 1 >= this.total) {
@@ -318,6 +325,12 @@ Alpine.data('quiz', (quiz) => ({
         return 'Vas por buen camino. Vuelve a leer la explicación y repite.';
     },
 }));
+
+/* ---------- repasar mis errores: un quiz con las preguntas que fallaste ---------- */
+window.errorQuiz = () => {
+    const items = store.get('errors', []).filter((e) => e.item).map((e) => e.item);
+    return { id: 'errores', title: 'Repasar mis errores', where: 'Tus errores', review: true, questions: shuffle(items).slice(0, 10) };
+};
 
 /* ---------- tarjetas: "Otra vez" la manda al final, "Me la sé" la saca de la ronda ---------- */
 Alpine.data('flashcards', (decks) => ({
@@ -364,6 +377,234 @@ Alpine.data('mistakes', () => ({
         this.list = [];
     },
 }));
+
+/* ---------- práctica: dictado, escucha y pronunciación ---------- */
+const CONTRACTIONS = { "i'm": 'i am', "you're": 'you are', "he's": 'he is', "she's": 'she is', "it's": 'it is', "we're": 'we are', "they're": 'they are', "i've": 'i have', "you've": 'you have', "we've": 'we have', "they've": 'they have', "i'll": 'i will', "you'll": 'you will', "she'll": 'she will', "he'll": 'he will', "we'll": 'we will', "they'll": 'they will', "i'd": 'i would', "don't": 'do not', "doesn't": 'does not', "didn't": 'did not', "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "weren't": 'were not', "can't": 'can not', "cannot": 'can not', "won't": 'will not', "haven't": 'have not', "hasn't": 'has not', "shouldn't": 'should not', "couldn't": 'could not', "wouldn't": 'would not', "what's": 'what is', "where's": 'where is', "that's": 'that is', "there's": 'there is', "let's": 'let us' };
+// Palabras normalizadas: minúsculas, sin acentos ni signos, contracciones abiertas.
+const words = (t) => norm(t).replace(/[’`]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(Boolean).flatMap((w) => (CONTRACTIONS[w] || w).split(' '));
+const lev = (a, b) => {
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+};
+const similar = (a, b) => (a || b ? 1 - lev(a, b) / Math.max(a.length, b.length) : 1);
+
+// Compara la frase escrita con la correcta palabra por palabra (LCS) y marca qué faltó.
+const diffWords = (target, typed) => {
+    const t = words(target), u = words(typed);
+    const L = Array.from({ length: t.length + 1 }, () => new Array(u.length + 1).fill(0));
+    for (let i = t.length - 1; i >= 0; i--) for (let j = u.length - 1; j >= 0; j--) L[i][j] = t[i] === u[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    const marks = [];
+    let i = 0, j = 0;
+    while (i < t.length) {
+        if (j < u.length && t[i] === u[j]) { marks.push({ w: t[i], ok: true }); i++; j++; }
+        else if (j < u.length && L[i][j + 1] >= L[i + 1][j]) j++;
+        else { marks.push({ w: t[i], ok: false }); i++; }
+    }
+    return { marks, score: t.length ? L[0][0] / Math.max(t.length, u.length) : 0 };
+};
+
+const pick = (deckId, decks) => decks.find((d) => d.id === deckId) || decks[0];
+const fromUrl = (key) => new URLSearchParams(location.search).get(key);
+
+Alpine.data('dictation', (sentences, books) => ({
+    book: String(fromUrl('libro') || store.get('dictation-book', Alpine.store('progress').last?.n || 1)),
+    round: [],
+    i: 0,
+    typed: '',
+    result: null, // { verdict, marks, score }
+    right: 0,
+    done: false,
+    init() {
+        this.newRound();
+        this.$watch('book', (v) => { store.set('dictation-book', v); this.newRound(); });
+    },
+    newRound() {
+        this.round = shuffle(sentences.filter((s) => String(s.book) === this.book)).slice(0, 8);
+        Object.assign(this, { i: 0, typed: '', result: null, right: 0, done: false });
+        this.$nextTick(() => this.$refs.input?.focus({ preventScroll: true }));
+    },
+    get s() { return this.round[this.i]; },
+    play(slow) { Alpine.store('speech').say(this.s.text, slow ? 0.6 : 0.85); },
+    check() {
+        if (!this.typed.trim() || this.result) return;
+        const { marks, score } = diffWords(this.s.text, this.typed);
+        const verdict = score === 1 ? 'perfect' : score >= 0.7 ? 'almost' : 'again';
+        if (verdict === 'perfect') this.right++;
+        this.result = { verdict, marks, score };
+    },
+    next() {
+        if (this.i + 1 >= this.round.length) { this.done = true; return; }
+        this.i++;
+        Object.assign(this, { typed: '', result: null });
+        this.$nextTick(() => { this.$refs.input?.focus({ preventScroll: true }); this.play(); });
+    },
+}));
+
+Alpine.data('listening', (decks) => ({
+    decks,
+    deck: fromUrl('mazo') || store.get('listening-deck', decks[0]?.id),
+    round: [],
+    i: 0,
+    options: [],
+    picked: null,
+    right: 0,
+    done: false,
+    init() {
+        this.newRound();
+        this.$watch('deck', (v) => { store.set('listening-deck', v); this.newRound(); });
+    },
+    get current() { return pick(this.deck, this.decks); },
+    get card() { return this.round[this.i]; },
+    newRound() {
+        this.round = shuffle(this.current.cards).slice(0, 10);
+        Object.assign(this, { i: 0, right: 0, done: false });
+        this.prepare();
+    },
+    prepare() {
+        this.picked = null;
+        const others = shuffle(this.current.cards.filter((c) => c.en !== this.card.en)).slice(0, 3);
+        this.options = shuffle([this.card, ...others]);
+    },
+    play(slow) { Alpine.store('speech').say(this.card.say, slow ? 0.6 : 0.85); },
+    choose(o) {
+        if (this.picked) return;
+        this.picked = o;
+        if (o.en === this.card.en) this.right++;
+    },
+    next() {
+        if (this.i + 1 >= this.round.length) { this.done = true; return; }
+        this.i++;
+        this.prepare();
+        this.$nextTick(() => this.play());
+    },
+}));
+
+Alpine.data('speaking', (decks) => ({
+    decks,
+    deck: fromUrl('mazo') || store.get('speaking-deck', decks[0]?.id),
+    supported: !!(window.SpeechRecognition || window.webkitSpeechRecognition),
+    i: 0,
+    order: [],
+    listening: false,
+    result: null, // { verdict: perfect|almost|again|silent, heard }
+    streak: 0,
+    rec: null,
+    init() {
+        this.newRound();
+        this.$watch('deck', (v) => { store.set('speaking-deck', v); this.newRound(); });
+    },
+    get current() { return pick(this.deck, this.decks); },
+    get card() { return this.current.cards[this.order[this.i]]; },
+    newRound() {
+        this.order = shuffle(this.current.cards.map((_, k) => k));
+        Object.assign(this, { i: 0, result: null, streak: 0 });
+    },
+    next() {
+        this.i = (this.i + 1) % this.order.length;
+        this.result = null;
+    },
+    listen() { Alpine.store('speech').say(this.card.say); },
+    start() {
+        if (!this.supported || this.listening) return;
+        const R = window.SpeechRecognition || window.webkitSpeechRecognition;
+        const rec = new R();
+        rec.lang = 'en-US';
+        rec.interimResults = false;
+        rec.maxAlternatives = 5;
+        this.rec = rec;
+        this.result = null;
+        this.listening = true;
+        let got = false;
+        rec.onresult = (e) => {
+            got = true;
+            const alts = [...e.results[0]].map((a) => a.transcript);
+            this.grade(alts);
+        };
+        rec.onerror = (e) => {
+            if (e.error === 'not-allowed' || e.error === 'service-not-allowed') Alpine.store('speech').warn('Permite el micrófono para practicar. En el celular: Ajustes del navegador → Micrófono.');
+        };
+        rec.onend = () => {
+            this.listening = false;
+            if (!got && !this.result) this.result = { verdict: 'silent', heard: '' };
+        };
+        try { rec.start(); } catch (e) { this.listening = false; }
+    },
+    stop() { this.rec?.stop(); },
+    grade(alts) {
+        const target = words(this.card.say).join(' ');
+        const accept = [target];
+        if (this.card.img && /^[0-9,]+(st|nd|rd|th)?$/i.test(this.card.img)) accept.push(words(this.card.img).join(' ').replace(/,/g, ''));
+        let best = { score: 0, heard: alts[0] || '' };
+        for (const a of alts) {
+            const h = words(a).join(' ').replace(/,/g, '');
+            for (const t of accept) {
+                const sc = h === t || (` ${h} `).includes(` ${t} `) ? 1 : similar(h, t);
+                if (sc > best.score) best = { score: sc, heard: a };
+            }
+        }
+        const verdict = best.score === 1 ? 'perfect' : best.score >= 0.7 ? 'almost' : 'again';
+        this.streak = verdict === 'perfect' ? this.streak + 1 : 0;
+        this.result = { verdict, heard: best.heard };
+    },
+}));
+
+/* ---------- app instalable (PWA) y uso sin internet ---------- */
+let installEvent = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    installEvent = e;
+    Alpine.store('app').canPrompt = true;
+});
+Alpine.store('app', {
+    canPrompt: false,
+    standalone: window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true,
+    dismissed: store.get('install-dismissed', false),
+    online: navigator.onLine,
+    caching: null, // { done, total }
+    cachedAll: store.get('cached-all', null),
+    get ios() {
+        return Alpine.store('speech').ios;
+    },
+    get showInstall() {
+        return !this.standalone && !this.dismissed && (this.canPrompt || this.ios);
+    },
+    async install() {
+        if (!installEvent) return;
+        installEvent.prompt();
+        const { outcome } = await installEvent.userChoice;
+        installEvent = null;
+        this.canPrompt = false;
+        if (outcome === 'accepted') this.dismiss();
+    },
+    dismiss() {
+        this.dismissed = true;
+        store.set('install-dismissed', true);
+    },
+    async cacheAll() {
+        const reg = await navigator.serviceWorker?.ready;
+        if (!reg?.active) return Alpine.store('speech').warn('Tu navegador no permite guardar la app sin internet.');
+        const urls = await (await fetch('/offline-urls.json')).json();
+        this.caching = { done: 0, total: urls.length };
+        reg.active.postMessage({ type: 'cache-all', urls });
+    },
+});
+window.addEventListener('online', () => (Alpine.store('app').online = true));
+window.addEventListener('offline', () => (Alpine.store('app').online = false));
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+    navigator.serviceWorker.addEventListener('message', (e) => {
+        if (e.data?.type !== 'cache-progress') return;
+        const app = Alpine.store('app');
+        app.caching = { done: e.data.done, total: e.data.total };
+        if (e.data.done >= e.data.total) {
+            app.cachedAll = new Date().toISOString().slice(0, 10);
+            store.set('cached-all', app.cachedAll);
+            setTimeout(() => (app.caching = null), 1500);
+        }
+    });
+}
 
 window.Alpine = Alpine;
 Alpine.store('prefs').apply();

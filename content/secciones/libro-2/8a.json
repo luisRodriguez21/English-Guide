@@ -83,6 +83,32 @@
       }
     },
     {
+      "type": "animation",
+      "title": "De activa a pasiva",
+      "steps": [
+        {
+          "text": "Leonardo painted the Mona Lisa.",
+          "note": "Activa: importa **quién** lo hizo."
+        },
+        {
+          "text": "==The Mona Lisa== …",
+          "note": "Lo que recibe la acción pasa al **inicio**."
+        },
+        {
+          "text": "The Mona Lisa ==was painted== …",
+          "note": "Agregamos **be** (en el tiempo original) + **V3**."
+        },
+        {
+          "text": "The Mona Lisa was painted ==by Leonardo==.",
+          "note": "Si importa quién, va con **by**."
+        },
+        {
+          "text": "Spanish ==is spoken== in 21 countries.",
+          "note": "Si no importa quién, se omite."
+        }
+      ]
+    },
+    {
       "type": "grammar",
       "title": "Pasiva en presente sin by",
       "explain": "Cuando **no importa quién** lo hace (o es la gente en general): **is / are + participio**.",

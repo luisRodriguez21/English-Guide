@@ -3,7 +3,18 @@
 @section('content')
 @php $byBook = collect($quizzes)->groupBy('book')->sortKeys(); @endphp
 <div class="wrap" x-data="{ book: String(egStore.get('practice-book', $store.progress.last?.n || {{ $byBook->keys()->first() }})) }" x-init="$watch('book', v => egStore.set('practice-book', v))">
-    <div class="stack"><h1>Practicar</h1><p class="muted">Un quiz por tema. Cada respuesta te dice al momento si está bien y por qué.</p></div>
+    <div class="stack"><h1>Practicar</h1><p class="muted">Quizzes por tema y práctica de oído, escritura y pronunciación.</p></div>
+    <div class="modes">
+        <a class="mode" href="{{ route('practice.errors') }}">
+            <span class="pic" aria-hidden="true">🎯</span><b>Repasar mis errores</b>
+            <span class="muted">Solo lo que has fallado</span>
+            <span class="badge" x-show="egStore.get('errors', []).filter(e => e.item).length" x-text="egStore.get('errors', []).filter(e => e.item).length + ' por repasar'"></span>
+        </a>
+        <a class="mode" href="{{ route('practice.dictation') }}"><span class="pic" aria-hidden="true">✍️</span><b>Dictado</b><span class="muted">Escucha y escribe</span></a>
+        <a class="mode" href="{{ route('practice.listening') }}"><span class="pic" aria-hidden="true">🎧</span><b>Escucha</b><span class="muted">Oye y elige la palabra</span></a>
+        <a class="mode" href="{{ route('practice.speaking') }}"><span class="pic" aria-hidden="true">🎤</span><b>Pronunciación</b><span class="muted">Dila y te digo si quedó</span></a>
+    </div>
+    <h2 style="margin-top:6px">Quizzes por tema</h2>
     <div class="jump practice-tabs"><div class="chips" role="tablist" aria-label="Elegir libro">
         @foreach ($byBook as $bookN => $group)
             <button type="button" role="tab" class="chip" :class="book === '{{ $bookN }}' && 'on'" :aria-selected="(book === '{{ $bookN }}').toString()" @click="book = '{{ $bookN }}'; window.scrollTo({ top: 0 })">

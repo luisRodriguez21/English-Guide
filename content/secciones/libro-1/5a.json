@@ -7,18 +7,68 @@
       "type": "vocabulary",
       "title": "La familia",
       "words": [
-        { "en": "mother (mom)", "dict": "mother", "es": "madre (mamá)", "img": "👩" },
-        { "en": "father (dad)", "dict": "father", "es": "padre (papá)", "img": "👨" },
-        { "en": "parents", "es": "papás (padre y madre)", "img": "👫" },
-        { "en": "sister", "es": "hermana", "img": "👧" },
-        { "en": "brother", "es": "hermano", "img": "👦" },
-        { "en": "son", "es": "hijo", "img": "🧒" },
-        { "en": "daughter", "es": "hija", "img": "👧" },
-        { "en": "husband", "es": "esposo", "img": "🤵" },
-        { "en": "wife", "es": "esposa", "img": "👰" },
-        { "en": "grandmother", "es": "abuela", "img": "👵" },
-        { "en": "grandfather", "es": "abuelo", "img": "👴" },
-        { "en": "cousin", "es": "primo/a", "img": "🧑" }
+        {
+          "en": "mother (mom)",
+          "dict": "mother",
+          "es": "madre (mamá)",
+          "img": "👩"
+        },
+        {
+          "en": "father (dad)",
+          "dict": "father",
+          "es": "padre (papá)",
+          "img": "👨"
+        },
+        {
+          "en": "parents",
+          "es": "papás (padre y madre)",
+          "img": "👫"
+        },
+        {
+          "en": "sister",
+          "es": "hermana",
+          "img": "👧"
+        },
+        {
+          "en": "brother",
+          "es": "hermano",
+          "img": "👦"
+        },
+        {
+          "en": "son",
+          "es": "hijo",
+          "img": "🧒"
+        },
+        {
+          "en": "daughter",
+          "es": "hija",
+          "img": "👧"
+        },
+        {
+          "en": "husband",
+          "es": "esposo",
+          "img": "🤵"
+        },
+        {
+          "en": "wife",
+          "es": "esposa",
+          "img": "👰"
+        },
+        {
+          "en": "grandmother",
+          "es": "abuela",
+          "img": "👵"
+        },
+        {
+          "en": "grandfather",
+          "es": "abuelo",
+          "img": "👴"
+        },
+        {
+          "en": "cousin",
+          "es": "primo/a",
+          "img": "🧑"
+        }
       ]
     },
     {
@@ -26,16 +76,56 @@
       "title": "Actividades diarias",
       "dictionary": false,
       "words": [
-        { "en": "get up", "es": "levantarse", "img": "⏰" },
-        { "en": "take a shower", "es": "bañarse", "img": "🚿" },
-        { "en": "get dressed", "es": "vestirse", "img": "👕" },
-        { "en": "have breakfast", "es": "desayunar", "img": "🥣" },
-        { "en": "go to work", "es": "ir al trabajo", "img": "🏢" },
-        { "en": "take the bus", "es": "tomar el camión", "img": "🚌" },
-        { "en": "have lunch", "es": "comer", "img": "🥗" },
-        { "en": "get home", "es": "llegar a casa", "img": "🏠" },
-        { "en": "have dinner", "es": "cenar", "img": "🍝" },
-        { "en": "go to bed", "es": "irse a dormir", "img": "🛏️" }
+        {
+          "en": "get up",
+          "es": "levantarse",
+          "img": "⏰"
+        },
+        {
+          "en": "take a shower",
+          "es": "bañarse",
+          "img": "🚿"
+        },
+        {
+          "en": "get dressed",
+          "es": "vestirse",
+          "img": "👕"
+        },
+        {
+          "en": "have breakfast",
+          "es": "desayunar",
+          "img": "🥣"
+        },
+        {
+          "en": "go to work",
+          "es": "ir al trabajo",
+          "img": "🏢"
+        },
+        {
+          "en": "take the bus",
+          "es": "tomar el camión",
+          "img": "🚌"
+        },
+        {
+          "en": "have lunch",
+          "es": "comer",
+          "img": "🥗"
+        },
+        {
+          "en": "get home",
+          "es": "llegar a casa",
+          "img": "🏠"
+        },
+        {
+          "en": "have dinner",
+          "es": "cenar",
+          "img": "🍝"
+        },
+        {
+          "en": "go to bed",
+          "es": "irse a dormir",
+          "img": "🛏️"
+        }
       ]
     },
     {
@@ -43,74 +133,218 @@
       "title": "Presente simple: lo que haces siempre",
       "explain": "Para rutinas, hábitos y cosas que siempre son verdad. El verbo va en su forma base, **excepto con he / she / it**, que lleva **-s**.",
       "table": {
-        "columns": ["Regla (he/she/it)", "Ejemplo", ""],
+        "columns": [
+          "Regla (he/she/it)",
+          "Ejemplo",
+          ""
+        ],
         "rows": [
-          ["+ s", "work → ==works==, live → ==lives==", "la mayoría"],
-          ["+ es", "watch → ==watches==, go → ==goes==, do → ==does==", "termina en o, s, sh, ch, x"],
-          ["y → ies", "study → ==studies==", "consonante + y"],
-          ["irregular", "have → ==has==", "el único"]
+          [
+            "+ s",
+            "work → ==works==, live → ==lives==",
+            "la mayoría"
+          ],
+          [
+            "+ es",
+            "watch → ==watches==, go → ==goes==, do → ==does==",
+            "termina en o, s, sh, ch, x"
+          ],
+          [
+            "y → ies",
+            "study → ==studies==",
+            "consonante + y"
+          ],
+          [
+            "irregular",
+            "have → ==has==",
+            "el único"
+          ]
         ]
       },
       "examples": [
-        { "en": "I ==take== the bus to work.", "es": "Tomo el camión al trabajo." },
-        { "en": "My sister ==lives== in Tijuana. She ==works== in a hospital.", "es": "Mi hermana vive en Tijuana. Trabaja en un hospital." },
-        { "en": "Cristiano Ronaldo ==goes== to the gym every day.", "es": "Cristiano Ronaldo va al gimnasio todos los días." },
-        { "en": "My dad ==has== coffee for breakfast.", "es": "Mi papá desayuna café." }
+        {
+          "en": "I ==take== the bus to work.",
+          "es": "Tomo el camión al trabajo."
+        },
+        {
+          "en": "My sister ==lives== in Tijuana. She ==works== in a hospital.",
+          "es": "Mi hermana vive en Tijuana. Trabaja en un hospital."
+        },
+        {
+          "en": "Cristiano Ronaldo ==goes== to the gym every day.",
+          "es": "Cristiano Ronaldo va al gimnasio todos los días."
+        },
+        {
+          "en": "My dad ==has== coffee for breakfast.",
+          "es": "Mi papá desayuna café."
+        }
       ],
       "tip": "La -s se pronuncia de 3 formas: /s/ en *works*, /z/ en *lives*, /iz/ en *watches*.",
-      "common_error": { "wrong": "She ~~work~~ at night.", "right": "She ==works== at night." }
+      "common_error": {
+        "wrong": "She ~~work~~ at night.",
+        "right": "She ==works== at night."
+      }
+    },
+    {
+      "type": "animation",
+      "title": "Present simple: la -s y el does",
+      "steps": [
+        {
+          "text": "I ==work== in a bank.",
+          "note": "Con *I, you, we, they*: el verbo igual."
+        },
+        {
+          "text": "She ==works== in a bank.",
+          "note": "Con *he, she, it*: el verbo lleva **-s**."
+        },
+        {
+          "text": "==Does== she ==work== in a bank?",
+          "note": "En la pregunta aparece **does**…"
+        },
+        {
+          "text": "Does she work~~s~~ in a bank?",
+          "note": "…y la **-s** se va del verbo: ya la tiene *does*."
+        },
+        {
+          "text": "She ==doesn't work== in a bank.",
+          "note": "En negativo igual: **doesn't** + verbo sin -s."
+        }
+      ]
     },
     {
       "type": "grammar",
       "title": "Preguntas y negativos: do / does",
       "explain": "Para preguntar y negar se usa un ayudante: **do** (I, you, we, they) o **does** (he, she, it). Cuando aparece *does*, el verbo **pierde la -s**.",
-      "formula": ["Do/Does + sujeto + verbo? → ==Does== she ==work== on Saturday?", "Wh- + do/does + sujeto + verbo? → ==Where do== you ==live==?", "sujeto + don't/doesn't + verbo → He ==doesn't drive==."],
-      "examples": [
-        { "en": "==Do== you ==have== brothers? Yes, I ==do==. / No, I ==don't==.", "es": "¿Tienes hermanos? Sí. / No." },
-        { "en": "==How does== your son ==go== to school? He ==walks==.", "es": "¿Cómo va tu hijo a la escuela? Camina." },
-        { "en": "My wife ==doesn't eat== meat.", "es": "Mi esposa no come carne." }
+      "formula": [
+        "Do/Does + sujeto + verbo? → ==Does== she ==work== on Saturday?",
+        "Wh- + do/does + sujeto + verbo? → ==Where do== you ==live==?",
+        "sujeto + don't/doesn't + verbo → He ==doesn't drive==."
       ],
-      "common_error": { "wrong": "Does she ~~works~~ here?", "right": "Does she ==work== here? (la -s ya está en *does*)" }
+      "examples": [
+        {
+          "en": "==Do== you ==have== brothers? Yes, I ==do==. / No, I ==don't==.",
+          "es": "¿Tienes hermanos? Sí. / No."
+        },
+        {
+          "en": "==How does== your son ==go== to school? He ==walks==.",
+          "es": "¿Cómo va tu hijo a la escuela? Camina."
+        },
+        {
+          "en": "My wife ==doesn't eat== meat.",
+          "es": "Mi esposa no come carne."
+        }
+      ],
+      "common_error": {
+        "wrong": "Does she ~~works~~ here?",
+        "right": "Does she ==work== here? (la -s ya está en *does*)"
+      }
     },
     {
       "type": "grammar",
       "title": "Expresiones de tiempo",
       "explain": "Van normalmente **al final** de la oración.",
-      "formula": ["every day / every morning / every Monday", "on Mondays / on weekends · in the morning · at 7 o'clock", "once a week · twice a month · three times a year"],
+      "formula": [
+        "every day / every morning / every Monday",
+        "on Mondays / on weekends · in the morning · at 7 o'clock",
+        "once a week · twice a month · three times a year"
+      ],
       "examples": [
-        { "en": "I visit my grandma ==every Sunday==.", "es": "Visito a mi abuela cada domingo." },
-        { "en": "We play soccer ==twice a week==.", "es": "Jugamos fútbol dos veces por semana." }
+        {
+          "en": "I visit my grandma ==every Sunday==.",
+          "es": "Visito a mi abuela cada domingo."
+        },
+        {
+          "en": "We play soccer ==twice a week==.",
+          "es": "Jugamos fútbol dos veces por semana."
+        }
       ]
     },
     {
       "type": "videos",
       "items": [
-        { "youtube": "m0kTGL6Flzg", "title": "Simple present: rules for adding S, ES and IES", "channel": "Francisco Ochoa Inglés Fácil", "duration": "15:12" },
-        { "youtube": "RPgrB2CVi3U", "title": "Los miembros de la familia en inglés", "channel": "Inglés con el Güero", "duration": "13:42" },
-        { "youtube": "Fr00BsHUmxU", "title": "How to talk about your daily routine in English", "channel": "Francisco Ochoa Inglés Fácil", "duration": "7:25" }
+        {
+          "youtube": "m0kTGL6Flzg",
+          "title": "Simple present: rules for adding S, ES and IES",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "15:12"
+        },
+        {
+          "youtube": "RPgrB2CVi3U",
+          "title": "Los miembros de la familia en inglés",
+          "channel": "Inglés con el Güero",
+          "duration": "13:42"
+        },
+        {
+          "youtube": "Fr00BsHUmxU",
+          "title": "How to talk about your daily routine in English",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "7:25"
+        }
       ]
     },
-    { "type": "quiz", "quiz": "1-5a" },
+    {
+      "type": "quiz",
+      "quiz": "1-5a"
+    },
     {
       "type": "speaking",
       "title": "Tu rutina y tu familia",
       "dialog": [
-        { "who": "A", "en": "==What time do you get up?==", "es": "¿A qué hora te levantas?" },
-        { "who": "B", "en": "I get up ==at six==. Then I ==take a shower== and ==have breakfast==.", "es": "A las seis. Luego me baño y desayuno." },
-        { "who": "A", "en": "==How do you go to work?==", "es": "¿Cómo vas al trabajo?" },
-        { "who": "B", "en": "I ==take the subway==. My husband ==drives==.", "es": "Tomo el metro. Mi esposo maneja." },
-        { "who": "A", "en": "==Do you have== kids?", "es": "¿Tienes hijos?" },
-        { "who": "B", "en": "Yes, ==I do==. I have ==a son and a daughter==.", "es": "Sí. Tengo un hijo y una hija." }
+        {
+          "who": "A",
+          "en": "==What time do you get up?==",
+          "es": "¿A qué hora te levantas?"
+        },
+        {
+          "who": "B",
+          "en": "I get up ==at six==. Then I ==take a shower== and ==have breakfast==.",
+          "es": "A las seis. Luego me baño y desayuno."
+        },
+        {
+          "who": "A",
+          "en": "==How do you go to work?==",
+          "es": "¿Cómo vas al trabajo?"
+        },
+        {
+          "who": "B",
+          "en": "I ==take the subway==. My husband ==drives==.",
+          "es": "Tomo el metro. Mi esposo maneja."
+        },
+        {
+          "who": "A",
+          "en": "==Do you have== kids?",
+          "es": "¿Tienes hijos?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, ==I do==. I have ==a son and a daughter==.",
+          "es": "Sí. Tengo un hijo y una hija."
+        }
       ],
-      "items": ["On weekdays I ==…== at ==…==.", "My ==(familiar)== lives in ==…==. He / She ==…s== every ==…==."]
+      "items": [
+        "On weekdays I ==…== at ==…==.",
+        "My ==(familiar)== lives in ==…==. He / She ==…s== every ==…==."
+      ]
     },
     {
       "type": "links",
       "items": [
-        { "title": "Simple present: resumen", "url": "https://www.englisch-hilfen.de/en/grammar/sim_pres.htm" },
-        { "title": "Questions in the simple present", "url": "https://www.englisch-hilfen.de/en/grammar/frage4.htm" },
-        { "title": "Family, relatives: vocabulario", "url": "https://www.englisch-hilfen.de/en/words/family1.htm" },
-        { "title": "Present simple (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple" }
+        {
+          "title": "Simple present: resumen",
+          "url": "https://www.englisch-hilfen.de/en/grammar/sim_pres.htm"
+        },
+        {
+          "title": "Questions in the simple present",
+          "url": "https://www.englisch-hilfen.de/en/grammar/frage4.htm"
+        },
+        {
+          "title": "Family, relatives: vocabulario",
+          "url": "https://www.englisch-hilfen.de/en/words/family1.htm"
+        },
+        {
+          "title": "Present simple (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple"
+        }
       ]
     }
   ]

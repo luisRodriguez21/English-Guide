@@ -80,6 +80,36 @@
       }
     },
     {
+      "type": "animation",
+      "title": "Reported speech: el tiempo retrocede",
+      "steps": [
+        {
+          "text": "Ana: “I ==am== tired.”",
+          "note": "Lo que dijo Ana, tal cual."
+        },
+        {
+          "text": "Ana said she ==was== tired.",
+          "note": "*am* → **was**: un paso atrás."
+        },
+        {
+          "text": "Pedro: “I ==will== call you.”",
+          "note": ""
+        },
+        {
+          "text": "Pedro said he ==would== call me.",
+          "note": "*will* → **would**."
+        },
+        {
+          "text": "Mom: “==Please== buy milk.”",
+          "note": ""
+        },
+        {
+          "text": "Mom ==asked me to buy== milk.",
+          "note": "Peticiones: **asked + persona + to**."
+        }
+      ]
+    },
+    {
       "type": "grammar",
       "title": "Reported speech: peticiones y órdenes",
       "explain": "Para peticiones: **asked + persona + (not) to + verbo**. Para órdenes: **told + persona + (not) to + verbo**.",

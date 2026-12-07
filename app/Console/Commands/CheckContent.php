@@ -65,6 +65,7 @@ class CheckContent extends Command
                     'videos' => $this->requireList($at, $b, 'items', ['youtube', 'title', 'channel']),
                     'links' => $this->requireList($at, $b, 'items', ['title', 'url']),
                     'video' => empty($b['src']) ? $this->fail_($at, 'falta "src"') : null,
+                    'animation' => empty($b['steps']) ? $this->fail_($at, 'falta "steps"') : null,
                     'related' => collect($b['items'] ?? [])->each(fn ($r) => $content->section($r[0], $r[1]) ? null : $this->fail_($at, "la sección {$r[0]}-{$r[1]} no existe")) && false ?: null,
                     'diagram' => view()->exists('diagrams.'.($b['svg'] ?? '')) ? null : $this->fail_($at, "no existe el dibujo resources/views/diagrams/{$b['svg']}.blade.php"),
                     default => $this->fail_($at, "tipo de bloque desconocido \"{$b['type']}\""),

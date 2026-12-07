@@ -226,6 +226,32 @@
       }
     },
     {
+      "type": "animation",
+      "title": "Así se reduce una relative clause",
+      "steps": [
+        {
+          "text": "The man who is eating pizza is my uncle.",
+          "note": "Empezamos con la oración completa."
+        },
+        {
+          "text": "The man ~~who is~~ eating pizza is my uncle.",
+          "note": "¿Él **hace** la acción? Sí, come. Quitamos **who + be**."
+        },
+        {
+          "text": "The man ==eating== pizza is my uncle.",
+          "note": "Queda el verbo en **-ing**."
+        },
+        {
+          "text": "The book ~~which was~~ written by García Márquez…",
+          "note": "¿Al libro **lo escribieron**? Sí, se lo hicieron."
+        },
+        {
+          "text": "The book ==written== by García Márquez is on my desk.",
+          "note": "Queda el **participio (V3)**."
+        }
+      ]
+    },
+    {
       "type": "grammar",
       "title": "Non-defining relative clauses como comentario",
       "explain": "Van entre comas y dan información extra. Con **which** pueden comentar **toda la oración** anterior. Nunca usan *that*.",

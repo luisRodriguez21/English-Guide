@@ -69,6 +69,32 @@
       }
     },
     {
+      "type": "animation",
+      "title": "El orden de una pregunta",
+      "steps": [
+        {
+          "text": "You live in Puebla.",
+          "note": "Afirmación."
+        },
+        {
+          "text": "==Do== you live in Puebla?",
+          "note": "Pregunta de sí/no: agrega el auxiliar al inicio."
+        },
+        {
+          "text": "==Where== do you live?",
+          "note": "Pregunta Wh-: la palabra va **antes** del auxiliar."
+        },
+        {
+          "text": "She went to Cancún.",
+          "note": "En pasado…"
+        },
+        {
+          "text": "Where ==did== she ==go==?",
+          "note": "…auxiliar **did** y el verbo en base."
+        }
+      ]
+    },
+    {
       "type": "grammar",
       "title": "El orden",
       "explain": "Palabra Wh- + **auxiliar** + sujeto + verbo. El auxiliar depende del tiempo.",

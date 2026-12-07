@@ -49,6 +49,24 @@
       }
     },
     {
+      "type": "animation",
+      "title": "Del condicional 1 al 3",
+      "steps": [
+        {
+          "text": "If it ==rains==, I ==will stay== home.",
+          "note": "1: posible. *If + presente, will*."
+        },
+        {
+          "text": "If I ==had== money, I ==would travel==.",
+          "note": "2: imaginario ahora. *If + pasado, would*."
+        },
+        {
+          "text": "If I ==had studied==, I ==would have passed==.",
+          "note": "3: el pasado que no pasó. *If + had + V3, would have + V3*."
+        }
+      ]
+    },
+    {
       "type": "videos",
       "items": [
         {

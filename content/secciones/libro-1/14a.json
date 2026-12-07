@@ -9,94 +9,299 @@
       "dictionary": false,
       "intro": "El **participio** (V3) es la tercera forma del verbo. En regulares es igual al pasado (*visited*); en irregulares hay que aprenderlo.",
       "words": [
-        { "en": "been to Europe", "es": "ido / estado en Europa", "img": "🗼" },
-        { "en": "flown in a helicopter", "es": "volado en helicóptero", "img": "🚁" },
-        { "en": "eaten sushi", "es": "comido sushi", "img": "🍣" },
-        { "en": "seen a famous person", "es": "visto a un famoso", "img": "🌟" },
-        { "en": "met a celebrity", "es": "conocido a una celebridad", "img": "🤩" },
-        { "en": "ridden a horse", "es": "montado a caballo", "img": "🐎" },
-        { "en": "climbed a mountain", "es": "escalado una montaña", "img": "⛰️" },
-        { "en": "won a prize", "es": "ganado un premio", "img": "🏆" },
-        { "en": "gone camping", "es": "ido de campamento", "img": "🏕️" },
-        { "en": "swum with dolphins", "es": "nadado con delfines", "img": "🐬" }
+        {
+          "en": "been to Europe",
+          "es": "ido / estado en Europa",
+          "img": "🗼"
+        },
+        {
+          "en": "flown in a helicopter",
+          "es": "volado en helicóptero",
+          "img": "🚁"
+        },
+        {
+          "en": "eaten sushi",
+          "es": "comido sushi",
+          "img": "🍣"
+        },
+        {
+          "en": "seen a famous person",
+          "es": "visto a un famoso",
+          "img": "🌟"
+        },
+        {
+          "en": "met a celebrity",
+          "es": "conocido a una celebridad",
+          "img": "🤩"
+        },
+        {
+          "en": "ridden a horse",
+          "es": "montado a caballo",
+          "img": "🐎"
+        },
+        {
+          "en": "climbed a mountain",
+          "es": "escalado una montaña",
+          "img": "⛰️"
+        },
+        {
+          "en": "won a prize",
+          "es": "ganado un premio",
+          "img": "🏆"
+        },
+        {
+          "en": "gone camping",
+          "es": "ido de campamento",
+          "img": "🏕️"
+        },
+        {
+          "en": "swum with dolphins",
+          "es": "nadado con delfines",
+          "img": "🐬"
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "Present perfect: have / has + participio",
       "explain": "Para **experiencias de tu vida** sin decir cuándo (*alguna vez*), y para cosas que **empezaron en el pasado y siguen** hoy.",
-      "formula": ["+ I ==have (I've) visited== Peru. / She ==has (she's) eaten== sushi.", "– We ==haven't been== to Canada. / He ==hasn't seen== the movie.", "? ==Have you ever== ridden a horse? — Yes, I ==have==. / No, I ==haven't== (never).", "? ==Has she ever== met a celebrity? — Yes, she ==has==. / No, she ==hasn't==."],
+      "formula": [
+        "+ I ==have (I've) visited== Peru. / She ==has (she's) eaten== sushi.",
+        "– We ==haven't been== to Canada. / He ==hasn't seen== the movie.",
+        "? ==Have you ever== ridden a horse? — Yes, I ==have==. / No, I ==haven't== (never).",
+        "? ==Has she ever== met a celebrity? — Yes, she ==has==. / No, she ==hasn't==."
+      ],
       "table": {
-        "columns": ["Base", "Pasado", "Participio"],
+        "columns": [
+          "Base",
+          "Pasado",
+          "Participio"
+        ],
         "rows": [
-          ["be", "was / were", "==been=="],
-          ["go", "went", "==gone=="],
-          ["eat", "ate", "==eaten=="],
-          ["see", "saw", "==seen=="],
-          ["do", "did", "==done=="],
-          ["take", "took", "==taken=="],
-          ["fly", "flew", "==flown=="],
-          ["meet", "met", "==met=="]
+          [
+            "be",
+            "was / were",
+            "==been=="
+          ],
+          [
+            "go",
+            "went",
+            "==gone=="
+          ],
+          [
+            "eat",
+            "ate",
+            "==eaten=="
+          ],
+          [
+            "see",
+            "saw",
+            "==seen=="
+          ],
+          [
+            "do",
+            "did",
+            "==done=="
+          ],
+          [
+            "take",
+            "took",
+            "==taken=="
+          ],
+          [
+            "fly",
+            "flew",
+            "==flown=="
+          ],
+          [
+            "meet",
+            "met",
+            "==met=="
+          ]
         ]
       },
       "examples": [
-        { "en": "==Have you ever been== to a concert? — Yes, ==I've seen== Bad Bunny twice!", "es": "¿Has ido a un concierto? ¡Sí, he visto a Bad Bunny dos veces!" },
-        { "en": "I've ==never eaten== chapulines.", "es": "Nunca he comido chapulines." },
-        { "en": "Have you been to Oaxaca? Yes, I ==went== there ==in 2023==.", "es": "¿Has ido a Oaxaca? Sí, fui en 2023. (si dices **cuándo**, cambia a pasado simple)" }
+        {
+          "en": "==Have you ever been== to a concert? — Yes, ==I've seen== Bad Bunny twice!",
+          "es": "¿Has ido a un concierto? ¡Sí, he visto a Bad Bunny dos veces!"
+        },
+        {
+          "en": "I've ==never eaten== chapulines.",
+          "es": "Nunca he comido chapulines."
+        },
+        {
+          "en": "Have you been to Oaxaca? Yes, I ==went== there ==in 2023==.",
+          "es": "¿Has ido a Oaxaca? Sí, fui en 2023. (si dices **cuándo**, cambia a pasado simple)"
+        }
       ],
       "tip": "**been to** = fuiste y regresaste. **gone to** = se fue y sigue allá: *She's gone to Spain* (no está aquí).",
-      "common_error": { "wrong": "I have ~~went~~ / I have ~~saw~~ / I ~~have visited~~ Rome last year.", "right": "I have ==gone== / I have ==seen== / I ==visited== Rome last year." }
+      "common_error": {
+        "wrong": "I have ~~went~~ / I have ~~saw~~ / I ~~have visited~~ Rome last year.",
+        "right": "I have ==gone== / I have ==seen== / I ==visited== Rome last year."
+      }
+    },
+    {
+      "type": "animation",
+      "title": "Cómo se arma el present perfect",
+      "steps": [
+        {
+          "text": "I ==have== …",
+          "note": "Primero **have** (o **has** con he/she/it)."
+        },
+        {
+          "text": "I have ==been== to Peru.",
+          "note": "Luego el **participio** (V3): *be → been*."
+        },
+        {
+          "text": "She ==has eaten== sushi.",
+          "note": "*eat → ate → **eaten***."
+        },
+        {
+          "text": "==Have== you ==ever== ridden a horse?",
+          "note": "Pregunta: *Have* al inicio + *ever*."
+        },
+        {
+          "text": "I ==have lived== here ==for== 10 years.",
+          "note": "Algo que **sigue**: con *for* o *since*."
+        }
+      ]
     },
     {
       "type": "grammar",
       "title": "for y since",
       "explain": "Con present perfect, para decir **desde hace cuánto**. **for** + cantidad de tiempo. **since** + el momento en que empezó.",
       "table": {
-        "columns": ["for (durante)", "since (desde)"],
+        "columns": [
+          "for (durante)",
+          "since (desde)"
+        ],
         "rows": [
-          ["==for== two years", "==since== 2023"],
-          ["==for== six months", "==since== January"],
-          ["==for== a long time", "==since== I was a child"],
-          ["==for== three days", "==since== Monday"]
+          [
+            "==for== two years",
+            "==since== 2023"
+          ],
+          [
+            "==for== six months",
+            "==since== January"
+          ],
+          [
+            "==for== a long time",
+            "==since== I was a child"
+          ],
+          [
+            "==for== three days",
+            "==since== Monday"
+          ]
         ]
       },
       "examples": [
-        { "en": "I ==have lived== here ==for ten years==.", "es": "Vivo aquí desde hace diez años." },
-        { "en": "She ==has worked== at the hospital ==since 2019==.", "es": "Trabaja en el hospital desde 2019." },
-        { "en": "==How long have you studied== English? — ==For== eight months.", "es": "¿Cuánto tiempo llevas estudiando inglés? Ocho meses." }
+        {
+          "en": "I ==have lived== here ==for ten years==.",
+          "es": "Vivo aquí desde hace diez años."
+        },
+        {
+          "en": "She ==has worked== at the hospital ==since 2019==.",
+          "es": "Trabaja en el hospital desde 2019."
+        },
+        {
+          "en": "==How long have you studied== English? — ==For== eight months.",
+          "es": "¿Cuánto tiempo llevas estudiando inglés? Ocho meses."
+        }
       ],
-      "common_error": { "wrong": "I live here ~~since~~ five years.", "right": "I ==have lived== here ==for== five years." }
+      "common_error": {
+        "wrong": "I live here ~~since~~ five years.",
+        "right": "I ==have lived== here ==for== five years."
+      }
     },
     {
       "type": "videos",
       "items": [
-        { "youtube": "6ATj9Do_RL8", "title": "Everything you need to know about the present perfect", "channel": "Francisco Ochoa Inglés Fácil", "duration": "13:11" },
-        { "youtube": "N9V48CLLS6g", "title": "Present perfect in English explained in Spanish", "channel": "Alejo Lopera Inglés", "duration": "4:10" },
-        { "youtube": "KtVuUzEcbXs", "title": "Since vs for: how to use them", "channel": "JJ Tu Profesor de Inglés", "duration": "3:48" }
+        {
+          "youtube": "6ATj9Do_RL8",
+          "title": "Everything you need to know about the present perfect",
+          "channel": "Francisco Ochoa Inglés Fácil",
+          "duration": "13:11"
+        },
+        {
+          "youtube": "N9V48CLLS6g",
+          "title": "Present perfect in English explained in Spanish",
+          "channel": "Alejo Lopera Inglés",
+          "duration": "4:10"
+        },
+        {
+          "youtube": "KtVuUzEcbXs",
+          "title": "Since vs for: how to use them",
+          "channel": "JJ Tu Profesor de Inglés",
+          "duration": "3:48"
+        }
       ]
     },
-    { "type": "quiz", "quiz": "1-14a" },
+    {
+      "type": "quiz",
+      "quiz": "1-14a"
+    },
     {
       "type": "speaking",
       "title": "¿Alguna vez has…?",
       "dialog": [
-        { "who": "A", "en": "==Have you ever been== to another country?", "es": "¿Has ido a otro país?" },
-        { "who": "B", "en": "Yes, ==I have==. ==I've been== to Colombia and Peru.", "es": "Sí. He ido a Colombia y a Perú." },
-        { "who": "A", "en": "Cool! ==When did you go== to Peru?", "es": "¡Qué padre! ¿Cuándo fuiste a Perú?" },
-        { "who": "B", "en": "I ==went== in 2022. ==Have you ever climbed== a mountain?", "es": "Fui en 2022. ¿Has escalado una montaña?" },
-        { "who": "A", "en": "No, ==never==. But ==I've ridden== a horse!", "es": "No, nunca. ¡Pero he montado a caballo!" }
+        {
+          "who": "A",
+          "en": "==Have you ever been== to another country?",
+          "es": "¿Has ido a otro país?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, ==I have==. ==I've been== to Colombia and Peru.",
+          "es": "Sí. He ido a Colombia y a Perú."
+        },
+        {
+          "who": "A",
+          "en": "Cool! ==When did you go== to Peru?",
+          "es": "¡Qué padre! ¿Cuándo fuiste a Perú?"
+        },
+        {
+          "who": "B",
+          "en": "I ==went== in 2022. ==Have you ever climbed== a mountain?",
+          "es": "Fui en 2022. ¿Has escalado una montaña?"
+        },
+        {
+          "who": "A",
+          "en": "No, ==never==. But ==I've ridden== a horse!",
+          "es": "No, nunca. ¡Pero he montado a caballo!"
+        }
       ],
-      "items": ["I've never ==…==, but I've ==…==.", "I've lived in ==…== ==for / since== ==…==."]
+      "items": [
+        "I've never ==…==, but I've ==…==.",
+        "I've lived in ==…== ==for / since== ==…==."
+      ]
     },
     {
       "type": "links",
       "items": [
-        { "title": "Present perfect: explicación", "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf.htm" },
-        { "title": "Present perfect vs. simple past", "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm" },
-        { "title": "Irregular verbs (most common)", "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm" },
-        { "title": "Present perfect simple (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple" },
-        { "title": "For (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/for" },
-        { "title": "Since (Cambridge)", "url": "https://dictionary.cambridge.org/grammar/british-grammar/since" }
+        {
+          "title": "Present perfect: explicación",
+          "url": "https://www.englisch-hilfen.de/en/grammar/pres_perf.htm"
+        },
+        {
+          "title": "Present perfect vs. simple past",
+          "url": "https://www.englisch-hilfen.de/en/grammar/present_perfect_simple_past_contrasted.htm"
+        },
+        {
+          "title": "Irregular verbs (most common)",
+          "url": "https://www.englisch-hilfen.de/en/grammar/unreg_verben.htm"
+        },
+        {
+          "title": "Present perfect simple (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple"
+        },
+        {
+          "title": "For (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/for"
+        },
+        {
+          "title": "Since (Cambridge)",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/since"
+        }
       ]
     }
   ]

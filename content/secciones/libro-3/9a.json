@@ -145,6 +145,32 @@
       }
     },
     {
+      "type": "animation",
+      "title": "De pregunta directa a indirecta",
+      "steps": [
+        {
+          "text": "Where ==is== the hospital?",
+          "note": "Pregunta directa: el verbo va **antes** del sujeto."
+        },
+        {
+          "text": "==Do you know== where is the hospital?",
+          "note": "Agregamos el inicio amable…"
+        },
+        {
+          "text": "Do you know where ~~is~~ the hospital ==is==?",
+          "note": "…y el verbo regresa **después** del sujeto."
+        },
+        {
+          "text": "What time ~~does~~ it ==open==?",
+          "note": "Con *do / does* el auxiliar **desaparece**…"
+        },
+        {
+          "text": "Can you tell me what time it ==opens==?",
+          "note": "…y el verbo recupera su **-s**."
+        }
+      ]
+    },
+    {
       "type": "vocabulary",
       "title": "Palabras -ed para sentimientos",
       "words": [

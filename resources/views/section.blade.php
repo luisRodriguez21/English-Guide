@@ -5,7 +5,7 @@
     use App\Support\Content;
     $n = $book['n'];
     $url = Content::sectionUrl($n, $section['id']);
-    $jumpLabels = ['phrasal_verbs' => 'Expresiones', 'vocabulary' => 'Vocabulario', 'grammar' => 'Gramática', 'videos' => 'Video', 'quiz' => 'Quiz', 'speaking' => 'Speaking', 'links' => 'Más práctica'];
+    $jumpLabels = ['phrasal_verbs' => 'Expresiones', 'vocabulary' => 'Vocabulario', 'grammar' => 'Gramática', 'animation' => 'Paso a paso', 'videos' => 'Video', 'quiz' => 'Quiz', 'speaking' => 'Speaking', 'links' => 'Más práctica'];
     $jumps = $rich ? collect($rich['blocks'])->pluck('type')->unique()->map(fn ($t) => [$t, $jumpLabels[$t] ?? $t])->values() : collect();
 @endphp
 <div class="wrap" x-data x-init="$store.progress.visit({{ $n }}, @js($section['id']), @js($title), @js($url))">
@@ -56,6 +56,16 @@
         <div class="soon"><span class="tag">Pronto</span><span>Las explicaciones, ejemplos y el quiz de esta sección se agregan a medida que se ve en clase. Mira cómo quedará en <a href="{{ Content::sectionUrl(3, '8A') }}">Libro 3 · 8A</a>.</span></div>
     @endif
 
+    @php $deckId = $n.'-'.strtolower($section['id']); $deckIds = collect(app(Content::class)->wordDecks())->pluck('id')->all(); @endphp
+    @if (in_array($deckId, $deckIds))
+        <section class="block">
+            <div class="block-h"><span class="k">Practica estas palabras</span></div>
+            <div class="modes">
+                <a class="mode" href="{{ route('practice.listening', ['mazo' => $deckId]) }}"><span class="pic" aria-hidden="true">🎧</span><b>Escucha</b><span class="muted">Oye y elige</span></a>
+                <a class="mode" href="{{ route('practice.speaking', ['mazo' => $deckId]) }}"><span class="pic" aria-hidden="true">🎤</span><b>Pronunciación</b><span class="muted">Dila en voz alta</span></a>
+            </div>
+        </section>
+    @endif
     @if ($section['needs_review'])
         <p class="review-flag"><span class="tag">Nota</span><span>Esta parte del temario tiene una posible errata del libro; la estamos revisando.</span></p>
     @endif

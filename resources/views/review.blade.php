@@ -52,7 +52,7 @@
     </section>
 
     <section class="stack" x-data="mistakes()">
-        <h2>Errores para repasar</h2>
+        <div class="section-h"><h2>Errores para repasar</h2><a class="btn" style="min-height:40px;padding:0 14px" href="{{ route('practice.errors') }}" x-show="list.some(e => e.item)">🎯 Repasarlos</a></div>
         <template x-for="(e, k) in list.slice(0, 10)" :key="k">
             <div class="topic" style="flex-direction:column;gap:6px">
                 <span class="muted" style="font-size:.82rem" x-text="e.where"></span>
